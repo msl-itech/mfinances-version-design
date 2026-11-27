@@ -109,3 +109,13 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Assistant fermé invisible au clavier ; réponses annoncées aux lecteurs d'écran
 - [x] (Site) Champs du calculateur bureau et du générateur de bail reliés à leur étiquette
 - [x] (Site) Noms des menus, ordre des titres sur Contact, en-têtes de tableaux, liens soulignés
+
+## Étape 17 — Liens réseaux sociaux officiels (27/11/2026)
+- [ ] (Site) 1. Bas de page : icône LinkedIn → Page entreprise /company/mfinancessrl
+- [ ] (Site) 2. Données structurées de l'entreprise : liste des 6 profils (Facebook lisible, + YouTube, + TikTok)
+- [ ] (Site) 3. Bas de page : Facebook → facebook.com/mfinances
+- [ ] (Site) 4. Bas de page : YouTube → youtube.com/@mfinances_expertcomptable
+- [ ] (Site) 5. Fichier llms.txt et page À propos : vérifier qu'aucun ancien lien ne traîne (LinkedIn de Mika gardé dans la section fondateur)
+- [ ] (Site) 6. Vérification : clic sur chaque icône (ordi + mobile), recherche des anciens liens, test des données structurées
+- [ ] (Équipe) Signature e-mail HTML avec les mêmes liens (fichier livrable, installation par Roméo)
+- [ ] (Équipe) Mika : profil LinkedIn rattaché à la Page entreprise
