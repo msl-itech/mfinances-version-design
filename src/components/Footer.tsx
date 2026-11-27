@@ -71,7 +71,7 @@ export default function Footer() {
   return (
     <footer className="bg-[#1B2B5E] text-white">
       <div className="mx-auto max-w-[1200px] px-6 lg:px-10 py-8 md:py-10">
-        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-6 gap-8 lg:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-[1.5fr_repeat(5,minmax(0,1fr))] gap-8 lg:gap-8">
           {/* Col 1 — À propos */}
           <div className="sm:col-span-2 lg:col-span-1 space-y-5">
             <img src={logoSquare} alt="MFinances" className="h-[60px] rounded-lg" />
@@ -99,7 +99,7 @@ export default function Footer() {
 
             <div className="pt-2">
               <p className="text-[11px] uppercase tracking-[0.18em] text-white/70 font-semibold mb-2.5">Suivez-nous</p>
-              <div className="relative z-10 flex flex-wrap items-center gap-3">
+              <div className="relative z-10 flex flex-wrap lg:flex-nowrap items-center gap-3 lg:gap-2">
                 {socialLinks.map((social) => {
                   const Icon = social.icon;
                   return (
@@ -109,7 +109,7 @@ export default function Footer() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={social.label}
-                      className="w-12 h-12 rounded-full bg-white/10 hover:bg-accent hover:text-white text-white/70 flex items-center justify-center shrink-0 aspect-square transition-colors"
+                      className="w-12 h-12 lg:w-10 lg:h-10 rounded-full bg-white/10 hover:bg-accent hover:text-white text-white/70 flex items-center justify-center shrink-0 aspect-square transition-colors"
                     >
                       <Icon size={22} />
                     </a>
