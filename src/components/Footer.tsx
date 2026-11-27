@@ -99,7 +99,7 @@ export default function Footer() {
 
             <div className="pt-2">
               <p className="text-[11px] uppercase tracking-[0.18em] text-white/70 font-semibold mb-2.5">Suivez-nous</p>
-              <div className="flex items-center gap-4">
+              <div className="relative z-10 flex flex-wrap items-center gap-3">
                 {socialLinks.map((social) => {
                   const Icon = social.icon;
                   return (
