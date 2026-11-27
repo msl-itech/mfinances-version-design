@@ -129,8 +129,10 @@ export const accountingServiceSchema = {
   "sameAs": [
     "https://www.linkedin.com/company/mfinancessrl",
     "https://www.google.com/maps/place/MFinances+%7C+Expert-Comptable/@50.7977112,4.3255262,17z/data=!3m1!4b1!4m6!3m5!1s0x47c3c5d9d41dc777:0x4287de38397fa316!8m2!3d50.7977112!4d4.3255262!16s%2Fg%2F11m__cnb4_",
-    "https://www.instagram.com/mfinances_expertcomptable/",
-    "https://www.facebook.com/people/Mfinances/61575798073143/"
+    "https://www.instagram.com/mfinances_expertcomptable",
+    "https://www.facebook.com/mfinances",
+    "https://www.youtube.com/@mfinances_expertcomptable",
+    "https://www.tiktok.com/@mfinances8"
   ]
 };
 

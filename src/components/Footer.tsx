@@ -10,11 +10,11 @@ const TikTokIcon = ({ size = 18 }: { size?: number }) => (
 );
 
 const socialLinks = [
-  { label: "LinkedIn (Mika)", href: "https://www.linkedin.com/in/mika-musungayi-4b0b9798/", icon: Linkedin },
-  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61575798073143", icon: Facebook },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/mfinancessrl", icon: Linkedin },
+  { label: "Facebook", href: "https://www.facebook.com/mfinances", icon: Facebook },
   { label: "Instagram", href: "https://www.instagram.com/mfinances_expertcomptable", icon: Instagram },
   { label: "TikTok", href: "https://www.tiktok.com/@mfinances8", icon: TikTokIcon },
-  { label: "YouTube", href: "https://www.youtube.com/channel/UCS-d-jxSx2kdOb9i06UUNqw", icon: Youtube },
+  { label: "YouTube", href: "https://www.youtube.com/@mfinances_expertcomptable", icon: Youtube },
 ];
 
 const servicesLinks = [
