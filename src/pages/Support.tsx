@@ -22,6 +22,8 @@ import {
 import Stamp from "@/components/ui/Stamp";
 import { useGsapReveal } from "@/hooks/use-gsap-reveal";
 import { useTilt } from "@/hooks/use-tilt";
+import anyDeskWindows from "@/assets/support/anydesk-windows.exe.asset.json";
+import anyDeskMac from "@/assets/support/anydesk-mac.dmg.asset.json";
 
 const steps = [
   {
@@ -162,18 +164,21 @@ export default function Support() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button variant="default" size="lg" className="rounded-full px-8" asChild>
-                  <a href="https://get.anydesk.com/dzQb9eHl/AnyDesk_Custom_Client.exe" target="_blank" rel="noopener noreferrer">
+                  <a href={anyDeskWindows.url} download="AnyDesk-MFinances-Windows.exe">
                     <Download size={18} className="mr-2" />
                     Windows
                   </a>
                 </Button>
                 <Button variant="outline" size="lg" className="rounded-full px-8" asChild>
-                  <a href="https://get.anydesk.com/U2eK2Jqz/AnyDesk_Custom_Client.dmg" target="_blank" rel="noopener noreferrer">
+                  <a href={anyDeskMac.url} download="AnyDesk-MFinances-Mac.dmg">
                     <Download size={18} className="mr-2" />
                     Mac
                   </a>
                 </Button>
               </div>
+              <p className="mt-5 text-[14px] text-muted-foreground font-body">
+                Téléchargement direct depuis MFinances, sans passer par le site AnyDesk.
+              </p>
             </div>
           </div>
         </section>
