@@ -24,6 +24,7 @@ import { useGsapReveal } from "@/hooks/use-gsap-reveal";
 import { useTilt } from "@/hooks/use-tilt";
 import anyDeskWindows from "@/assets/support/anydesk-windows.exe.asset.json";
 import anyDeskMac from "@/assets/support/anydesk-mac.dmg.asset.json";
+import { AppleLogo, MicrosoftLogo } from "@/components/BrandLogos";
 
 const steps = [
   {
@@ -57,6 +58,27 @@ const bonASavoir = [
   "Vous pouvez interrompre la session à tout moment en fermant AnyDesk",
   "Aucune donnée n'est conservée après la session",
   "Ce service est réservé aux clients MFinances",
+];
+
+const downloads = [
+  {
+    os: "Windows",
+    hint: "Pour PC et ordinateurs portables",
+    url: anyDeskWindows.url,
+    filename: "AnyDesk-MFinances-Windows.exe",
+    size: "Fichier .exe · 5,6 Mo",
+    variant: "default" as const,
+    logo: MicrosoftLogo,
+  },
+  {
+    os: "macOS",
+    hint: "Pour MacBook et iMac",
+    url: anyDeskMac.url,
+    filename: "AnyDesk-MFinances-Mac.dmg",
+    size: "Fichier .dmg · 16,4 Mo",
+    variant: "outline" as const,
+    logo: AppleLogo,
+  },
 ];
 
 const breadcrumbJsonLd = {
@@ -156,29 +178,44 @@ export default function Support() {
 
         {/* ── TÉLÉCHARGEMENT ── */}
         <section className="bg-secondary py-8 md:py-10">
-          <div className="mx-auto max-w-[600px] px-6 lg:px-12 text-center">
+          <div className="mx-auto max-w-[780px] px-6 lg:px-12 text-center">
             <div data-anim="fade-up">
-              <h2 className="font-display text-[28px] md:text-[36px] text-foreground leading-[1.15] mb-8">
+              <h2 className="font-display text-[28px] md:text-[36px] text-foreground leading-[1.15] mb-3">
                 Télécharger <span className="text-accent">AnyDesk</span>
               </h2>
-
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button variant="default" size="lg" className="rounded-full px-8" asChild>
-                  <a href={anyDeskWindows.url} download="AnyDesk-MFinances-Windows.exe">
-                    <Download size={18} className="mr-2" />
-                    Windows
-                  </a>
-                </Button>
-                <Button variant="outline" size="lg" className="rounded-full px-8" asChild>
-                  <a href={anyDeskMac.url} download="AnyDesk-MFinances-Mac.dmg">
-                    <Download size={18} className="mr-2" />
-                    Mac
-                  </a>
-                </Button>
-              </div>
-              <p className="mt-5 text-[14px] text-muted-foreground font-body">
-                Téléchargement direct depuis MFinances, sans passer par le site AnyDesk.
+              <p className="text-[14px] text-muted-foreground font-body leading-relaxed mb-9 max-w-[480px] mx-auto">
+                Choisissez le fichier qui correspond à votre ordinateur. Le téléchargement se fait directement depuis MFinances, sans passer par le site AnyDesk.
               </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {downloads.map((d) => {
+                  const Logo = d.logo;
+                  return (
+                    <div
+                      key={d.os}
+                      className="bg-card rounded-2xl border border-border/50 p-7 flex flex-col items-center text-center"
+                    >
+                      <div className="w-14 h-14 rounded-2xl bg-secondary/70 border border-border/50 flex items-center justify-center mb-4">
+                        <Logo className="h-7 w-7" />
+                      </div>
+                      <h3 className="text-[17px] font-bold font-body text-foreground">{d.os}</h3>
+                      <p className="mt-1 text-[13px] text-muted-foreground font-body">{d.hint}</p>
+                      <Button
+                        variant={d.variant}
+                        size="lg"
+                        className="rounded-full px-7 mt-5 w-full sm:w-auto"
+                        asChild
+                      >
+                        <a href={d.url} download={d.filename}>
+                          <Download size={18} className="mr-2" />
+                          Télécharger
+                        </a>
+                      </Button>
+                      <p className="mt-3 text-[12px] text-muted-foreground font-body">{d.size}</p>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </section>
