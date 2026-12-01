@@ -9,7 +9,7 @@ import {
   Body, Container, Head, Heading, Html, Preview, Text, Button, Hr,
 } from 'npm:@react-email/components@0.0.22'
 import type { TemplateEntry } from './registry.ts'
-import { SEQUENCE_EMAILS } from './emails.ts'
+import { SEQUENCE_EMAILS } from '../sequence-templates/emails.ts'
 
 interface Props {
   templateName?: string  // 'seq-A1' etc.

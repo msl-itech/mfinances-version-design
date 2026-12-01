@@ -23,6 +23,7 @@ export type Database = {
           page_path: string | null
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_type: string
@@ -54,6 +55,7 @@ export type Database = {
           question: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           article_paths?: string[]
           created_at?: string
@@ -91,6 +93,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -123,6 +126,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -151,6 +155,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -179,6 +184,7 @@ export type Database = {
           synced_at: string
           update_time: string | null
         }
+        ComputedFields: never
         Insert: {
           comment?: string | null
           create_time?: string | null
@@ -213,6 +219,7 @@ export type Database = {
           location_name: string | null
           total_review_count: number | null
         }
+        ComputedFields: never
         Insert: {
           average_rating?: number | null
           id?: number
@@ -233,6 +240,47 @@ export type Database = {
         }
         Relationships: []
       }
+      link_check_runs: {
+        Row: {
+          broken: NonNullable<Json>
+          checked_at: string
+          id: string
+          links_checked: number
+          pages_checked: number
+        }
+        ComputedFields: never
+        Insert: {
+          broken?: NonNullable<Json>
+          checked_at?: string
+          id?: string
+          links_checked?: number
+          pages_checked?: number
+        }
+        Update: {
+          broken?: NonNullable<Json>
+          checked_at?: string
+          id?: string
+          links_checked?: number
+          pages_checked?: number
+        }
+        Relationships: []
+      }
+      link_check_settings: {
+        Row: {
+          cron_secret: string
+          id: boolean
+        }
+        ComputedFields: never
+        Insert: {
+          cron_secret?: string
+          id?: boolean
+        }
+        Update: {
+          cron_secret?: string
+          id?: boolean
+        }
+        Relationships: []
+      }
       sequence_enrollments: {
         Row: {
           created_at: string
@@ -249,6 +297,7 @@ export type Database = {
           stop_reason: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           current_step?: number
@@ -289,6 +338,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -331,7 +381,10 @@ export type Database = {
         }
         Returns: number
       }
-      purge_old_chatbot_questions: { Args: never; Returns: undefined }
+      purge_old_chatbot_questions: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       read_email_batch: {
         Args: { batch_size: number; queue_name: string; vt: number }
         Returns: {
@@ -341,6 +394,10 @@ export type Database = {
         }[]
       }
       verify_google_reviews_sync_secret: {
+        Args: { candidate: string }
+        Returns: boolean
+      }
+      verify_link_check_secret: {
         Args: { candidate: string }
         Returns: boolean
       }

@@ -40,10 +40,6 @@ const audienceRight = [
   { label: "Société en veille", href: "/societe-en-veille/" },
 ];
 
-const homeVersions = [
-  { label: "Accueil V2", href: "/accueilv2/" },
-];
-
 const outilsLinks = [
   { label: "Frais Défendables", href: "/frais-defendables/", icon: Calculator },
   { label: "Calculateur bureau à domicile", href: "/ressources/calculateur-bureau/", icon: Home },

@@ -119,3 +119,8 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) 6. Vérification : clic sur chaque icône (ordi + mobile), recherche des anciens liens, test des données structurées
 - [ ] (Équipe) Signature e-mail HTML avec les mêmes liens (fichier livrable, installation par Roméo)
 - [ ] (Équipe) Mika : profil LinkedIn rattaché à la Page entreprise
+
+## Étape 18 — Surveillance des liens (01/12/2026)
+- [x] (Site) Vérification de nuit de tous les liens de mfinances.be, alerte à junior@msl-itech.com
+- [x] (Site) Test qui bloque un lien interne vers une page inexistante
+- [ ] (Équipe) Le site msl-itech.com (lien « Design by » du bas de page) est injoignable : le remettre en ligne ou retirer le lien
