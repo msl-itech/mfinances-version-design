@@ -18,6 +18,13 @@ export interface ArticleFaq {
 
 export interface ArticleBody {
   sections: ArticleSection[];
+  /** Conversion éditoriale optionnelle : ligne au premier tiers et bloc de fin. */
+  conversionCta?: {
+    line: string;
+    question: string;
+    answer: string;
+    secondary: { text: string; link: string };
+  };
   hideGeoFaqs?: boolean;
   singleToc?: boolean;
   faq?: ArticleFaq[];
@@ -727,6 +734,12 @@ export const articleContent: Record<string, ArticleBody> = {
     ctaLabel: "Découvrir notre service contrôle de gestion",
   },
   "vvprbis-belgique": {
+    conversionCta: {
+      line: "Vos parts remplissent-elles bien les conditions du VVPRbis ?",
+      question: "Pouvez-vous distribuer vos dividendes au taux réduit ?",
+      answer: "Date de constitution, apport en numéraire, parts nominatives : une seule condition manquante fait perdre le régime. Faites vérifier vos parts.",
+      secondary: { text: "Voir les forfaits", link: "/tarifs/" },
+    },
     heroCta: { text: "Vérifier mon éligibilité", link: BOOKING_URL },
     inlineCta: {
       title: "Chaque société est différente",
@@ -919,6 +932,12 @@ export const articleContent: Record<string, ArticleBody> = {
     ctaLabel: "Reserver un appel gratuit",
   },
   "reserve-liquidation-belgique": {
+    conversionCta: {
+      line: "Votre société a-t-elle intérêt à constituer une réserve de liquidation cette année ? Cela dépend de votre bénéfice et de votre horizon.",
+      question: "Faut-il constituer une réserve de liquidation dans votre cas ?",
+      answer: "La réponse dépend de votre bénéfice, de votre rémunération et de la date à laquelle vous voulez sortir les fonds. Mika la tranche en un appel.",
+      secondary: { text: "Diagnostic gratuit", link: "/diagnostic/" },
+    },
     heroCta: { text: "Faire le point sur ma situation", link: BOOKING_URL },
     inlineCta: {
       title: "Chaque société est différente",
@@ -1067,6 +1086,12 @@ export const articleContent: Record<string, ArticleBody> = {
     ctaLabel: "Réserver un appel",
   },
   "remuneration-dirigeant-belgique": {
+    conversionCta: {
+      line: "Salaire, dividendes ou les deux : la bonne combinaison dépend de vos chiffres.",
+      question: "Vous rémunérez-vous de la façon la plus efficace ?",
+      answer: "Le bon équilibre entre salaire et dividendes dépend de votre bénéfice, de vos cotisations et de votre pension. Il se calcule, il ne se devine pas.",
+      secondary: { text: "Diagnostic gratuit", link: "/diagnostic/" },
+    },
     sections: [
       {
         paragraphs: [
@@ -1145,6 +1170,12 @@ export const articleContent: Record<string, ArticleBody> = {
     ctaLabel: "Découvrir notre service fiscalité",
   },
   "declaration-isoc-belgique": {
+    conversionCta: {
+      line: "Votre déclaration est-elle prête, ou faut-il encore demander un délai ?",
+      question: "Votre déclaration ISOC est-elle sous contrôle ?",
+      answer: "Délais, annexes, erreurs qui déclenchent un contrôle : un expert-comptable ITAA vérifie votre situation avant le dépôt.",
+      secondary: { text: "Diagnostic gratuit", link: "/diagnostic/" },
+    },
     sections: [
       {
         paragraphs: [
@@ -2357,6 +2388,12 @@ export const articleContent: Record<string, ArticleBody> = {
   },
 
   "frais-professionnels-deductibles-belgique": {
+    conversionCta: {
+      line: "Vos frais tiendraient-ils face à un contrôle ? Testez-les en trois minutes.",
+      question: "Vos frais professionnels sont-ils défendables ?",
+      answer: "Trente postes analysés, verdict immédiat sur ce qui passe et ce qui ne passe pas en charges.",
+      secondary: { text: "Frais défendables", link: "/frais-defendables/" },
+    },
     heroCta: { text: "Vérifier si ce frais est défendable", link: "/frais-defendables/" },
     sections: [
       {
@@ -3003,6 +3040,12 @@ export const articleContent: Record<string, ArticleBody> = {
   },
 
   "requalification-loyer-remuneration": {
+    conversionCta: {
+      line: "Le loyer que vous facturez à votre société dépasse-t-il la limite ? Le calcul prend deux minutes.",
+      question: "Votre loyer risque-t-il d'être requalifié ?",
+      answer: "Au-delà d'un certain montant, l'administration le traite comme une rémunération. Calculez votre limite, ou faites vérifier votre situation.",
+      secondary: { text: "Calculateur bureau à domicile", link: "/ressources/calculateur-bureau/" },
+    },
     heroCta: { text: "Faire le diagnostic de ma situation", link: BOOKING_URL },
     inlineCta: {
       title: "Chaque situation est différente",

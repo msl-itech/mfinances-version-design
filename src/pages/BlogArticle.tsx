@@ -191,6 +191,21 @@ export default function BlogArticle() {
       }
     : null;
 
+  const conversionCta = content.conversionCta;
+  const articleBookingUrl = new URL(buildUtmQuery(BOOKING_URL));
+  articleBookingUrl.searchParams.set("utm_content", "article");
+  // Insérer la ligne après la première section complète qui atteint un tiers du texte.
+  const sectionWordCounts = content.sections.map((section) =>
+    [...section.paragraphs, ...(section.list ?? []), ...(section.table?.rows.flat() ?? [])]
+      .join(" ").split(/\s+/).filter(Boolean).length
+  );
+  const firstThird = sectionWordCounts.reduce((sum, count) => sum + count, 0) / 3;
+  let cumulativeWords = 0;
+  const conversionAfterIndex = sectionWordCounts.findIndex((count) => {
+    cumulativeWords += count;
+    return cumulativeWords >= firstThird;
+  });
+
   const ctaLink = content.ctaLink || "/contact/#form";
   const ctaLabel = content.ctaLabel || "Parler à un expert";
 
@@ -555,7 +570,7 @@ export default function BlogArticle() {
               {(() => {
                 // Index de la section contenant le 2e heading (h2) — pour y insérer l'encadré de conversion
                 let calloutAfterIndex = -1;
-                if (content.inlineCta) {
+                if (content.inlineCta && !conversionCta) {
                   let h2Count = 0;
                   for (let j = 0; j < content.sections.length; j++) {
                     if (content.sections[j].heading) h2Count++;
@@ -635,6 +650,11 @@ export default function BlogArticle() {
                       </table>
                     </div>
                   )}
+                  {conversionCta && i === conversionAfterIndex && (
+                    <p data-cta-location="article" className="my-8 border-l-2 border-primary/30 pl-5 text-[15px] text-foreground/80 font-body italic leading-[1.8]">
+                      {conversionCta.line}
+                    </p>
+                  )}
                 </div>
               ));
               })()}
@@ -669,6 +689,28 @@ export default function BlogArticle() {
             )}
 
             {/* CTA in-article */}
+            {conversionCta ? (
+              <div data-cta-location="article" className="mt-12 bg-primary rounded-2xl p-6 md:p-8 text-center">
+                <h2 className="font-display text-[22px] md:text-[26px] text-primary-foreground mb-3 leading-tight">
+                  {conversionCta.question}
+                </h2>
+                <p className="text-primary-foreground/80 text-[15px] font-body leading-relaxed mb-6">
+                  {conversionCta.answer}
+                </p>
+                <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3">
+                  <Button variant="accent" className="rounded-full min-h-12 h-auto py-3 whitespace-normal" asChild>
+                    <a href={articleBookingUrl.toString()} target="_blank" rel="noopener noreferrer" data-cta-location="article">
+                      Réserver un appel <ArrowRight size={16} />
+                    </a>
+                  </Button>
+                  <Button variant="outline" className="rounded-full min-h-12 h-auto py-3 whitespace-normal bg-card" asChild>
+                    <Link to={conversionCta.secondary.link} data-cta-location="article">
+                      {conversionCta.secondary.text} <ArrowRight size={16} />
+                    </Link>
+                  </Button>
+                </div>
+              </div>
+            ) : (
             <div data-anim="fade-up" data-delay="0.14"  className="mt-12">
               <div className="bg-primary rounded-2xl p-8 text-center">
                 <h3 className="font-display text-[20px] text-primary-foreground mb-3">
@@ -691,6 +733,7 @@ export default function BlogArticle() {
                 </Button>
               </div>
             </div>
+            )}
 
               </div>{/* end article content */}
             </div>{/* end flex wrapper */}

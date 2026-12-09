@@ -139,3 +139,8 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Ajouter « Vous êtes… » avec six liens existants et bénéfices courts, sans image
 - [x] (Site) Afficher « Forfaits à partir de 275 € HTVA/mois » dans l’accroche avec lien vers les tarifs
 - [x] (Site) Vérifier les liens et le rendu sur ordinateur et mobile, montrer les captures sans publier
+
+## Étape 23 — Conversion sur six articles fiscaux
+- [x] (Site) Vérifier les articles et les destinations existantes
+- [x] (Site) Ajouter les textes demandés au premier tiers et en fin, sans modifier les paragraphes
+- [x] (Site) Vérifier les liens et montrer un article sur ordinateur et mobile, sans publier
