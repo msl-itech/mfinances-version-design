@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import Header from "@/components/Header";
@@ -555,13 +555,16 @@ export default function BlogArticle() {
               {(() => {
                 // Index de la section contenant le 2e heading (h2) — pour y insérer l'encadré de conversion
                 let calloutAfterIndex = -1;
-                if (content.inlineCta) {
+                if (content.inlineCta && !content.conversion) {
                   let h2Count = 0;
                   for (let j = 0; j < content.sections.length; j++) {
                     if (content.sections[j].heading) h2Count++;
                     if (h2Count === 2) { calloutAfterIndex = j; break; }
                   }
                 }
+                const conversionThreshold = content.sections.reduce((sum, section) => sum + section.paragraphs.reduce((n, p) => n + p.length, 0), 0) / 3;
+                let paragraphLength = 0;
+                let conversionInserted = false;
                 return content.sections.map((section, i) => (
                 <div data-anim="fade-up" data-delay="0.06 + i * 0.04" key={i} >
                   {section.heading && (
@@ -574,11 +577,26 @@ export default function BlogArticle() {
                       {section.subheading}
                     </h3>
                   )}
-                  {section.paragraphs.map((p, pi) => (
-                    <p key={pi} className="text-[15px] text-foreground/80 leading-[1.8] font-body mb-4">
+                  {section.paragraphs.map((p, pi) => {
+                    paragraphLength += p.length;
+                    const showConversion = !!content.conversion && !conversionInserted && paragraphLength >= conversionThreshold;
+                    if (showConversion) conversionInserted = true;
+                    return (
+                    <Fragment key={pi}>
+                    <p className="text-[15px] text-foreground/80 leading-[1.8] font-body mb-4">
                       {isArticle2026 ? <ArticleInline2026 text={p} /> : renderInlineLinks(p)}
                     </p>
-                  ))}
+                    {showConversion && content.conversion && (
+                      <div data-cta-location="article" className="my-8 border-l-2 border-primary/30 pl-5">
+                        <p className="text-[15px] italic text-foreground/80 leading-[1.8] font-body">
+                          {content.conversion.line}{" "}
+                          <a href={buildUtmQuery(`${BOOKING_URL}?utm_content=article`)} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline underline-offset-4">Réserver un appel</a>
+                        </p>
+                      </div>
+                    )}
+                    </Fragment>
+                    );
+                  })}
                   {section.list && (
                     <ul className="space-y-2 mb-4">
                       {section.list.map((item, li) => (
@@ -669,14 +687,28 @@ export default function BlogArticle() {
             )}
 
             {/* CTA in-article */}
-            <div data-anim="fade-up" data-delay="0.14"  className="mt-12">
+            <div data-anim="fade-up" data-delay="0.14" data-cta-location={content.conversion ? "article" : undefined} className="mt-12">
               <div className="bg-primary rounded-2xl p-8 text-center">
                 <h3 className="font-display text-[20px] text-primary-foreground mb-3">
-                  {content.ctaText || "Besoin d'un accompagnement ?"}
+                  {content.conversion?.question || content.ctaText || "Besoin d'un accompagnement ?"}
                 </h3>
                 <p className="text-primary-foreground/70 text-[14px] font-body mb-6">
-                  {content.ctaDescription || "Premier échange gratuit : nous analysons votre situation."}
+                  {content.conversion?.answer || content.ctaDescription || "Premier échange gratuit : nous analysons votre situation."}
                 </p>
+                {content.conversion ? (
+                  <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3">
+                    <Button variant="accent" className="rounded-full min-h-12 h-auto py-3 whitespace-normal" asChild>
+                      <a href={buildUtmQuery(`${BOOKING_URL}?utm_content=article`)} target="_blank" rel="noopener noreferrer" data-cta-location="article">
+                        Réserver un appel <ArrowRight size={16} className="ml-1 shrink-0" aria-hidden="true" />
+                      </a>
+                    </Button>
+                    <Button variant="outline" className="rounded-full min-h-12 h-auto py-3 whitespace-normal bg-background" asChild>
+                      <Link to={content.conversion.secondaryLink} data-cta-location="article">
+                        {content.conversion.secondaryLabel} <ArrowRight size={16} className="ml-1 shrink-0" aria-hidden="true" />
+                      </Link>
+                    </Button>
+                  </div>
+                ) : (
                 <Button variant="accent" className="rounded-full" asChild>
                   {ctaLink.startsWith("http") ? (
                     <a href={buildUtmQuery(ctaLink)} target="_blank" rel="noopener noreferrer" data-cta-location="article_fin">
@@ -689,6 +721,7 @@ export default function BlogArticle() {
                     </Link>
                   )}
                 </Button>
+                )}
               </div>
             </div>
 
