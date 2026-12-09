@@ -106,8 +106,8 @@ export default function Asbl() {
   return (
     <div ref={root} className="min-h-screen">
       <SEOHead
-        title="Expert-Comptable ASBL à Bruxelles | MFinances"
-        description="Comptabilité, subsides, obligations légales et accompagnement pour ASBL en Belgique. Cabinet MFinances, Bruxelles."
+        title="Comptable pour ASBL à Bruxelles : vos obligations"
+        description="Comptabilité simplifiée ou en partie double, comptes annuels, mandats. Un expert-comptable ITAA qui connaît les ASBL, avec un tarif adapté."
         canonical="https://mfinances.be/qui-nous-accompagnons/asbl/"
         schemaJson={breadcrumbJsonLd}
       />

@@ -98,8 +98,8 @@ export default function Fiscalite() {
   return (
     <div ref={root} className="min-h-screen">
       <SEOHead
-        title="Optimisation Fiscale pour TPE à Bruxelles | MFinances"
-        description="Optimisation fiscale ISOC, IPP, TVA et planification patrimoniale pour dirigeants de TPE en Belgique. Cabinet MFinances, Bruxelles. Consultation gratuite."
+        title="Fiscalité des sociétés en Belgique : ISOC, TVA, dividendes"
+        description="Réserve de liquidation, VVPRbis, rémunération du dirigeant : les leviers légaux pour payer le juste impôt. Expert-comptable ITAA à Bruxelles."
         canonical="https://mfinances.be/services/fiscalite/"
         schemaJson={[breadcrumbJsonLd, faqJsonLd, createServiceSchema({ name: "Conseil fiscal & optimisation", serviceType: "Conseil fiscal", url: "https://mfinances.be/services/fiscalite/", description: "Optimisation fiscale ISOC, IPP, TVA et planification patrimoniale pour dirigeants de TPE." })]}
       />

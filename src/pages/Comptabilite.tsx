@@ -160,8 +160,8 @@ export default function Comptabilite() {
   return (
     <div ref={root} className="min-h-screen">
       <SEOHead
-        title="Comptabilité sur Odoo pour TPE à Bruxelles | MFinances"
-        description="Comptabilité claire et proactive intégrée dans Odoo : encodage automatisé, déclarations fiscales et tableaux de bord. MFinances, Bruxelles."
+        title="Comptabilité sur Odoo pour PME belges | MFinances"
+        description="Cabinet ITAA à Bruxelles spécialisé Odoo : tenue complète, TVA, bilan et tableaux de bord. Vos chiffres à jour, pas seulement vos déclarations."
         canonical="https://mfinances.be/services/comptabilite/"
         schemaJson={[breadcrumbJsonLd, faqJsonLd, createServiceSchema({ name: "Comptabilité pour TPE (sur Odoo)", serviceType: "Comptabilité", url: "https://mfinances.be/services/comptabilite/", description: "Comptabilité claire et proactive intégrée dans Odoo : encodage automatisé, déclarations fiscales et tableaux de bord." })]}
       />

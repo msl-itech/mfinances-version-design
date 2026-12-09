@@ -197,8 +197,8 @@ export default function Services() {
   return (
     <div ref={root} className="min-h-screen">
       <SEOHead
-        title="Comptabilité et pilotage à Bruxelles | MFinances"
-        description="Explorez nos services pour TPE à Bruxelles : comptabilité, fiscalité, contrôle de gestion, trésorerie et DAF externalisé. Choisissez selon vos besoins."
+        title="Comptabilité et pilotage financier | MFinances Bruxelles"
+        description="Comptabilité Odoo, fiscalité, trésorerie prévisionnelle et contrôle de gestion pour TPE belges. Quatre forfaits, du légal au pilotage complet."
         canonical="https://mfinances.be/services/"
         schemaJson={breadcrumbJsonLd}
       />

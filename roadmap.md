@@ -129,3 +129,7 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Vérifier les 15 adresses exactes des sources et cibles
 - [x] (Site) Insérer ou adapter les 11 liens dans le texte, sans doublon vers une même cible
 - [x] (Site) Vérifier les 11 liens par clic dans le navigateur, sans doublon dans le texte ; test des liens internes réussi et phrases modifiées récapitulées
+
+## Étape 20 — Titres et descriptions Google de 8 pages (09/12/2026)
+- [x] (Site) Remplacer le titre et la description des 8 pages listées, sans toucher au contenu visible
+- [x] (Site) Vérifier dans le navigateur et chercher les titres en double sur tout le site (96 pages, aucun doublon)

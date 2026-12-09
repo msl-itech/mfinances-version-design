@@ -282,8 +282,8 @@ export const blogArticles: BlogArticle[] = [
     categorySlug: "fiscalite-belgique",
     published: true,
     date: "2026-01-20",
-    seoTitle: "Déclaration ISOC Belgique | Guide Sans Surprise",
-    metaDescription: "Comment préparer sa déclaration ISOC en Belgique, éviter les erreurs courantes et optimiser sa charge fiscale. Guide pratique pour dirigeants de sociétés.",
+    seoTitle: "Déclaration ISOC : délais 2026 et erreurs à éviter",
+    metaDescription: "Quand déposer, comment obtenir un délai, quelles erreurs coûtent cher. Le guide d'un expert-comptable ITAA pour les sociétés belges.",
   },
   // ── CRÉATION D'ENTREPRISE ──
   {
@@ -309,8 +309,8 @@ export const blogArticles: BlogArticle[] = [
     date: "2026-01-10",
     dateModified: "2026-10-23",
     canonical: "https://mfinances.be/blog/creation-societe/creer-srl-belgique-2026/",
-    seoTitle: "Créer une SRL en Belgique en 2026 : étapes et budget",
-    metaDescription: "Préparez votre SRL en 2026 : financement initial, plan financier, notaire, BCE, TVA et facturation électronique. Exemple de budget belge.",
+    seoTitle: "Créer une SRL en Belgique en 2026 : étapes et coûts",
+    metaDescription: "Les étapes réelles pour créer votre SRL : plan financier, notaire, BCE, TVA. Délais, budget complet et pièges courants, par un expert-comptable ITAA.",
   },
   {
     slug: "cout-creation-societe-belgique",
