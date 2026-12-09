@@ -133,3 +133,9 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 ## Étape 20 — Titres et descriptions Google de 8 pages (09/12/2026)
 - [x] (Site) Remplacer le titre et la description des 8 pages listées, sans toucher au contenu visible
 - [x] (Site) Vérifier dans le navigateur et chercher les titres en double sur tout le site (96 pages, aucun doublon)
+
+## Étape 21 — Orientation depuis l’accueil (09/12/2026)
+- [x] (Site) Analyser le premier écran sur ordinateur et mobile avant modification
+- [x] (Site) Ajouter « Vous êtes… » avec six liens existants et bénéfices courts, sans image
+- [x] (Site) Afficher « Forfaits à partir de 275 € HTVA/mois » dans l’accroche avec lien vers les tarifs
+- [x] (Site) Vérifier les liens et le rendu sur ordinateur et mobile, montrer les captures sans publier

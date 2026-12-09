@@ -332,6 +332,13 @@ export default function AccueilV2() {
                       <Link to="/diagnostic/">Diagnostic gratuit</Link>
                     </Button>
                   </div>
+                  <Link
+                    to="/tarifs/"
+                    className="mt-4 inline-flex min-h-12 items-center gap-2 text-[14px] text-primary-foreground underline underline-offset-4 hover:text-primary-foreground/80"
+                  >
+                    Forfaits à partir de 275 € HTVA/mois
+                    <ArrowRight size={14} aria-hidden="true" className="shrink-0" />
+                  </Link>
                 </div>
               </div>
 
@@ -416,6 +423,30 @@ export default function AccueilV2() {
             </div>
           </div>
 
+        </section>
+
+        <section aria-labelledby="vous-etes-title" className="bg-background py-8 md:py-10 border-b border-border/60">
+          <div className="container-mf">
+            <h2 id="vous-etes-title" className="font-display text-[28px] md:text-[36px] text-primary mb-5">Vous êtes…</h2>
+            <nav aria-label="Votre activité" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8">
+              {[
+                { label: "Indépendant ou startup", benefit: "Démarrez avec une comptabilité claire", href: "/qui-nous-accompagnons/independants-et-startups/" },
+                { label: "Commerce ou horeca", benefit: "Gardez le cap sur vos marges", href: "/qui-nous-accompagnons/commerce-et-horeca/" },
+                { label: "Profession de santé", benefit: "Concentrez-vous sur vos patients", href: "/qui-nous-accompagnons/professions-de-sante/" },
+                { label: "ASBL", benefit: "Comptes annuels et subsides en règle", href: "/qui-nous-accompagnons/asbl/" },
+                { label: "Société de management", benefit: "Structurez votre rémunération et votre fiscalité", href: "/qui-nous-accompagnons/societe-de-management/" },
+                { label: "Société en veille", benefit: "Restez en règle sans activité", href: "/societe-en-veille/" },
+              ].map(({ label, benefit, href }) => (
+                <Link key={href} to={href} className="group flex min-h-12 items-center justify-between gap-4 border-b border-border py-4 text-primary hover:bg-primary/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-4">
+                  <span className="min-w-0 text-[14px] leading-relaxed">
+                    <span className="block font-semibold">{label}</span>
+                    <span className="block text-foreground/70">{benefit}</span>
+                  </span>
+                  <ArrowUpRight size={18} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </Link>
+              ))}
+            </nav>
+          </div>
         </section>
 
         {/* ============== 01.5 · 3 FAÇONS DE COMMENCER ============== */}
