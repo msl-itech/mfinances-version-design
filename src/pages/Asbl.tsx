@@ -107,7 +107,7 @@ export default function Asbl() {
     <div ref={root} className="min-h-screen">
       <SEOHead
         title="Comptable pour ASBL à Bruxelles : vos obligations"
-        description="Comptabilité simplifiée ou en partie double, comptes annuels, mandats. Un expert-comptable ITAA qui connaît les ASBL, avec un tarif adapté."
+        description="Comptabilité simplifiée ou en partie double, comptes annuels, subsides et mandats. Un expert-comptable ITAA qui connaît les ASBL belges."
         canonical="https://mfinances.be/qui-nous-accompagnons/asbl/"
         schemaJson={breadcrumbJsonLd}
       />

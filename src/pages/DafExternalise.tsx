@@ -131,7 +131,7 @@ export default function DafExternalise() {
     <div ref={root} className="min-h-screen">
       <SEOHead
         title="Directeur financier externalisé pour TPE en Belgique"
-        description="Un DAF à temps partiel pour piloter marges, trésorerie et décisions, sans recruter. Cabinet d'expertise comptable ITAA à Uccle, Bruxelles."
+        description="Un DAF à temps partiel pour piloter marges, trésorerie et décisions, sans recruter. 150 € HTVA/h, réservé aux clients Excellence."
         canonical="https://mfinances.be/services/daf-externalise/"
         schemaJson={[breadcrumbJsonLd, faqJsonLd, createServiceSchema({ name: "DAF externalisé (direction financière à temps partiel)", serviceType: "Direction financière externalisée", url: "https://mfinances.be/services/daf-externalise/", description: "Un copilote financier à temps partiel pour vos décisions stratégiques." })]}
       />

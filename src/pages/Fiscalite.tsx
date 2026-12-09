@@ -99,7 +99,7 @@ export default function Fiscalite() {
     <div ref={root} className="min-h-screen">
       <SEOHead
         title="Fiscalité des sociétés en Belgique : ISOC, TVA, dividendes"
-        description="Réserve de liquidation, VVPRbis, rémunération du dirigeant : les leviers légaux pour payer le juste impôt. Expert-comptable ITAA à Bruxelles."
+        description="Réserve de liquidation, VVPRbis, rémunération du dirigeant : les leviers légaux pour payer le juste impôt. Diagnostic gratuit en ligne."
         canonical="https://mfinances.be/services/fiscalite/"
         schemaJson={[breadcrumbJsonLd, faqJsonLd, createServiceSchema({ name: "Conseil fiscal & optimisation", serviceType: "Conseil fiscal", url: "https://mfinances.be/services/fiscalite/", description: "Optimisation fiscale ISOC, IPP, TVA et planification patrimoniale pour dirigeants de TPE." })]}
       />
