@@ -139,5 +139,3 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Ajouter « Vous êtes… » avec six liens existants et bénéfices courts, sans image
 - [x] (Site) Afficher « Forfaits à partir de 275 € HTVA/mois » dans l’accroche avec lien vers les tarifs
 - [x] (Site) Vérifier les liens et le rendu sur ordinateur et mobile, montrer les captures sans publier
-
-- [x] (Site) Regrouper les deux blocs de profils : bénéfices mis en avant dans « Vous êtes… », ancien « Pour qui » retiré et accès à tous les profils conservé ; liens vérifiés sur ordinateur et mobile
