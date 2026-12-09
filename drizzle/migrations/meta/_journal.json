@@ -64,6 +64,13 @@
       "when": 1796124000871,
       "tag": "0008_link_check_nightly",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796835299445,
+      "tag": "0009_chatbot_lead_failed_event",
+      "breakpoints": true
     }
   ]
 }

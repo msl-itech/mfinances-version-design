@@ -29,7 +29,8 @@ export type ChatbotEventType =
   | "diagnostic_click"
   | "guide_click"
   | "contact_click"
-  | "lead_submitted";
+  | "lead_submitted"
+  | "lead_failed";
 
 export async function trackChatbotEvent(eventType: ChatbotEventType): Promise<void> {
   try {

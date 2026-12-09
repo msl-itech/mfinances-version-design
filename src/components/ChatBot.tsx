@@ -45,7 +45,6 @@ import {
   PROACTIVE_MESSAGES,
   WELCOME_TEXT,
   escapeHtml,
-  leadFailureText,
   leadSuccessText,
 } from "@/lib/chatbot-copy";
 
@@ -531,19 +530,20 @@ export default function ChatBot() {
         `<p><strong>Résumé conversation :</strong></p>`,
         `<pre>${e2(conversationSummary)}</pre>`,
       ].join(""),
-    }).catch(() => ({ success: true as const, message: "fallback" as const }));
+    }).catch(() => null);
 
     setLeadSending(false);
     setShowLeadCapture(false);
     setLeadSubmitted(true);
 
-    if (result.message === "ok") {
+    if (result?.message === "ok") {
       trackEvent("contact_form_submit");
       trackChatbotEvent("lead_submitted");
       setMessages((prev) => [...prev, { role: "assistant", content: leadSuccessText(email, chatBookingUrl()) }]);
     } else {
       // Envoi impossible : on ne promet pas de rappel, on donne le téléphone et le rendez-vous.
-      setMessages((prev) => [...prev, { role: "assistant", content: leadFailureText(chatBookingUrl()) }]);
+      trackChatbotEvent("lead_failed");
+      setMessages((prev) => [...prev, { role: "assistant", content: `Je n'ai pas pu transmettre votre demande. Appelez Mika au +32 2 886 05 50 ou [réservez directement un appel](${chatBookingUrl()}).` }]);
     }
   };
 
