@@ -418,6 +418,7 @@ export default function NotreOrganisation() {
               <p className="text-primary-foreground/85 text-[14px] sm:text-[15.5px] md:text-[17.5px] leading-[1.7] sm:leading-[1.75] font-body mb-6 sm:mb-8 max-w-[600px]">
                 Pour qu'un chef d'entreprise pilote en toute clarté, la finance ne peut plus être fragmentée.
                 Nous avons réuni l'<strong>expertise comptable ITAA</strong>, le <strong>traitement opérationnel des données</strong> et l'<strong>intégration Odoo</strong> au sein d'une même dynamique au service de vos décisions.
+                {" "}Suivez les projets qui font vivre cette organisation dans <Link to="/newsroom/" className="underline underline-offset-4">l'actualité du cabinet</Link>.
               </p>
 
               {/* Boutons d'action */}

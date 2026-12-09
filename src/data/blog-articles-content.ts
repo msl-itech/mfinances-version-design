@@ -46,6 +46,7 @@ export const articleContent: Record<string, ArticleBody> = {
         paragraphs: [
           "Vous avez clôturé le mois avec un bénéfice positif. Et pourtant, en fin de semaine, votre compte bancaire est dans le rouge. Pour dater les risques, construisez un [prévisionnel de trésorerie sur treize semaines](/blog/tresorerie/anticiper-flux-tresorerie/).",
           "C'est le paradoxe le plus courant chez les dirigeants de TPE en croissance — et l'un des plus mal compris. Pas parce que vous êtes mauvais gestionnaire. Parce que bénéfice et trésorerie sont deux choses fondamentalement différentes, et qu'on ne vous l'a jamais expliqué clairement.",
+          "Comprendre ce décalage aide à expliquer [pourquoi il n'y a jamais d'argent sur le compte](/blog/tresorerie/pourquoi-pas-argent-sur-compte/), même quand l'activité est rentable.",
         ],
       },
       {
@@ -593,6 +594,7 @@ export const articleContent: Record<string, ArticleBody> = {
         heading: "KPI 2 — Besoin en fonds de roulement (BFR)",
         paragraphs: [
           "Formule : stocks + créances clients - dettes fournisseurs. Le BFR mesure le cash immobilisé dans votre cycle d'exploitation. Seuil d'alerte : si le BFR augmente plus vite que le CA, votre croissance consomme plus de cash qu'elle n'en génère.",
+          "Pour appliquer cette formule à votre activité, voyez [comment calculer son besoin en fonds de roulement](/blog/tresorerie/bfr-definition-formule-tpe/).",
         ],
       },
       {
@@ -737,9 +739,9 @@ export const articleContent: Record<string, ArticleBody> = {
         heading: "Définition en bref",
         paragraphs: [
           "Le VVPRbis (Verlaagde Voorheffing / Précompte Réduit bis) est un régime fiscal belge qui permet aux PME de distribuer des dividendes à un taux de précompte mobilier réduit — 18 % au lieu de 30 % standard (taux relevé de 15 % à 18 % par la réforme fiscale de 2026) — sous certaines conditions. Régime transitoire selon la date de l'apport : pour les apports antérieurs à 2026, un taux intermédiaire de 20 % s'applique au 2ᵉ exercice, puis 18 % ; pour les apports réalisés à partir de 2026, ce taux intermédiaire de 20 % disparaît (30 % au 2ᵉ exercice) et le taux réduit de 18 % s'applique dès le 3ᵉ exercice suivant l'apport. C'est l'un des leviers d'[optimisation fiscale](/services/fiscalite/) les plus efficaces pour les dirigeants de PME belges qui souhaitent se rémunérer via dividendes.",
+          "Pour détailler les conditions et le régime transitoire, consultez [le guide complet du VVPRbis en 2026](/blog/fiscalite-belgique/vvprbis-guide-complet-2026/).",
         ],
         relatedLinks: [
-          { text: "VVPRbis 2026 : guide complet avec regime transitoire et exemple chiffre", link: "/blog/fiscalite-belgique/vvprbis-guide-complet-2026/" },
           { text: "Réserve de liquidation : le mécanisme fiscal à connaître", link: "/blog/fiscalite-belgique/reserve-liquidation-belgique/" },
           { text: "Requalification du loyer : comment l'éviter", link: "/blog/fiscalite-belgique/requalification-loyer-remuneration/" },
           { text: "Nos services fiscalité", link: "/services/fiscalite/" },
@@ -932,7 +934,6 @@ export const articleContent: Record<string, ArticleBody> = {
         ],
         relatedLinks: [
           { text: "VVPRbis : dividendes à taux réduit pour les PME", link: "/blog/fiscalite-belgique/vvprbis-belgique/" },
-          { text: "VVPRbis 2026 : guide complet avec exemple chiffre", link: "/blog/fiscalite-belgique/vvprbis-guide-complet-2026/" },
           { text: "Requalification du loyer : comment l'éviter", link: "/blog/fiscalite-belgique/requalification-loyer-remuneration/" },
           { text: "Nos services fiscalité", link: "/services/fiscalite/" },
         ],
@@ -984,6 +985,7 @@ export const articleContent: Record<string, ArticleBody> = {
       {
         paragraphs: [
           "Le [VVPRbis](/blog/fiscalite-belgique/vvprbis-belgique/) permet une distribution plus rapide, sans cotisation préalable, mais exige des actions nouvelles émises dans certaines conditions. La réserve de liquidation est accessible à toute PME, sans condition sur le capital, mais demande patience et rigueur comptable. Les deux mécanismes ne s'excluent pas : beaucoup de PME les combinent.",
+          "Avant de comparer ces deux mécanismes, retrouvez leurs conditions dans [le guide complet du VVPRbis en 2026](/blog/fiscalite-belgique/vvprbis-guide-complet-2026/).",
         ],
       },
       {
@@ -1076,6 +1078,7 @@ export const articleContent: Record<string, ArticleBody> = {
         paragraphs: [
           "Le salaire — Soumis à l'IPP (jusqu'à 50 %) et aux cotisations sociales. Déductible comme charge pour la société. Ouvre des droits sociaux (maladie, pension). C'est la base obligatoire de toute rémunération de dirigeant.",
           "Les dividendes — Soumis au précompte mobilier (30 % standard ; 18 % avec le VVPRbis depuis la réforme 2026, un taux transitoire de 20 % subsistant pour certains apports antérieurs à 2026). Distribués sur bénéfice après ISOC. Pas de cotisations sociales. Intéressant au-delà du salaire minimum obligatoire.",
+          "Pour vérifier les conditions applicables à vos dividendes, consultez [le guide complet du VVPRbis en 2026](/blog/fiscalite-belgique/vvprbis-guide-complet-2026/).",
           "Les avantages en nature — Voiture de société, GSM, ordinateur — soumis à l'IPP sur la valeur ATN forfaitaire. Souvent plus avantageux que l'équivalent en salaire net.",
         ],
       },
@@ -1509,6 +1512,7 @@ export const articleContent: Record<string, ArticleBody> = {
           "Votre comptable vous dit que vous êtes rentable. Votre banquier voit des bénéfices. Et vous, vous vérifiez votre compte bancaire avec appréhension à chaque fin de mois.",
           "Ce n'est pas une contradiction. C'est une mécanique financière que 60% des dirigeants de TPE ne comprennent pas — parce que personne ne la leur a jamais expliquée simplement.",
           "Le bénéfice est ce que vous avez gagné sur le papier. La trésorerie est l'argent disponible sur votre compte maintenant. Les deux ne sont jamais identiques. Et l'écart entre les deux peut vous coûter très cher.",
+          "Pour identifier les causes de ce décalage dans votre activité, voyez [pourquoi il n'y a jamais d'argent sur le compte](/blog/tresorerie/pourquoi-pas-argent-sur-compte/).",
         ],
       },
       {
@@ -1579,6 +1583,7 @@ export const articleContent: Record<string, ArticleBody> = {
         paragraphs: [
           "Le stress de fin de mois vient presque toujours de la même source : l'absence de visibilité. Vous ne savez pas avec certitude ce que sera votre solde dans 15 jours. Vous réagissez à ce qui se passe plutôt que d'anticiper.",
           "Ce n'est pas un problème de revenus. Des dirigeants avec d'excellents chiffres vivent ce stress — parce que leurs clients paient tard, parce qu'ils n'ont pas de prévisionnel, parce que leurs charges fiscales arrivent en surprise.",
+          "Comprendre [pourquoi il n'y a jamais d'argent sur le compte](/blog/tresorerie/pourquoi-pas-argent-sur-compte/) permet de mettre des causes concrètes derrière cette inquiétude.",
         ],
       },
       {
@@ -1964,6 +1969,7 @@ export const articleContent: Record<string, ArticleBody> = {
         paragraphs: [
           "Vous avez décroché un rendez-vous avec votre conseiller bancaire. Crédit d'investissement, ligne de crédit, leasing — peu importe. La première chose qu'il va analyser, c'est votre BFR. Et si vous n'êtes pas préparé à cette question, vous perdez votre crédibilité avant même d'avoir parlé de votre projet.",
           "Ce guide vous explique ce que votre banquier cherche vraiment derrière ce chiffre, comment interpréter votre propre BFR, et les 3 leviers pour améliorer votre position avant de vous asseoir en face de lui.",
+          "Avant de préparer vos chiffres, voyez [comment calculer son besoin en fonds de roulement](/blog/tresorerie/bfr-definition-formule-tpe/).",
         ],
       },
       {
@@ -2205,7 +2211,7 @@ export const articleContent: Record<string, ArticleBody> = {
         "heading": "Recrutement : distinguer coût, BFR et besoin de trésorerie",
         "paragraphs": [
           "Avant d'engager un salarié dans une TPE belge, il faut tester deux questions différentes : la contribution attendue couvre-t-elle son coût et l'entreprise peut-elle financer le délai avant les premiers encaissements ? Un salaire supplémentaire augmente les sorties de trésorerie, mais ne fait pas automatiquement augmenter le BFR comptable du même montant. Le BFR simplifié correspond aux stocks plus créances clients moins dettes fournisseurs. Une embauche peut accroître ces postes si elle accompagne davantage d'activité ; équipement et pertes de démarrage relèvent aussi d'autres besoins de financement.",
-          "Cette distinction évite d'additionner un budget salarial et des créances déjà prises en compte sans expliquer le modèle. Un poste administratif peut améliorer la facturation et réduire les retards clients ; son effet sur le BFR peut alors être favorable tout en ajoutant un coût fixe. Un commercial peut générer des ventes nouvelles mais des recettes différées. Un technicien peut débloquer la production avec un besoin supplémentaire de stocks. L'article sur [la définition et la formule du BFR](/blog/tresorerie/bfr-definition-formule-tpe/) donne les repères comptables nécessaires.",
+          "Cette distinction évite d'additionner un budget salarial et des créances déjà prises en compte sans expliquer le modèle. Un poste administratif peut améliorer la facturation et réduire les retards clients ; son effet sur le BFR peut alors être favorable tout en ajoutant un coût fixe. Un commercial peut générer des ventes nouvelles mais des recettes différées. Un technicien peut débloquer la production avec un besoin supplémentaire de stocks. Pour poser les repères comptables avant l'embauche, voyez [comment calculer son besoin en fonds de roulement](/blog/tresorerie/bfr-definition-formule-tpe/).",
           "L'objectif n'est pas de rendre le recrutement impossible, mais de choisir une date et un financement cohérents. La décision doit préciser salaire, calendrier de montée en charge, capacité disponible et hypothèses de règlement clients. Les exemples ci-dessous sont fictifs ; ce ne sont ni des cas MFinances vérifiés ni des barèmes belges. Le [DAF externalisé et ses missions de décision](/blog/daf-externalise/daf-externalise-definition/) peut aider à comparer les scénarios et à documenter les raisons d'une embauche immédiate, progressive ou différée."
         ]
       },

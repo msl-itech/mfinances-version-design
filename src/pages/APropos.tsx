@@ -577,6 +577,7 @@ export default function APropos() {
               </p>
               <p className="text-muted-foreground text-[15px] leading-[1.75] mb-8">
                 MFINANCES s'appuie pour cela sur une organisation intégrée réunissant expertise comptable, traitement de la donnée financière et maîtrise d'Odoo. Chaque pôle intervient là où il apporte le plus de valeur, sous une responsabilité clairement définie.
+                {" "}Retrouvez les projets et les évolutions de notre équipe dans <Link to="/newsroom/" className="underline underline-offset-4">l'actualité du cabinet</Link>.
               </p>
               <Button variant="accent" size="default" className="rounded-full" asChild>
                 <Link
