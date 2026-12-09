@@ -22,12 +22,6 @@ import {
   ArrowRight,
   Star,
   BarChart2,
-  Rocket,
-  Store,
-  HeartPulse,
-  HandHeart,
-  Building2,
-  PauseCircle,
   Briefcase,
   TrendingUp,
   Eye,
@@ -64,7 +58,16 @@ import imgTresorerie400 from "@/assets/service-tresorerie-400.webp";
 import avatarMika from "@/assets/avatar-mika-96.webp";
 import avatarEquipe from "@/assets/avatar-equipe-96.webp";
 import avatarDaf from "@/assets/avatar-daf-96.webp";
-
+import audIndependants from "@/assets/audience-independants.webp";
+import audIndependants400 from "@/assets/audience-independants-400.webp";
+import audHoreca from "@/assets/audience-commerce-horeca.webp";
+import audHoreca400 from "@/assets/audience-commerce-horeca-400.webp";
+import audSante from "@/assets/audience-sante.webp";
+import audSante400 from "@/assets/audience-sante-400.webp";
+import audCroissance from "@/assets/audience-croissance.webp";
+import audCroissance400 from "@/assets/audience-croissance-400.webp";
+import audPromoteurs from "@/assets/audience-promoteurs.webp";
+import audPromoteurs400 from "@/assets/audience-promoteurs-400.webp";
 
 /* ============================================================
    DATA : texts copied verbatim from the V1 homepage sections
@@ -137,6 +140,15 @@ const steps = [
   { num: "01", icon: Search, title: "Comprendre", desc: "Nous analysons votre situation réelle. Vous savez enfin où vous en êtes, sans jargon." },
   { num: "02", icon: Settings, title: "Structurer", desc: "Budget, tableaux de bord, prévisionnel. Votre entreprise a enfin un vrai cockpit financier." },
   { num: "03", icon: Zap, title: "Anticiper", desc: "Chaque mois, on challenge vos décisions. Vous pilotez avec un temps d'avance." },
+];
+
+// V1 — AudienceSection
+const audiences = [
+  { label: "Indépendants & Startups", href: "/qui-nous-accompagnons/independants-et-startups/", image: audIndependants, imageSmall: audIndependants400, tag: "Démarrage", alt: "Indépendant travaillant sur son ordinateur portable dans un espace de coworking" },
+  { label: "Commerce & Horeca", href: "/qui-nous-accompagnons/commerce-et-horeca/", image: audHoreca, imageSmall: audHoreca400, tag: "Terrain", alt: "Gérant de restaurant consultant des documents dans son établissement" },
+  { label: "Professions de santé", href: "/qui-nous-accompagnons/professions-de-sante/", image: audSante, imageSmall: audSante400, tag: "Libéral", alt: "Professionnel de santé souriant avec un stéthoscope autour du cou" },
+  { label: "Entreprises en croissance", href: "/qui-nous-accompagnons/entreprises-en-croissance/", image: audCroissance, imageSmall: audCroissance400, tag: "Scale-up", alt: "Réunion de pilotage autour d'une table avec un graphique de croissance projeté à l'écran" },
+  { label: "Promoteurs immobiliers", href: "/qui-nous-accompagnons/promoteurs-immobiliers/", image: audPromoteurs, imageSmall: audPromoteurs400, tag: "Immobilier", alt: "Promoteur immobilier en casque lisant des plans sur un chantier" },
 ];
 
 // V1 — PricingSection
@@ -413,23 +425,22 @@ export default function AccueilV2() {
 
         </section>
 
-        <section aria-labelledby="vous-etes-title" className="bg-background py-10 md:py-14 border-b border-border/60">
+        <section aria-labelledby="vous-etes-title" className="bg-background py-8 md:py-10 border-b border-border/60">
           <div className="container-mf">
-            <h2 id="vous-etes-title" className="font-display text-[32px] md:text-[44px] text-primary mb-7">Vous <span className="italic">êtes…</span></h2>
-            <nav aria-label="Votre activité" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <h2 id="vous-etes-title" className="font-display text-[28px] md:text-[36px] text-primary mb-5">Vous êtes…</h2>
+            <nav aria-label="Votre activité" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8">
               {[
-                { icon: Rocket, label: "Indépendant ou startup", benefit: "Démarrez avec une comptabilité claire", href: "/qui-nous-accompagnons/independants-et-startups/" },
-                { icon: Store, label: "Commerce ou horeca", benefit: "Gardez le cap sur vos marges", href: "/qui-nous-accompagnons/commerce-et-horeca/" },
-                { icon: HeartPulse, label: "Profession de santé", benefit: "Concentrez-vous sur vos patients", href: "/qui-nous-accompagnons/professions-de-sante/" },
-                { icon: HandHeart, label: "ASBL", benefit: "Comptes annuels et subsides en règle", href: "/qui-nous-accompagnons/asbl/" },
-                { icon: Building2, label: "Société de management", benefit: "Structurez votre rémunération et votre fiscalité", href: "/qui-nous-accompagnons/societe-de-management/" },
-                { icon: PauseCircle, label: "Société en veille", benefit: "Restez en règle sans activité", href: "/societe-en-veille/" },
-              ].map(({ icon: Icon, label, benefit, href }) => (
-                <Link key={href} to={href} className="group flex min-h-36 items-center gap-4 rounded-2xl border border-border bg-card p-5 text-primary transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-4">
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/5 group-hover:bg-primary-foreground/10"><Icon size={24} strokeWidth={1.5} aria-hidden="true" /></span>
-                  <span className="min-w-0 flex-1 text-[14px] leading-relaxed">
-                    <span className="block font-semibold mb-1">{label}</span>
-                    <span className="block text-foreground/70 group-hover:text-primary-foreground/90">{benefit}</span>
+                { label: "Indépendant ou startup", benefit: "Démarrez avec une comptabilité claire", href: "/qui-nous-accompagnons/independants-et-startups/" },
+                { label: "Commerce ou horeca", benefit: "Gardez le cap sur vos marges", href: "/qui-nous-accompagnons/commerce-et-horeca/" },
+                { label: "Profession de santé", benefit: "Concentrez-vous sur vos patients", href: "/qui-nous-accompagnons/professions-de-sante/" },
+                { label: "ASBL", benefit: "Comptes annuels et subsides en règle", href: "/qui-nous-accompagnons/asbl/" },
+                { label: "Société de management", benefit: "Structurez votre rémunération et votre fiscalité", href: "/qui-nous-accompagnons/societe-de-management/" },
+                { label: "Société en veille", benefit: "Restez en règle sans activité", href: "/societe-en-veille/" },
+              ].map(({ label, benefit, href }) => (
+                <Link key={href} to={href} className="group flex min-h-12 items-center justify-between gap-4 border-b border-border py-4 text-primary hover:bg-primary/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-4">
+                  <span className="min-w-0 text-[14px] leading-relaxed">
+                    <span className="block font-semibold">{label}</span>
+                    <span className="block text-foreground/70">{benefit}</span>
                   </span>
                   <ArrowUpRight size={18} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
@@ -636,6 +647,87 @@ export default function AccueilV2() {
                   <ArrowRight size={16} className="ml-1 transition-transform group-hover:translate-x-1" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* ============== 05 · POUR QUI (V1 AudienceSection text) ============== */}
+        <section className="py-10 md:py-14 relative overflow-hidden">
+          <div
+            aria-hidden="true" data-anim="text-scrub"
+            className="absolute inset-x-0 top-8 text-center font-display italic font-bold text-[140px] md:text-[240px] leading-none text-primary/[0.03] pointer-events-none select-none whitespace-nowrap"
+          >
+            Pour qui
+          </div>
+          <div className="container-mf relative">
+            <div className="max-w-[820px] mx-auto text-center mb-14">
+              <div className="inline-flex items-center gap-4 mb-5">
+                <span className="font-display text-[14px] text-accent font-bold tracking-wider">— 05</span>
+                <span className="text-[11px] uppercase tracking-[0.22em] text-foreground font-semibold">
+                  Pour qui
+                </span>
+              </div>
+              <h2 className="font-display text-[32px] md:text-[46px] leading-[1.05]" data-anim="split">
+                Nous accompagnons les dirigeants qui ont décidé de <span className="text-accent italic">grandir.</span>
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4" data-anim="stagger" data-stagger="0.08">
+              {audiences.map((a, i) => (
+                <Link
+                  key={a.label}
+                  to={a.href}
+                  data-tilt
+                  data-tilt-max="7"
+                  className="group relative rounded-3xl overflow-hidden block aspect-[3/4] md:aspect-[3/4.4] transition-shadow duration-500 shadow-[0_8px_24px_rgba(27,43,94,0.06)] hover:shadow-[0_28px_70px_rgba(27,43,94,0.22)]"
+                >
+                  <ResponsiveImage
+                    src={a.image}
+                    srcSmall={a.imageSmall}
+                    srcLarge={a.image}
+                    displayWidth={240}
+                    alt={a.alt}
+                    loading="lazy"
+                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.12]"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/55 to-transparent transition-opacity duration-500 group-hover:from-primary/95 group-hover:via-primary/40" />
+                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-transparent to-accent/40 opacity-0 group-hover:opacity-100 transition-opacity duration-700 mix-blend-overlay" />
+
+                  <div className="absolute top-4 left-4 right-4 flex items-start justify-between">
+                    <span className="font-display text-[12px] text-primary-foreground/80 tracking-[0.2em] font-bold">
+                      0{i + 1}
+                    </span>
+                    <span className="bg-primary-foreground/15 backdrop-blur-md text-primary-foreground text-[9px] font-bold px-2.5 py-1 rounded-full tracking-[0.14em] uppercase border border-primary-foreground/20">
+                      {a.tag}
+                    </span>
+                  </div>
+
+                  <div className="absolute top-12 right-4 w-9 h-9 rounded-full bg-accent text-accent-foreground flex items-center justify-center opacity-0 -translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+                    <ArrowUpRight size={16} strokeWidth={2} />
+                  </div>
+
+                  <div className="absolute bottom-0 inset-x-0 p-5">
+                    <div className="h-px w-8 bg-accent mb-3 transition-all duration-500 group-hover:w-16" />
+                    <h3 className="font-display text-[17px] md:text-[19px] text-primary-foreground leading-[1.15]">
+                      {a.label}
+                    </h3>
+                    <span className="inline-flex items-center gap-1.5 text-[10.5px] text-accent font-bold mt-2 uppercase tracking-[0.14em] opacity-90 group-hover:gap-2.5 transition-all">
+                      Découvrir <ArrowRight size={11} />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+
+            <div className="text-center mt-10" data-anim="fade-up">
+              <Link
+                to="/qui-nous-accompagnons/"
+                className="group inline-flex items-center gap-3 text-accent text-[13px] font-bold uppercase tracking-[0.12em] hover:gap-4 transition-all"
+              >
+                <span className="w-10 h-px bg-accent transition-all duration-300 group-hover:w-14" />
+                Trouvez votre profil
+                <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
+              </Link>
             </div>
           </div>
         </section>

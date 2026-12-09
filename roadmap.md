@@ -139,9 +139,3 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Ajouter « Vous êtes… » avec six liens existants et bénéfices courts, sans image
 - [x] (Site) Afficher « Forfaits à partir de 275 € HTVA/mois » dans l’accroche avec lien vers les tarifs
 - [x] (Site) Vérifier les liens et le rendu sur ordinateur et mobile, montrer les captures sans publier
-
-## Étape 22 — Accueil distinctif et conversion des six articles (09/12/2026)
-- [ ] (Site) Revaloriser « Vous êtes… » et supprimer la section « Pour qui » répétitive
-- [ ] (Site) Vérifier les six articles et toutes les destinations du fichier joint
-- [ ] (Site) Ajouter les lignes contextuelles et remplacer les blocs de fin sur ces six articles seulement
-- [ ] (Site) Vérifier mobile, ordinateur et suivi des liens ; montrer un article sans publier
