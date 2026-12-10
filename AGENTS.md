@@ -12,3 +12,4 @@
 - Every page <main> carries id="contenu-principal" (target of the Header skip link); keep small navy text at text-foreground/70 or darker for WCAG AA. src/test/accessibility.test.ts enforces both.
 - Official social profile URLs (footer + Organization sameAs) follow the marketing spec of 26/11/2026; Mika's personal LinkedIn appears only in founder/Person contexts.
 - Link monitoring: nightly link-check edge function (pg_cron 04:43, secret in link_check_settings) crawls the mfinances.be sitemap and emails the broken-links-alert template; tune false positives in _shared/link-check-core.ts, not by silencing alerts. src/test/internal-links.test.ts fails on any internal link to a missing route.
+- Profile pages end with ProfileFaqConversion fed by src/data/profile-faqs.ts (FAQ + FAQPage schema from the same array, booking CTA via bookingUrlWithContent("profil"), data-cta-location="profil_fin"); one data source keeps visible text and JSON-LD identical.

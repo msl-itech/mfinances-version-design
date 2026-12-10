@@ -146,3 +146,9 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Vérifier les liens et montrer un article sur ordinateur et mobile, sans publier
 - [x] (Site) Préserver le suivi historique des boutons et les UTM, reprendre « En 30 minutes » dans les trois réponses concernées ; 23 tests et les six articles vérifiés dans le navigateur
 - [x] (Site) Publication des ajustements validés des six articles demandée sur Lovable
+
+## Étape 24 — Trois pages de profil : questions fréquentes et conversion (10/12/2026)
+- [x] (Site) Page ASBL : 8 questions (H2 + H3), données structurées identiques, bloc « Réserver un appel » / « Diagnostic gratuit », liens « comptable pour ASBL » depuis Comptabilité et Tarifs
+- [ ] (Équipe) Mika : compléter 4 réponses ASBL (seuils grande association, TVA, activités commerciales, registre UBO) et le lieu de dépôt des comptes d'une petite ASBL ; ne pas publier avant
+- [ ] (Site) Page Indépendants et startups : en attente de la validation de la page ASBL
+- [ ] (Site) Page Société en veille : en attente de la validation de la page précédente

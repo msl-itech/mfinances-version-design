@@ -34,7 +34,7 @@ export const sitemapPages: SitemapPage[] = [
   { path: "/qui-nous-accompagnons/professions-de-sante/", lastmod: "2026-09-28" },
   { path: "/qui-nous-accompagnons/entreprises-en-croissance/", lastmod: "2026-09-28" },
   { path: "/qui-nous-accompagnons/promoteurs-immobiliers/", lastmod: "2026-09-30" },
-  { path: "/qui-nous-accompagnons/asbl/", lastmod: "2026-09-30" },
+  { path: "/qui-nous-accompagnons/asbl/", lastmod: "2026-12-10" },
   { path: "/qui-nous-accompagnons/societe-exploitation/", lastmod: "2026-10-12" },
   { path: "/qui-nous-accompagnons/societe-de-moyens/", lastmod: "2026-10-12" },
   { path: "/qui-nous-accompagnons/societe-de-management/", lastmod: "2026-10-12" },

@@ -1170,6 +1170,9 @@ export default function Tarifs() {
               <p className="text-center mt-3 text-[13px] text-muted-foreground italic font-body">
                 Les structures non assujetties à la TVA (ASBL, certaines professions médicales) bénéficient d'une <strong className="text-foreground not-italic">réduction de 21 %</strong>.
               </p>
+              <p className="text-center mt-3 text-[13px] text-muted-foreground font-body">
+                Vous dirigez une association ? Découvrez notre accompagnement de <Link to="/qui-nous-accompagnons/asbl/" className="font-semibold text-accent underline underline-offset-2 hover:text-accent/80 transition-colors">comptable pour ASBL</Link>.
+              </p>
               <p className="text-center mt-4 text-[13px] text-muted-foreground font-body">
                 Votre société est en veille ? <Link to="/societe-en-veille/" className="font-semibold text-accent underline underline-offset-2 hover:text-accent/80 transition-colors">Découvrez notre formule dédiée</Link>.
               </p>

@@ -33,6 +33,9 @@ import {
 import Stamp from "@/components/ui/Stamp";
 import { useGsapReveal } from "@/hooks/use-gsap-reveal";
 import { useTilt } from "@/hooks/use-tilt";
+import ProfileFaqConversion from "@/components/ProfileFaqConversion";
+import { asblConversion, asblFaqs } from "@/data/profile-faqs";
+import { createFaqSchema } from "@/lib/seo-schemas";
 
 const services = [
   {
@@ -109,7 +112,7 @@ export default function Asbl() {
         title="Comptable pour ASBL à Bruxelles : vos obligations"
         description="Comptabilité simplifiée ou en partie double, comptes annuels, subsides et mandats. Un expert-comptable ITAA qui connaît les ASBL belges."
         canonical="https://mfinances.be/qui-nous-accompagnons/asbl/"
-        schemaJson={breadcrumbJsonLd}
+        schemaJson={[breadcrumbJsonLd, createFaqSchema(asblFaqs)]}
       />
       <Header />
 
@@ -466,6 +469,9 @@ export default function Asbl() {
             </div>
           </div>
         </section>
+
+        {/* ── FAQ + CONVERSION ── */}
+        <ProfileFaqConversion faqs={asblFaqs} conversion={asblConversion} />
       </main>
 
       <Footer />

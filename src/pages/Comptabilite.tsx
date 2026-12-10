@@ -535,6 +535,11 @@ export default function Comptabilite() {
                 <Link to="/tarifs/" className="text-accent font-semibold hover:underline">le forfait Basic est disponible à partir de 275 € HTVA/mois</Link>.
               </p>
 
+              <p className="mt-3 text-center text-[13px] text-muted-foreground font-body">
+                Vous gérez une association ? Découvrez notre accompagnement de{" "}
+                <Link to="/qui-nous-accompagnons/asbl/" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">comptable pour ASBL</Link>.
+              </p>
+
               <div className="text-center mt-10">
                 <Button variant="accent" size="lg" className="rounded-full whitespace-nowrap" asChild>
                   <Link to="/contact/?service=comptabilite">Choisir mon forfait <ArrowRight size={16} className="ml-1.5" /></Link>
