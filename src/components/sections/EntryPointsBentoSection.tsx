@@ -152,7 +152,7 @@ export default function EntryPointsBentoSection() {
                 srcSmall={rdvImg400}
                 srcLarge={rdvImg}
                 displayWidth={400}
-                alt="Mika Musungayi, fondateur de MFinances"
+                alt="Mika Musungayi, fondateur de MFinances, debout bras croisés dans un couloir de bureaux"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 style={{ objectPosition: "center 22%" }}
                 loading="lazy"

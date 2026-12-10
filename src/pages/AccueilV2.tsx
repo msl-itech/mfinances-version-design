@@ -356,7 +356,7 @@ export default function AccueilV2() {
                     sizes="(min-width: 1024px) max(45vw, 1175px), max(100vw, 588px)"
                     width={800}
                     height={436}
-                    alt="Équipe MFinances en réunion"
+                    alt="Professionnels réunis devant un grand écran affichant des graphiques de trésorerie et de budget"
                     className="absolute inset-0 w-full h-full object-cover object-center"
                     loading="eager"
                     fetchPriority="high"
@@ -855,7 +855,7 @@ export default function AccueilV2() {
                   src={mikaPhoto720}
                   srcLarge={mikaPhoto}
                   displayWidth={480}
-                  alt="Mika Musungayi, fondateur de MFinances"
+                  alt="Mika Musungayi, fondateur de MFinances, souriant, bras croisés, en veste bleue à carreaux"
                   className="absolute inset-0 w-full h-full object-cover object-top"
                   loading="lazy"
                 />
