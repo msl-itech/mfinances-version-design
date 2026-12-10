@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Link } from "react-router-dom";
 import imgHero from "@/assets/independants-hero.webp";
-import imgMeeting from "@/assets/daf-meeting-team.webp";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -31,6 +30,9 @@ import {
 import Stamp from "@/components/ui/Stamp";
 import { useGsapReveal } from "@/hooks/use-gsap-reveal";
 import { useTilt } from "@/hooks/use-tilt";
+import ProfileFaqConversion from "@/components/ProfileFaqConversion";
+import { independantsConversion, independantsFaqs } from "@/data/profile-faqs";
+import { createFaqSchema } from "@/lib/seo-schemas";
 
 const services = [
   {
@@ -105,7 +107,7 @@ export default function IndependantsStartups() {
         title="Expert-Comptable Indépendants Bruxelles | MFinances"
         description="Accompagnement comptable, fiscal et financier pour indépendants et startups en Belgique. Plan financier, optimisation fiscale. Cabinet MFinances, Bruxelles."
         canonical="https://mfinances.be/qui-nous-accompagnons/independants-et-startups/"
-        schemaJson={breadcrumbJsonLd}
+        schemaJson={[breadcrumbJsonLd, createFaqSchema(independantsFaqs)]}
       />
       <Header />
 
@@ -398,42 +400,7 @@ export default function IndependantsStartups() {
           </div>
         </section>
 
-        {/* ── CTA FINAL ── */}
-        <section className="bg-primary py-8 md:py-14 relative overflow-hidden">
-          <img src={imgMeeting} alt="" className="absolute inset-0 w-full h-full object-cover opacity-[0.12]" />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/95 to-primary/70" />
-          <div className="pointer-events-none absolute -bottom-12 right-0 select-none hidden md:block">
-            <span aria-hidden="true" data-anim="text-scrub" className="font-display italic text-[160px] lg:text-[220px] leading-none text-primary-foreground/[0.05] tracking-tight">
-              Lançons
-            </span>
-          </div>
-
-          <div className="mx-auto max-w-[1100px] px-6 lg:px-12 relative z-10">
-            <div data-anim="fade-up">
-              <div className="flex items-center gap-3 mb-6">
-                <span className="h-px w-10 bg-accent" />
-                <span className="text-accent text-[11px] font-bold tracking-[0.25em] uppercase">Premier pas</span>
-              </div>
-              <h2 className="font-display text-[34px] md:text-[56px] text-primary-foreground leading-[1.05] tracking-tight max-w-[820px]">
-                Prêt à lancer <span className="italic text-accent">votre activité ?</span>
-              </h2>
-              <p className="text-primary-foreground/70 text-[16px] md:text-[18px] leading-relaxed mt-6 font-body max-w-[600px]">
-                Premier échange gratuit et confidentiel : nous vous accompagnons dès le premier jour.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center mt-10">
-                <Button variant="accent" size="lg" className="rounded-full whitespace-normal text-center group" asChild>
-                  <Link to="/contact/">
-                    Consultation gratuite
-                    <ArrowUpRight size={18} className="ml-1 flex-shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </Link>
-                </Button>
-                <Button variant="outline-white" size="lg" className="rounded-full whitespace-normal text-center" asChild>
-                  <Link to="/tarifs/">Voir les tarifs <ArrowRight size={16} className="ml-1 flex-shrink-0" /></Link>
-                </Button>
-              </div>
-            </div>
-          </div>
-        </section>
+        <ProfileFaqConversion faqs={independantsFaqs} conversion={independantsConversion} />
       </main>
 
       <Footer />

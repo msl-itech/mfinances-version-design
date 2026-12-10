@@ -29,7 +29,7 @@ export const sitemapPages: SitemapPage[] = [
   { path: "/services/fiscalite/", lastmod: "2026-09-28" },
   { path: "/services/creation-entreprise/", lastmod: "2026-08-10" },
   { path: "/qui-nous-accompagnons/", lastmod: "2026-08-08" },
-  { path: "/qui-nous-accompagnons/independants-et-startups/", lastmod: "2026-09-28" },
+  { path: "/qui-nous-accompagnons/independants-et-startups/", lastmod: "2026-12-10" },
   { path: "/qui-nous-accompagnons/commerce-et-horeca/", lastmod: "2026-10-27" },
   { path: "/qui-nous-accompagnons/professions-de-sante/", lastmod: "2026-09-28" },
   { path: "/qui-nous-accompagnons/entreprises-en-croissance/", lastmod: "2026-09-28" },

@@ -151,5 +151,7 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Page ASBL : 8 questions (H2 + H3), données structurées identiques, bloc « Réserver un appel » / « Diagnostic gratuit », liens « comptable pour ASBL » depuis Comptabilité et Tarifs
 - [x] (Site) Page ASBL : 4 questions sans réponse retirées de la page et du FAQPage, ancien bloc final retiré, publication demandée le 10/12/2026
 - [ ] (Équipe) Mika : fournir les réponses pour remettre les 4 questions ASBL retirées (seuils grande association, TVA, activités commerciales, registre UBO)
-- [ ] (Site) Page Indépendants et startups : en attente de la validation de la page ASBL
+- [ ] (Site) Page Indépendants et startups : 6 questions, bloc de rendez-vous, liens « comptable pour indépendant » depuis 2 articles ; en attente de validation avant publication
+- [ ] (Équipe) Mika : réponses pour « indépendant complémentaire » et « que fournir chaque trimestre » (questions non publiées)
+- [ ] (Site) Assistant : version v5 (tarifs remisés de 21 %) prête, mise en ligne en attente de l'accord
 - [ ] (Site) Page Société en veille : en attente de la validation de la page précédente

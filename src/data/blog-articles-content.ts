@@ -1246,7 +1246,7 @@ export const articleContent: Record<string, ArticleBody> = {
       {
         heading: "À quel niveau de revenus la SRL devient avantageuse ?",
         paragraphs: [
-          "En règle générale, la SRL devient fiscalement avantageuse lorsque le bénéfice net dépasse 40 000 à 60 000 € par an — seuil variable selon la situation personnelle, les charges de famille et les objectifs patrimoniaux. En dessous, les frais de structure peuvent dépasser les économies fiscales.",
+          "En règle générale, la SRL devient fiscalement avantageuse lorsque le bénéfice net dépasse 40 000 à 60 000 € par an — seuil variable selon la situation personnelle, les charges de famille et les objectifs patrimoniaux. En dessous, les frais de structure peuvent dépasser les économies fiscales. Si vous restez en personne physique, un [comptable pour indépendant](/qui-nous-accompagnons/independants-et-startups/) vous aide à poser les bonnes bases dès le départ.",
         ],
         relatedLinks: [
           { text: "Notre accompagnement en optimisation fiscale", link: "/services/fiscalite/" },
@@ -1764,7 +1764,7 @@ export const articleContent: Record<string, ArticleBody> = {
       },
       {
         paragraphs: [
-          "Ce chiffre est indicatif. Il varie selon votre situation familiale, vos déductions, votre région et votre structure.",
+          "Ce chiffre est indicatif. Il varie selon votre situation familiale, vos déductions, votre région et votre structure. Un [comptable pour indépendant](/qui-nous-accompagnons/independants-et-startups/) refait ce calcul avec vos chiffres réels.",
         ],
       },
       {
