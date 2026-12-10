@@ -166,4 +166,5 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [ ] (Équipe) Fournir l’original haute résolution de la photo actuelle d’accueil (seule la version 800 × 436 est disponible)
 - [x] (Site) Sélection des tailles corrigée dans ResponsiveImage, vérifiée sur ordinateur/mobile ; 11 tests ciblés réussis, sans publication
 - [x] (Site) Photos d’en-tête des 9 autres pages « Qui nous accompagnons » restaurées depuis leurs originaux (1280 × 720, même photo, même cadrage), vérifiées dans le navigateur, sans publication
+- [x] (Site) Photos d’en-tête des 7 pages Services restaurées depuis leurs originaux (même photo, même cadrage), vérifiées sur ordinateur et mobile, sans publication
 - La suite complète a 2 échecs préexistants dans blog-six-seo.test.ts : dates éditoriales attendues antérieures à la révision du 10/12. Aucun contenu éditorial changé dans cette étape.

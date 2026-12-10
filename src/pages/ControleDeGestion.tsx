@@ -2,8 +2,10 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { createServiceSchema } from "@/lib/seo-service-schemas";
 import { Link } from "react-router-dom";
-import imgHero from "@/assets/controle-gestion-hero.webp";
-import imgHero400 from "@/assets/controle-gestion-hero-400.webp";
+import imgHeroAsset from "@/assets/controle-gestion-haute-qualite.webp.asset.json";
+const imgHero = imgHeroAsset.url;
+import imgHero400Asset from "@/assets/controle-gestion-haute-qualite-400.webp.asset.json";
+const imgHero400 = imgHero400Asset.url;
 import imgKpi from "@/assets/controle-gestion-kpi.webp";
 
 import Header from "@/components/Header";

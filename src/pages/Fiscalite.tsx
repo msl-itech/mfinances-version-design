@@ -2,8 +2,10 @@ import { useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { createServiceSchema } from "@/lib/seo-service-schemas";
 import { Link } from "react-router-dom";
-import imgHero from "@/assets/fiscalite-hero.webp";
-import imgHero400 from "@/assets/fiscalite-hero-400.webp";
+import imgHeroAsset from "@/assets/fiscalite-haute-qualite.webp.asset.json";
+const imgHero = imgHeroAsset.url;
+import imgHero400Asset from "@/assets/fiscalite-haute-qualite-400.webp.asset.json";
+const imgHero400 = imgHero400Asset.url;
 import imgLeviers from "@/assets/fiscalite-leviers.webp";
 
 import Header from "@/components/Header";

@@ -2,8 +2,10 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { createServiceSchema } from "@/lib/seo-service-schemas";
 import { Link } from "react-router-dom";
-import imgHero from "@/assets/compta-hero.webp";
-import imgHero400 from "@/assets/compta-hero-400.webp";
+import imgHeroAsset from "@/assets/compta-haute-qualite.webp.asset.json";
+const imgHero = imgHeroAsset.url;
+import imgHero400Asset from "@/assets/compta-haute-qualite-400.webp.asset.json";
+const imgHero400 = imgHero400Asset.url;
 import imgOdoo from "@/assets/compta-odoo.webp";
 
 import Header from "@/components/Header";
