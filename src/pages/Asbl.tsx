@@ -279,30 +279,15 @@ export default function Asbl() {
                 </p>
               </div>
 
-              <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-[760px] mx-auto">
-                {[
-                  { name: "Essentiel", price: "277" },
-                  { name: "Premium", price: "356" },
-                  { name: "Excellence", price: "514" },
-                ].map((p) => (
-                  <div key={p.name} className="bg-card border border-border/50 rounded-xl px-4 py-3 text-center">
-                    <p className="text-[11px] font-bold tracking-[0.18em] uppercase text-foreground/70 font-body mb-1">{p.name}</p>
-                    <p className="font-body text-[14px] text-foreground">
-                      à partir de <span className="font-bold text-accent">{p.price} €</span>
-                      <span className="text-foreground/70">/mois</span>
-                    </p>
-                  </div>
-                ))}
-              </div>
             </div>
 
             {/* Plan headers cards */}
             <div data-anim="fade-up" data-delay="0.08" >
               <div className="grid grid-cols-3 gap-3 md:gap-4 mb-1">
                 {[
-                  { name: "Essentiel", price: "350", featured: false },
-                  { name: "Premium", price: "450", featured: false },
-                  { name: "Excellence", price: "650", featured: true },
+                  { name: "Essentiel", price: "277", fullPrice: "350", featured: false },
+                  { name: "Premium", price: "356", fullPrice: "450", featured: false },
+                  { name: "Excellence", price: "514", fullPrice: "650", featured: true },
                 ].map((p) => (
                   <div key={p.name} className={`rounded-t-2xl px-4 md:px-6 py-5 md:py-6 text-center border-x border-t transition-all ${
                     p.featured
@@ -316,10 +301,13 @@ export default function Asbl() {
                     )}
                     <p className={`font-display text-[15px] md:text-[18px] font-bold ${p.featured ? "text-accent" : "text-primary"}`}>{p.name}</p>
                     <p className={`mt-2 text-[9px] md:text-[10px] uppercase tracking-[0.16em] font-semibold font-body ${p.featured ? "text-primary-foreground/60" : "text-muted-foreground"}`}>À partir de</p>
-                    <div className="flex items-baseline justify-center gap-1 mt-1">
+                    <div className="flex flex-wrap items-baseline justify-center gap-1 mt-1">
                       <span className={`font-display text-[26px] md:text-[36px] font-bold ${p.featured ? "text-primary-foreground" : "text-primary"}`}>{p.price}€</span>
                       <span className={`text-[10px] md:text-[11px] font-body ${p.featured ? "text-primary-foreground/60" : "text-muted-foreground"}`}>/mois HTVA</span>
                     </div>
+                    <p className={`mt-2 text-[10px] md:text-[12px] font-body ${p.featured ? "text-primary-foreground/75" : "text-foreground/70"}`}>
+                      {p.fullPrice} € HTVA hors réduction
+                    </p>
                   </div>
                 ))}
               </div>
