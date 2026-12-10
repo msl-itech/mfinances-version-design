@@ -40,12 +40,15 @@ describe("liens de l'assistant", () => {
 });
 
 describe("catalogue de l'assistant", () => {
-  it("contient chaque article publié du blog", () => {
+  it("contient chaque article publié une seule fois, à son adresse canonique", () => {
     const catalog = readFileSync(resolve(__dirname, "../../supabase/functions/_shared/blog-catalog.ts"), "utf8");
-    const missing = blogArticles
+    const catalogPaths = Array.from(catalog.matchAll(/\((\/blog\/[^)]+\/)\)/g), (match) => match[1]).sort();
+    const canonicalPaths = blogArticles
       .filter((a) => a.published)
       .map((a) => `/blog/${a.categorySlug}/${a.slug}/`)
-      .filter((path) => !catalog.includes(`(${path})`));
-    expect(missing).toEqual([]);
+      .sort();
+
+    expect(catalogPaths).toEqual(canonicalPaths);
+    expect(new Set(catalogPaths).size).toBe(catalogPaths.length);
   });
 });
