@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { resolveAttribution, resolveUtm, withUtm } from "@/lib/utm-enrich";
 
 function goTo(url: string) {
@@ -9,6 +9,70 @@ beforeEach(() => {
   localStorage.clear();
   sessionStorage.clear();
   goTo("/");
+});
+
+afterEach(() => {
+  vi.useRealTimers();
+});
+
+const DAY = 24 * 60 * 60 * 1000;
+const TAGGED = "/?utm_source=linkedin&utm_medium=social&utm_campaign=fin-annee&utm_content=post-3";
+
+describe("validité des UTM mémorisés (90 jours)", () => {
+  it("enregistre la date d'écriture avec les valeurs", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-10T10:00:00Z"));
+    goTo(TAGGED);
+    resolveAttribution();
+    expect(JSON.parse(localStorage.getItem("mf_utm")!).saved_at).toBe("2026-12-10T10:00:00.000Z");
+  });
+
+  it("garde les valeurs jusqu'au 90e jour", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-10T10:00:00Z"));
+    goTo(TAGGED);
+    resolveAttribution();
+    goTo("/");
+    vi.setSystemTime(Date.now() + 90 * DAY);
+    expect(resolveAttribution()).toMatchObject({ utm_source: "linkedin", utm_campaign: "fin-annee" });
+  });
+
+  it("au-delà de 90 jours, ignore les valeurs et attribue la visite à sa source réelle", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-10T10:00:00Z"));
+    goTo(TAGGED);
+    resolveAttribution();
+    goTo("/");
+    vi.setSystemTime(Date.now() + 90 * DAY + 1000);
+    expect(resolveAttribution()).toEqual({ utm_source: "direct", utm_medium: "none", utm_campaign: "", utm_content: "" });
+    expect(localStorage.getItem("mf_utm")).toBeNull();
+
+    sessionStorage.setItem("mf_referrer", "https://www.google.com/");
+    expect(resolveUtm()).toEqual({ utm_source: "google.com", utm_medium: "referral", utm_campaign: "" });
+  });
+
+  it("une nouvelle arrivée balisée relance le délai de 90 jours", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-10T10:00:00Z"));
+    goTo(TAGGED);
+    resolveAttribution();
+    vi.setSystemTime(Date.now() + 80 * DAY);
+    goTo("/?utm_source=google&utm_medium=cpc");
+    resolveAttribution();
+    goTo("/");
+    vi.setSystemTime(Date.now() + 80 * DAY);
+    expect(resolveAttribution()).toMatchObject({ utm_source: "google", utm_medium: "cpc" });
+  });
+
+  it("des valeurs sans date (écrites avant ce changement) reçoivent la date du jour", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-10T10:00:00Z"));
+    localStorage.setItem("mf_utm", JSON.stringify({ utm_source: "linkedin", utm_medium: "social" }));
+    expect(resolveAttribution()).toMatchObject({ utm_source: "linkedin" });
+    expect(JSON.parse(localStorage.getItem("mf_utm")!).saved_at).toBe("2026-12-10T10:00:00.000Z");
+    vi.setSystemTime(Date.now() + 91 * DAY);
+    expect(resolveAttribution().utm_source).toBe("direct");
+  });
 });
 
 describe("provenance du visiteur", () => {

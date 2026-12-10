@@ -28,10 +28,28 @@ export interface Attribution extends UtmData {
   utm_content: string;
 }
 
+/** Durée de validité des UTM mémorisés : au-delà, la visite est attribuée à sa source réelle. */
+export const UTM_TTL_DAYS = 90;
+const UTM_TTL_MS = UTM_TTL_DAYS * 24 * 60 * 60 * 1000;
+
+type StoredUtm = Partial<Attribution> & { saved_at?: string };
+
 function readStoredUtm(): Partial<Attribution> {
   try {
     const raw = localStorage.getItem(UTM_STORAGE_KEY);
-    return raw ? JSON.parse(raw) : {};
+    if (!raw) return {};
+    const { saved_at, ...utm } = JSON.parse(raw) as StoredUtm;
+    const savedAt = saved_at ? Date.parse(saved_at) : NaN;
+    if (Number.isNaN(savedAt)) {
+      // Valeurs écrites avant l'ajout de la date : leur âge est inconnu, le délai part d'aujourd'hui.
+      persistUtm(utm);
+      return utm;
+    }
+    if (Date.now() - savedAt > UTM_TTL_MS) {
+      localStorage.removeItem(UTM_STORAGE_KEY);
+      return {};
+    }
+    return utm;
   } catch {
     return {};
   }
@@ -39,7 +57,8 @@ function readStoredUtm(): Partial<Attribution> {
 
 function persistUtm(utm: Partial<Attribution>): void {
   try {
-    localStorage.setItem(UTM_STORAGE_KEY, JSON.stringify(utm));
+    const stored: StoredUtm = { ...utm, saved_at: new Date().toISOString() };
+    localStorage.setItem(UTM_STORAGE_KEY, JSON.stringify(stored));
   } catch {
     /* ignore */
   }
@@ -61,7 +80,8 @@ function sessionReferrerHost(): string {
  * Résout la provenance effective :
  *   1. UTM de l'adresse courante : ils REMPLACENT le jeu mémorisé en entier
  *      (jamais de mélange entre la source d'une campagne et le contenu d'une autre).
- *   2. UTM mémorisés (localStorage `mf_utm`) : valables sur toutes les pages suivantes.
+ *   2. UTM mémorisés (localStorage `mf_utm`) : valables sur toutes les pages suivantes,
+ *      pendant UTM_TTL_DAYS jours à partir de leur écriture.
  *   3. Site d'origine de la session, sinon « direct ».
  */
 export function resolveAttribution(): Attribution {

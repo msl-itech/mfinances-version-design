@@ -17,3 +17,4 @@
 - Store legal-figure notices in the editorial answer or passage itself and render their suffix with LegalFigureText; this keeps FAQ structured data complete while limiting the smaller styling to opted-in passages.
 - ResponsiveImage uses width descriptors and measures the effective cover width (including cropped height); this prevents small variants from being stretched in tall photo slots. Never upscale or substitute an unrelated original to claim restored detail.
 - Lead attribution comes from resolveAttribution() in src/lib/utm-enrich.ts for every lead, chatbot included; only utm_source/utm_medium/utm_campaign go as top-level lead fields (the Odoo relay's accepted set), utm_content stays in the description, because an unknown field could make the relay reject the lead.
+- Stored UTMs (mf_utm) carry saved_at and expire after UTM_TTL_DAYS in utm-enrich.ts; expired values are deleted so a returning visitor is attributed to the real source of that visit.
