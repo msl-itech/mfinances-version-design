@@ -64,14 +64,16 @@ describe("validité des UTM mémorisés (90 jours)", () => {
     expect(resolveAttribution()).toMatchObject({ utm_source: "google", utm_medium: "cpc" });
   });
 
-  it("des valeurs sans date (écrites avant ce changement) reçoivent la date du jour", () => {
-    vi.useFakeTimers();
-    vi.setSystemTime(new Date("2026-12-10T10:00:00Z"));
-    localStorage.setItem("mf_utm", JSON.stringify({ utm_source: "linkedin", utm_medium: "social" }));
-    expect(resolveAttribution()).toMatchObject({ utm_source: "linkedin" });
-    expect(JSON.parse(localStorage.getItem("mf_utm")!).saved_at).toBe("2026-12-10T10:00:00.000Z");
-    vi.setSystemTime(Date.now() + 91 * DAY);
+  it("des valeurs sans date sont ignorées et effacées dès la première visite", () => {
+    localStorage.setItem("mf_utm", JSON.stringify({ utm_source: "linkedin", utm_medium: "social", utm_campaign: "fin-annee" }));
+    expect(resolveAttribution()).toEqual({ utm_source: "direct", utm_medium: "none", utm_campaign: "", utm_content: "" });
+    expect(localStorage.getItem("mf_utm")).toBeNull();
+  });
+
+  it("une date illisible est traitée comme une absence de date", () => {
+    localStorage.setItem("mf_utm", JSON.stringify({ utm_source: "linkedin", saved_at: "hier" }));
     expect(resolveAttribution().utm_source).toBe("direct");
+    expect(localStorage.getItem("mf_utm")).toBeNull();
   });
 });
 

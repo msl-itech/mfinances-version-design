@@ -23,6 +23,7 @@ describe("Article booking attribution", () => {
   it("retains stored attribution when the article has no query parameters", () => {
     localStorage.setItem("mf_utm", JSON.stringify({
       utm_source: "newsletter", utm_medium: "email", utm_campaign: "decembre",
+      saved_at: new Date().toISOString(),
     }));
     const booking = new URL(buildUtmQuery(BOOKING_URL));
     booking.searchParams.set("utm_content", "article");

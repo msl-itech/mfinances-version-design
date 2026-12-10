@@ -38,14 +38,10 @@ function readStoredUtm(): Partial<Attribution> {
   try {
     const raw = localStorage.getItem(UTM_STORAGE_KEY);
     if (!raw) return {};
-    const { saved_at, ...utm } = JSON.parse(raw) as StoredUtm;
+    const { saved_at, ...utm } = (JSON.parse(raw) ?? {}) as StoredUtm;
     const savedAt = saved_at ? Date.parse(saved_at) : NaN;
-    if (Number.isNaN(savedAt)) {
-      // Valeurs écrites avant l'ajout de la date : leur âge est inconnu, le délai part d'aujourd'hui.
-      persistUtm(utm);
-      return utm;
-    }
-    if (Date.now() - savedAt > UTM_TTL_MS) {
+    // Sans date (écrites avant l'ajout de la date) ou trop anciennes : ignorées et effacées.
+    if (Number.isNaN(savedAt) || Date.now() - savedAt > UTM_TTL_MS) {
       localStorage.removeItem(UTM_STORAGE_KEY);
       return {};
     }
