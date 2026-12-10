@@ -1,4 +1,5 @@
 import type { FAQItem } from "@/components/SchemaFAQ";
+import { LEGAL_FIGURE_NOTE } from "@/lib/legal-figure-note";
 
 /**
  * Blocs "Réponses directes" GEO-citables pour LLMs (ChatGPT, Claude, Perplexity).
@@ -562,7 +563,7 @@ export const articleGeoFaqs: Record<string, FAQItem[]> = {
     {
       question: "Quelles sont les cotisations sociales INASTI pour un indépendant belge en 2025 ?",
       answer:
-        "Les cotisations INASTI sont calculées sur le revenu net professionnel. Le taux standard est de 20,5 % sur les premiers 73 992,79 € de revenus, puis 14,16 % sur la tranche suivante jusqu'à 108 844,66 €, et 0 % au-delà. Une cotisation minimale s'applique même en cas de faibles revenus : environ 890 € par trimestre (890,42 € pour l'année 2026). Ces cotisations sont trimestrielles.",
+        "Les cotisations INASTI sont calculées sur le revenu net professionnel. Le taux standard est de 20,5 % sur les premiers 73 992,79 € de revenus, puis 14,16 % sur la tranche suivante jusqu'à 108 844,66 €, et 0 % au-delà. Une cotisation minimale s'applique même en cas de faibles revenus : environ 890 € par trimestre (890,42 € pour l'année 2026). Ces cotisations sont trimestrielles. " + LEGAL_FIGURE_NOTE,
     },
   ],
 

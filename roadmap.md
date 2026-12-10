@@ -155,3 +155,6 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [ ] (Équipe) Mika : réponses pour « indépendant complémentaire » et « que fournir chaque trimestre » (questions non publiées)
 - [ ] (Site) Assistant : version v5 (tarifs remisés de 21 %) prête, mise en ligne en attente de l'accord
 - [ ] (Site) Page Société en veille : en attente de la validation de la page précédente
+
+## Étape 25 — Mention de validité des chiffres des indépendants (10/12/2026)
+- [x] (Site) Mention datée ajoutée aux 3 réponses concernées et aux mêmes chiffres dans leurs 3 articles sources (7 occurrences, dont une réponse directe) ; rendu ordinateur/mobile et FAQPage vérifiés, 23 tests réussis, sans publication

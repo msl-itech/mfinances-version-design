@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/accordion";
 import { bookingUrlWithContent } from "@/lib/appointment";
 import type { ProfileConversion, ProfileFaq } from "@/data/profile-faqs";
+import LegalFigureText from "@/components/LegalFigureText";
 
 interface Props {
   faqs: ProfileFaq[];
@@ -38,7 +39,7 @@ export default function ProfileFaqConversion({ faqs, conversion }: Props) {
                   {f.q}
                 </AccordionTrigger>
                 <AccordionContent className="text-[14.5px] text-muted-foreground leading-relaxed font-body pb-6">
-                  {f.a}
+                  <LegalFigureText text={f.a} />
                 </AccordionContent>
               </AccordionItem>
             ))}

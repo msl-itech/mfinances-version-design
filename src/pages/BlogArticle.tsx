@@ -31,6 +31,7 @@ import { toAbsoluteUrl } from "@/lib/absolute-url";
 import Stamp from "@/components/ui/Stamp";
 import { useGsapReveal } from "@/hooks/use-gsap-reveal";
 import { useTilt } from "@/hooks/use-tilt";
+import LegalFigureText from "@/components/LegalFigureText";
 
 const categoryHeroImages: Record<string, string> = {
   "tresorerie": heroTresorerie,
@@ -552,7 +553,7 @@ export default function BlogArticle() {
                           {item.question}
                         </AccordionTrigger>
                         <AccordionContent className="text-[14px] text-foreground/80 font-body leading-[1.75] pb-4">
-                          {item.answer}
+                          <LegalFigureText text={item.answer} />
                           {item.ctaInline && (
                             <Link to={item.ctaInline.link} className="inline-flex items-center gap-1.5 text-accent font-bold text-[14px] mt-3 hover:underline">
                               {item.ctaInline.text} <ArrowRight size={14} />
@@ -591,7 +592,7 @@ export default function BlogArticle() {
                   )}
                   {section.paragraphs.map((p, pi) => (
                     <p key={pi} className="text-[15px] text-foreground/80 leading-[1.8] font-body mb-4">
-                      {isArticle2026 ? <ArticleInline2026 text={p} /> : renderInlineLinks(p)}
+                      <LegalFigureText text={p} render={(text) => isArticle2026 ? <ArticleInline2026 text={text} /> : renderInlineLinks(text)} />
                     </p>
                   ))}
                   {section.list && (
@@ -599,7 +600,7 @@ export default function BlogArticle() {
                       {section.list.map((item, li) => (
                         <li key={li} className="flex items-start gap-2.5 text-[14px] text-foreground/80 font-body leading-relaxed">
                           <span className="w-1.5 h-1.5 rounded-full bg-accent mt-2 flex-shrink-0" />
-                          {isArticle2026 ? <ArticleInline2026 text={item} /> : item}
+                          <LegalFigureText text={item} render={(text) => isArticle2026 ? <ArticleInline2026 text={text} /> : text} />
                         </li>
                       ))}
                     </ul>
@@ -680,7 +681,7 @@ export default function BlogArticle() {
                         {item.question}
                       </AccordionTrigger>
                       <AccordionContent className="text-[14px] text-foreground/80 font-body leading-[1.8]">
-                        {isArticle2026 ? <ArticleInline2026 text={item.answer} /> : item.answer}
+                        <LegalFigureText text={item.answer} render={(text) => isArticle2026 ? <ArticleInline2026 text={text} /> : text} />
                       </AccordionContent>
                     </AccordionItem>
                   ))}

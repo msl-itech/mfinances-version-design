@@ -19,7 +19,7 @@ describe("generated sitemap", () => {
     expect(xml).toContain("<loc>https://mfinances.be/</loc><lastmod>2026-10-27</lastmod>");
   });
   it("uses an article's revision date", () => {
-    expect(xml).toContain("creer-srl-belgique-2026/</loc><lastmod>2026-10-23</lastmod>");
+    expect(xml).toContain("creer-srl-belgique-2026/</loc><lastmod>2026-12-10</lastmod>");
   });
   it("has no priority or changefreq and no duplicates", () => {
     expect(xml).not.toMatch(/priority|changefreq/);

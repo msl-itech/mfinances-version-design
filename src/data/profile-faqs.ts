@@ -1,3 +1,5 @@
+import { LEGAL_FIGURE_NOTE } from "@/lib/legal-figure-note";
+
 /**
  * FAQ et bloc de conversion des pages de profil.
  * Règle : chaque réponse reprend uniquement du contenu déjà publié sur le site.
@@ -43,11 +45,11 @@ export const asblConversion: ProfileConversion = {
 export const independantsFaqs: ProfileFaq[] = [
   {
     q: "Quand faut-il passer d'indépendant en personne physique à une société ?",
-    a: "En règle générale, la SRL devient fiscalement avantageuse lorsque le bénéfice net dépasse 40 000 à 60 000 € par an. Ce seuil varie selon la situation personnelle, les charges de famille et les objectifs patrimoniaux. En dessous, les frais de structure peuvent dépasser les économies fiscales. La SRL limite aussi la responsabilité au capital apporté, alors que l'indépendant en personne physique engage son patrimoine personnel. Une analyse personnalisée est indispensable avant de décider.",
+    a: "En règle générale, la SRL devient fiscalement avantageuse lorsque le bénéfice net dépasse 40 000 à 60 000 € par an. Ce seuil varie selon la situation personnelle, les charges de famille et les objectifs patrimoniaux. En dessous, les frais de structure peuvent dépasser les économies fiscales. La SRL limite aussi la responsabilité au capital apporté, alors que l'indépendant en personne physique engage son patrimoine personnel. Une analyse personnalisée est indispensable avant de décider. " + LEGAL_FIGURE_NOTE,
   },
   {
     q: "Quelles cotisations sociales paie un indépendant en Belgique ?",
-    a: "Les cotisations sociales d'un indépendant à titre principal représentent environ 20,5 % du revenu net imposable, avec un minimum d'environ 890 € par trimestre en 2026 pour un débutant. Elles sont facturées trimestriellement et régularisées l'année suivante.",
+    a: "Les cotisations sociales d'un indépendant à titre principal représentent environ 20,5 % du revenu net imposable, avec un minimum d'environ 890 € par trimestre en 2026 pour un débutant. Elles sont facturées trimestriellement et régularisées l'année suivante. " + LEGAL_FIGURE_NOTE,
   },
   {
     q: "Quels frais un indépendant peut-il déduire ?",
@@ -59,7 +61,7 @@ export const independantsFaqs: ProfileFaq[] = [
   },
   {
     q: "Qu'est-ce que la franchise de TVA pour les petites entreprises ?",
-    a: "Le régime de franchise des petites entreprises repose, sous ses conditions et exclusions, sur un seuil annuel de 25 000 € hors TVA. Ce n'est pas une dispense générale de toutes les obligations. Franchise ou régime normal : le choix se fait en connaissance de cause dès le démarrage.",
+    a: "Le régime de franchise des petites entreprises repose, sous ses conditions et exclusions, sur un seuil annuel de 25 000 € hors TVA. Ce n'est pas une dispense générale de toutes les obligations. Franchise ou régime normal : le choix se fait en connaissance de cause dès le démarrage. " + LEGAL_FIGURE_NOTE,
   },
   {
     q: "Combien coûte un comptable pour un indépendant ?",

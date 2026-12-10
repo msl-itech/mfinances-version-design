@@ -1,3 +1,4 @@
+import { LEGAL_FIGURE_NOTE } from "@/lib/legal-figure-note";
 import { BOOKING_URL } from "@/lib/appointment";
 import { contenusAjoutes2026 } from "@/data/blog-additions-2026";
 
@@ -1246,7 +1247,7 @@ export const articleContent: Record<string, ArticleBody> = {
       {
         heading: "À quel niveau de revenus la SRL devient avantageuse ?",
         paragraphs: [
-          "En règle générale, la SRL devient fiscalement avantageuse lorsque le bénéfice net dépasse 40 000 à 60 000 € par an — seuil variable selon la situation personnelle, les charges de famille et les objectifs patrimoniaux. En dessous, les frais de structure peuvent dépasser les économies fiscales. Si vous restez en personne physique, un [comptable pour indépendant](/qui-nous-accompagnons/independants-et-startups/) vous aide à poser les bonnes bases dès le départ.",
+          "En règle générale, la SRL devient fiscalement avantageuse lorsque le bénéfice net dépasse 40 000 à 60 000 € par an — seuil variable selon la situation personnelle, les charges de famille et les objectifs patrimoniaux. En dessous, les frais de structure peuvent dépasser les économies fiscales. Si vous restez en personne physique, un [comptable pour indépendant](/qui-nous-accompagnons/independants-et-startups/) vous aide à poser les bonnes bases dès le départ. " + LEGAL_FIGURE_NOTE,
         ],
         relatedLinks: [
           { text: "Notre accompagnement en optimisation fiscale", link: "/services/fiscalite/" },
@@ -1291,7 +1292,7 @@ export const articleContent: Record<string, ArticleBody> = {
         "paragraphs": [
           "La SRL est constituée par acte authentique. Le notaire prépare les statuts, vérifie les informations du dossier et organise les démarches liées à l'acte et à sa publication. Les statuts définissent notamment gouvernance, droits des associés et règles de cession. Avant la signature, clarifiez ce qui se passe en cas de désaccord, de départ d'un associé ou de besoin d'apport supplémentaire. Pour un apport en numéraire, organisez avec la banque et le notaire le compte et l'attestation nécessaires. Les apports en nature nécessitent des vérifications particulières.",
           "La Banque-Carrefour des Entreprises identifie ensuite la société et ses activités. Il faut distinguer l'inscription de la personne morale et l'enregistrement des activités ou unités d'établissement par le guichet compétent. Ne demandez pas un second numéro parce que plusieurs interlocuteurs interviennent. Le numéro d'entreprise devient aussi le numéro de TVA lorsqu'il est activé comme tel. Les [étapes officielles de création d'entreprise du SPF Économie](https://economie.fgov.be/fr/themes/entreprises/creer-une-entreprise) permettent de vérifier les formalités correspondant à la forme juridique et au secteur choisi.",
-          "Le régime TVA doit être examiné avant la première facturation. Selon l'activité, l'entreprise peut relever du régime normal, d'une exemption ou d'un régime particulier. Le régime de franchise des petites entreprises repose, sous ses conditions et exclusions, sur un seuil annuel de 25 000 € hors TVA ; ce n'est pas une dispense générale de toutes les obligations. Le [SPF Finances détaille le régime de franchise](https://finances.belgium.be/fr/entreprises/tva/assujettissement-tva/regime-franchise-taxe). Il faut également examiner l'affiliation sociale du dirigeant indépendant et les obligations de la société avec la caisse d'assurances sociales."
+          "Le régime TVA doit être examiné avant la première facturation. Selon l'activité, l'entreprise peut relever du régime normal, d'une exemption ou d'un régime particulier. Le régime de franchise des petites entreprises repose, sous ses conditions et exclusions, sur un seuil annuel de 25 000 € hors TVA ; ce n'est pas une dispense générale de toutes les obligations. Le [SPF Finances détaille le régime de franchise](https://finances.belgium.be/fr/entreprises/tva/assujettissement-tva/regime-franchise-taxe). Il faut également examiner l'affiliation sociale du dirigeant indépendant et les obligations de la société avec la caisse d'assurances sociales. " + LEGAL_FIGURE_NOTE
         ]
       },
       {
@@ -1746,7 +1747,7 @@ export const articleContent: Record<string, ArticleBody> = {
         heading: "Ce qui part avant que vous puissiez vous payer",
         paragraphs: [],
         list: [
-          "Cotisations sociales : environ 20,5% de votre revenu net imposable. Facturées trimestriellement.",
+          "Cotisations sociales : environ 20,5% de votre revenu net imposable. Facturées trimestriellement. " + LEGAL_FIGURE_NOTE,
           "TVA : si vous êtes assujetti, la TVA collectée appartient à l'État. Ne la dépensez pas.",
           "Impôts (IPP) : selon votre niveau de revenus, entre 25% et 50% de votre bénéfice imposable. À provisionner chaque mois.",
         ],
@@ -1772,7 +1773,7 @@ export const articleContent: Record<string, ArticleBody> = {
         paragraphs: [],
         list: [
           "1. Déduire tous vos frais professionnels réels — bureau, voiture, téléphone, formation, abonnements",
-          "2. Envisager le passage en société — avantageux généralement à partir de 40 000 à 60 000 € de bénéfice net",
+          "2. Envisager le passage en société — avantageux généralement à partir de 40 000 à 60 000 € de bénéfice net " + LEGAL_FIGURE_NOTE,
           "3. Optimiser vos cotisations sociales — demander une réduction des cotisations provisoires si vos revenus réels sont inférieurs",
         ],
         ctaInline: {
@@ -1795,11 +1796,11 @@ export const articleContent: Record<string, ArticleBody> = {
     faq: [
       {
         question: "Combien de charges sociales paie un indépendant en Belgique ?",
-        answer: "Les cotisations sociales d'un indépendant à titre principal représentent environ 20,5% du revenu net imposable, avec un minimum d'environ 890 € par trimestre en 2026 pour un débutant. Elles sont facturées trimestriellement et régularisées l'année suivante.",
+        answer: "Les cotisations sociales d'un indépendant à titre principal représentent environ 20,5% du revenu net imposable, avec un minimum d'environ 890 € par trimestre en 2026 pour un débutant. Elles sont facturées trimestriellement et régularisées l'année suivante. " + LEGAL_FIGURE_NOTE,
       },
       {
         question: "Comment calculer son salaire net quand on est indépendant en Belgique ?",
-        answer: "Partez de votre CA, déduisez vos charges professionnelles pour obtenir votre bénéfice brut. Déduisez ensuite les cotisations sociales (environ 20,5%) puis l'IPP selon votre tranche marginale. Ce qui reste est votre revenu net disponible.",
+        answer: "Partez de votre CA, déduisez vos charges professionnelles pour obtenir votre bénéfice brut. Déduisez ensuite les cotisations sociales (environ 20,5%) puis l'IPP selon votre tranche marginale. Ce qui reste est votre revenu net disponible. " + LEGAL_FIGURE_NOTE,
       },
     ],
     ctaText: "Prendre rendez-vous",
