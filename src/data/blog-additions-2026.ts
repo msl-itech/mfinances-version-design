@@ -180,7 +180,7 @@ export const articlesAjoutes2026: BlogArticle[] = [
     "excerpt": "Repérez les stocks dormants dans Odoo, documentez leur valeur et reliez inventaire, marge et trésorerie avec MFINANCES, expert-comptable en Belgique.",
     "category": "Contrôle de gestion",
     "categorySlug": "controle-de-gestion",
-    "published": false,
+    "published": true,
     "date": "2026-11-09",
     "canonical": "https://mfinances.be/blog/controle-de-gestion/stocks-dormants-reduction-valeur-fin-annee/",
     "seoTitle": "Stocks dormants Odoo : valorisation et clôture PME",

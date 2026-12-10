@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { blogArticles, blogCategories } from "@/data/blog-data";
+import { articleContent } from "@/data/blog-articles-content";
 
 // Bloque tout lien interne écrit dans le code qui mène à une page inexistante.
 const app = readFileSync("src/App.tsx", "utf8").replace(/\{\/\*[\s\S]*?\*\/\}/g, "");
@@ -40,5 +41,16 @@ describe("liens internes", () => {
   });
   it("chaque article et catégorie du blog a une adresse valide", () => {
     for (const c of blogCategories) expect(exists(c.href)).toBe(true);
+  });
+  it("aucun article en ligne ne pointe vers un article encore en brouillon", () => {
+    const drafts = new Set(blogArticles.filter((a) => !a.published).map((a) => `/blog/${a.categorySlug}/${a.slug}/`));
+    const broken: string[] = [];
+    for (const a of blogArticles.filter((a) => a.published)) {
+      const text = JSON.stringify(articleContent[a.slug] ?? {});
+      for (const m of text.matchAll(/\/blog\/[a-z0-9-]+\/[a-z0-9-]+\//g)) {
+        if (drafts.has(m[0])) broken.push(`${a.slug} → ${m[0]}`);
+      }
+    }
+    expect(broken).toEqual([]);
   });
 });

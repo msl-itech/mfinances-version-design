@@ -85,6 +85,7 @@ Forfaits mensuels : Basic à partir de 275€ HTVA (comptabilité + conformité)
 - [Comptabilité en retard en PME](https://mfinances.be/blog/comptabilite-odoo/comptabilite-retard-reprise-pme/): Sécuriser les déclarations et remettre les comptes à jour.
 - [Peppol en 2027](https://mfinances.be/blog/comptabilite-odoo/peppol-2027-controles-pme-odoo/): Sept contrôles pour fiabiliser la facturation électronique dans Odoo.
 - [Inventaire de fin d'année 2026](https://mfinances.be/blog/controle-de-gestion/inventaire-fin-annee-pme-belgique-2026/): Stocks, créances, dettes et justificatifs à préparer avant la clôture d'une PME belge.
+- [Stocks dormants dans Odoo](https://mfinances.be/blog/controle-de-gestion/stocks-dormants-reduction-valeur-fin-annee/): Repérer les stocks dormants et préparer leur valorisation à la clôture.
 - [Inventaire physique dans Odoo 18](https://mfinances.be/blog/comptabilite-odoo/inventaire-physique-odoo-18-pme/): Huit étapes pour clôturer avec des stocks fiables.
 
 ## Optional

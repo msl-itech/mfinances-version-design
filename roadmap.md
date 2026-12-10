@@ -172,5 +172,6 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Test des dates d'articles : règles (format, pas avant la publication, pas dans le futur) au lieu de dates figées ; 187 tests réussis
 - [x] (Site) Textes alternatifs descriptifs sur 92 pages : logo du pied de page, illustration du bandeau de cookies, photos d'en-tête Services et « Qui nous accompagnons », À propos, Contact, Tarifs, Société en veille
 - [x] (Site) Article « Inventaire de fin d'année 2026 » passé en ligne (catalogue de l'assistant et llms.txt mis à jour dans le code)
-- [ ] (Site) Lien de cet article vers « Stocks dormants » (brouillon) : en attente de la décision publier / retirer le lien
+- [x] (Site) Article « Stocks dormants » passé en ligne aussi ; test ajouté : aucun article en ligne ne pointe vers un brouillon
+- [x] (Site) Blocage Google (noindex) de l'article « Inventaire de fin d'année 2026 » : venait du statut brouillon, levé par la mise en ligne ; à publier
 - [ ] (Site) Catalogue de l'assistant : mise en ligne liée à celle de la version v5, en attente de l'accord
