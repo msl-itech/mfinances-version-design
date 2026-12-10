@@ -510,7 +510,8 @@ export default function ChatBot() {
     const e2 = escapeHtml;
 
     // Provenance : mêmes champs que les formulaires (source, moyen, campagne), lus par le relais Odoo.
-    const { utm_content, ...utm } = resolveAttribution();
+    const { utm_content: visitorContent, ...utm } = resolveAttribution();
+    const utm_content = visitorContent.trim() || "chatbot";
 
     tagCtaContext("chatbot");
     const result = await submitLead({

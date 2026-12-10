@@ -180,7 +180,7 @@ export default function Contact() {
       phone: telephone,
       description: descParts.join(""),
       tag_names: ["contact_formulaire"],
-    });
+    }, "formulaire");
     setSubmitError("");
     try {
       const result = await submitLead(leadData);

@@ -182,3 +182,7 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 ## Étape 28 — Titres et descriptions Google de 7 pages (10/12/2026)
 - [x] (Site) Textes actuels relevés puis remplacés sur 4 pages fixes et 3 articles, sans changement du contenu visible, des H1, du design ou des URL
 - [x] (Site) Textes exacts et canonicals vérifiés dans le navigateur sur les 7 pages ; 98 pages contrôlées, aucun titre dupliqué, aucune erreur navigateur ; 227 tests réussis
+
+## Étape 29 — Chemin d'arrivée des demandes (10/12/2026)
+- [x] (Site) Ajouter chatbot, formulaire et diagnostic uniquement si utm_content est vide, sans modifier la provenance mémorisée
+- [x] (Site) 246 tests réussis ; assistant vérifié après navigation interne avec contenu vide et contenu existant, demandes interceptées sans créer de piste Odoo

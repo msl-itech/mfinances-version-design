@@ -7,17 +7,22 @@ import { trackChatbotEvent } from "@/lib/chatbot-analytics";
 import { leadSuccessText } from "@/lib/chatbot-copy";
 import { BOOKING_URL } from "@/lib/appointment";
 
+const attribution = vi.hoisted(() => ({
+  utm_source: "linkedin", utm_medium: "social", utm_campaign: "fin-annee", utm_content: "post-3",
+}));
+
 vi.mock("@/lib/odoo-submit", () => ({ submitLead: vi.fn() }));
 vi.mock("@/lib/chatbot-analytics", () => ({ trackChatbotEvent: vi.fn(), getSessionId: () => "test" }));
 vi.mock("@/lib/clarity-events", () => ({ trackEvent: vi.fn(), tagCtaContext: vi.fn() }));
 vi.mock("@/lib/utm-enrich", () => ({
   buildUtmQuery: (url: string) => url,
-  resolveAttribution: () => ({ utm_source: "linkedin", utm_medium: "social", utm_campaign: "fin-annee", utm_content: "post-3" }),
+  resolveAttribution: () => ({ ...attribution }),
 }));
 vi.mock("@/lib/visitor-tracker", () => ({ getMFContext: () => ({ behaviorScore: 12, pages: [], source: "direct", visitCount: 1, timeSeconds: 0 }) }));
 
 beforeEach(() => {
   vi.clearAllMocks();
+  attribution.utm_content = "post-3";
   vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response('data: [DONE]\n', { status: 200 })));
 });
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
@@ -33,6 +38,18 @@ async function sendLead() {
 }
 
 describe("envoi du lead chatbot", () => {
+  it("pose chatbot si utm_content est vide sans modifier source, médium ou campagne", async () => {
+    attribution.utm_content = "";
+    vi.mocked(submitLead).mockResolvedValue({ success: true, message: "ok" });
+    await sendLead();
+    await waitFor(() => expect(submitLead).toHaveBeenCalledTimes(1));
+    const sent = vi.mocked(submitLead).mock.calls[0][0];
+    expect(sent).toMatchObject({ utm_source: "linkedin", utm_medium: "social", utm_campaign: "fin-annee" });
+    expect(sent.description).toContain("<td>chatbot</td>");
+    expect(sent).not.toHaveProperty("utm_content");
+    expect(attribution.utm_content).toBe("");
+  });
+
   it("attend le résultat sans bloquer la conversation puis garde la confirmation de succès", async () => {
     let resolve: ((result: SubmitResult) => void) | undefined;
     vi.mocked(submitLead).mockImplementation(() => new Promise((done) => { resolve = done; }));

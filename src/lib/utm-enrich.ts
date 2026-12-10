@@ -167,8 +167,10 @@ export function getProvenance(): LeadProvenance {
  * La provenance est écrite dans la description (champ texte déjà transmis à Odoo)
  * plutôt que dans de nouveaux champs, pour ne pas dépendre du format accepté par l'API Odoo.
  */
-export function withUtm<T extends Record<string, unknown>>(lead: T): T & UtmData {
-  const { utm_content, ...utm } = resolveAttribution();
+export function withUtm<T extends Record<string, unknown>>(lead: T, defaultContent = ""): T & UtmData {
+  const { utm_content: visitorContent, ...utm } = resolveAttribution();
+  // Valeur locale à cette demande : ne modifie jamais les UTM d'arrivée mémorisés.
+  const utm_content = visitorContent.trim() || defaultContent;
   const p = getProvenance();
   const block =
     "Provenance du contact\n" +

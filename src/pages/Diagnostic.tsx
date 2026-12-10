@@ -267,7 +267,7 @@ export default function Diagnostic() {
       email_from: emailForm.email,
       description: descParts.join(""),
       tag_names: ["seq_diagnostic_tresorerie"],
-    });
+    }, "diagnostic");
     await submitLead(leadData);
     trackLeadSource({ ...leadData, form_name: "diagnostic" });
 
