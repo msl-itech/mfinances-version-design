@@ -17,6 +17,18 @@ describe("contrôle des réponses : montants", () => {
   it("accepte société en veille 175 €, création 800 € et 150 €/h", () => {
     expect(validateAnswer("Veille : 175 € HTVA/mois. Création : 800 € HTVA. Ponctuel : 150 € HTVA/h.").ok).toBe(true);
   });
+  it("accepte Essentiel remisé à 277 € avec la réduction de 21 %", () => {
+    expect(validateAnswer("Avec la réduction de 21 %, Essentiel revient à 277 € HTVA/mois").ok).toBe(true);
+  });
+  it("accepte Premium à 356 € et Excellence à 514 € remisés", () => {
+    expect(validateAnswer("Premium revient à 356 € et Excellence à 514 € HTVA/mois").ok).toBe(true);
+  });
+  it("refuse un tarif remisé inventé (290 €)", () => {
+    expect(validateAnswer("Le forfait Essentiel revient à 290 € HTVA/mois").ok).toBe(false);
+  });
+  it("refuse une réduction de 30 % pour les ASBL", () => {
+    expect(validateAnswer("Une réduction de 30 % s'applique aux ASBL").ok).toBe(false);
+  });
   it("refuse un montant inventé (témoignage 3 400 €)", () => {
     const r = validateAnswer("Un restaurateur a récupéré 3 400 € avec nous.");
     expect(r.ok).toBe(false);

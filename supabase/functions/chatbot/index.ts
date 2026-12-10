@@ -9,7 +9,7 @@ import { isTestTraffic } from "../_shared/production-host.ts";
 const BOOKING_URL = "https://odoo.mfinances.be/appointment/11";
 
 // Version des consignes : à changer à chaque modification du prompt ou des garde-fous.
-const PROMPT_VERSION = "2026-11-18.v4";
+const PROMPT_VERSION = "2026-12-10.v5";
 // Délai maximal par appel au modèle (deux appels possibles : réponse puis réécriture).
 const MODEL_TIMEOUT_MS = 20_000;
 
@@ -258,6 +258,9 @@ Rendez-vous en ligne (CTA principal) : ${BOOKING_URL}
 - Excellence : à partir de 650€ HTVA/mois — piloter (trésorerie prévisionnelle mensuelle incluse ; DAF à temps partiel en option, 150€ HTVA/h)
 - Société en veille : 175€ HTVA/mois (tenue comptable, déclarations fiscales, comptes annuels, formalités légales) → /societe-en-veille/
 - Réduction -21% pour structures non assujetties TVA (ASBL, médecins)
+- Pour une structure non assujettie à la TVA (ASBL, médecins), les forfaits reviennent à 277 € (Essentiel), 356 € (Premium) et 514 € (Excellence) HTVA/mois.
+- Le forfait Basic (275 € HTVA/mois) n'est pas proposé aux ASBL : pour une association, les forfaits commencent à Essentiel.
+- Si le visiteur dit être une ASBL ou ne pas être assujetti à la TVA, annonce directement les montants remisés, et précise qu'ils tiennent compte de la réduction de 21 %.
 
 ===== ANTI-HALLUCINATION =====
 - Si tu ne sais pas → "Je préfère vous mettre en contact avec notre expert pour ça."
@@ -275,6 +278,9 @@ Tu ne peux mentionner QUE ces montants. Tout autre prix est INTERDIT :
 - Création d'entreprise : 800€ HTVA (forfait fixe)
 - Consultations fiscales / prestations ponctuelles : 150€ HTVA/h
 - Réduction -21% pour structures non assujetties TVA (ASBL, médecins)
+- Pour une structure non assujettie à la TVA (ASBL, médecins), les forfaits reviennent à 277 € (Essentiel), 356 € (Premium) et 514 € (Excellence) HTVA/mois.
+- Le forfait Basic (275 € HTVA/mois) n'est pas proposé aux ASBL : pour une association, les forfaits commencent à Essentiel.
+- Si le visiteur dit être une ASBL ou ne pas être assujetti à la TVA, annonce directement les montants remisés, et précise qu'ils tiennent compte de la réduction de 21 %.
 Si le visiteur demande un prix personnalisé ou un devis → redirige vers [Réserver un diagnostic →](/diagnostic/) sans inventer de montant.`;
 
 serve(async (req) => {

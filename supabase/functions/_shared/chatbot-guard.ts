@@ -36,7 +36,12 @@ export function anyTermMatches(text: string, terms: readonly string[]): boolean 
 }
 
 // ── Montants autorisés (liste fermée, en € HTVA) ──
-export const ALLOWED_EUR_AMOUNTS: readonly number[] = [175, 275, 350, 450, 650, 150, 800];
+// Les montants remisés (−21 %, non-assujettis à la TVA) sont dérivés des tarifs pleins.
+const BASE_EUR_AMOUNTS = [150, 175, 275, 350, 450, 650, 800];
+export const ALLOWED_EUR_AMOUNTS: readonly number[] = [
+  ...BASE_EUR_AMOUNTS,
+  ...BASE_EUR_AMOUNTS.map((n) => Math.round(n * 0.79)),
+];
 
 // (?<![\d.,]) : « 2026 350 € » ne devient pas « 026 350 € » ; décimales captées : « 275,50 € » ≠ 275.
 const AMOUNT_AFTER = /(?<![\d.,])(\d{1,3}(?:[ .\u00a0\u202f]\d{3})+|\d+)(?:[,.](\d{1,2}))?\s*(k)?\s*(?:€|euros?\b|eur\b)/giu;
