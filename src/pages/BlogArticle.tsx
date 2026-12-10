@@ -651,7 +651,7 @@ export default function BlogArticle() {
                     </div>
                   )}
                   {conversionCta && i === conversionAfterIndex && (
-                    <p data-cta-location="article" className="my-8 border-l-2 border-primary/30 pl-5 text-[15px] text-foreground/80 font-body italic leading-[1.8]">
+                    <p data-cta-location="article_inline" className="my-8 border-l-2 border-primary/30 pl-5 text-[15px] text-foreground/80 font-body italic leading-[1.8]">
                       {conversionCta.line}
                     </p>
                   )}
@@ -690,7 +690,7 @@ export default function BlogArticle() {
 
             {/* CTA in-article */}
             {conversionCta ? (
-              <div data-cta-location="article" className="mt-12 bg-primary rounded-2xl p-6 md:p-8 text-center">
+              <div data-cta-location="article_fin" className="mt-12 bg-primary rounded-2xl p-6 md:p-8 text-center">
                 <h2 className="font-display text-[22px] md:text-[26px] text-primary-foreground mb-3 leading-tight">
                   {conversionCta.question}
                 </h2>
@@ -699,12 +699,12 @@ export default function BlogArticle() {
                 </p>
                 <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3">
                   <Button variant="accent" className="rounded-full min-h-12 h-auto py-3 whitespace-normal" asChild>
-                    <a href={articleBookingUrl.toString()} target="_blank" rel="noopener noreferrer" data-cta-location="article">
+                    <a href={articleBookingUrl.toString()} target="_blank" rel="noopener noreferrer" data-cta-location="article_fin">
                       Réserver un appel <ArrowRight size={16} />
                     </a>
                   </Button>
                   <Button variant="outline" className="rounded-full min-h-12 h-auto py-3 whitespace-normal bg-card" asChild>
-                    <Link to={conversionCta.secondary.link} data-cta-location="article">
+                    <Link to={conversionCta.secondary.link} data-cta-location="article_fin">
                       {conversionCta.secondary.text} <ArrowRight size={16} />
                     </Link>
                   </Button>

@@ -737,7 +737,7 @@ export const articleContent: Record<string, ArticleBody> = {
     conversionCta: {
       line: "Vos parts remplissent-elles bien les conditions du VVPRbis ?",
       question: "Pouvez-vous distribuer vos dividendes au taux réduit ?",
-      answer: "Date de constitution, apport en numéraire, parts nominatives : une seule condition manquante fait perdre le régime. Faites vérifier vos parts.",
+      answer: "Date de constitution, apport en numéraire, parts nominatives : une seule condition manquante fait perdre le régime. En 30 minutes, nous vérifions vos parts avec vous.",
       secondary: { text: "Voir les forfaits", link: "/tarifs/" },
     },
     heroCta: { text: "Vérifier mon éligibilité", link: BOOKING_URL },
@@ -935,7 +935,7 @@ export const articleContent: Record<string, ArticleBody> = {
     conversionCta: {
       line: "Votre société a-t-elle intérêt à constituer une réserve de liquidation cette année ? Cela dépend de votre bénéfice et de votre horizon.",
       question: "Faut-il constituer une réserve de liquidation dans votre cas ?",
-      answer: "La réponse dépend de votre bénéfice, de votre rémunération et de la date à laquelle vous voulez sortir les fonds. Mika la tranche en un appel.",
+      answer: "La réponse dépend de votre bénéfice, de votre rémunération et de la date à laquelle vous voulez sortir les fonds. En 30 minutes, Mika fait le point avec vous.",
       secondary: { text: "Diagnostic gratuit", link: "/diagnostic/" },
     },
     heroCta: { text: "Faire le point sur ma situation", link: BOOKING_URL },
@@ -3043,7 +3043,7 @@ export const articleContent: Record<string, ArticleBody> = {
     conversionCta: {
       line: "Le loyer que vous facturez à votre société dépasse-t-il la limite ? Le calcul prend deux minutes.",
       question: "Votre loyer risque-t-il d'être requalifié ?",
-      answer: "Au-delà d'un certain montant, l'administration le traite comme une rémunération. Calculez votre limite, ou faites vérifier votre situation.",
+      answer: "Au-delà d'un certain montant, l'administration le traite comme une rémunération. En 30 minutes, nous vérifions votre loyer et la limite applicable avec vous.",
       secondary: { text: "Calculateur bureau à domicile", link: "/ressources/calculateur-bureau/" },
     },
     heroCta: { text: "Faire le diagnostic de ma situation", link: BOOKING_URL },
