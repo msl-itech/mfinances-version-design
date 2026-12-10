@@ -556,6 +556,15 @@ export default function Comptabilite() {
           </div>
         </section>
 
+        {/* Lecture conseillée — maillage interne vers l'article de clôture */}
+        <section className="bg-card py-10 md:py-14">
+          <div className="container-mf max-w-[900px] text-center">
+            <p className="font-body text-[15px] md:text-[17px] text-foreground/80">
+              À lire : <Link to="/blog/controle-de-gestion/inventaire-fin-annee-pme-belgique-2026/" className="font-semibold text-primary underline underline-offset-4 hover:text-accent transition-colors">l'inventaire de fin d'année 2026 d'une PME belge</Link>, stocks, créances, dettes et justificatifs à préparer avant la clôture.
+            </p>
+          </div>
+        </section>
+
         {/* ── SECTION FAQ (éditoriale) ── */}
         <section className="relative bg-secondary py-10 md:py-32 overflow-hidden">
           <div className="container-mf relative">

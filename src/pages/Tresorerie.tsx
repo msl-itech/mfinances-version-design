@@ -479,6 +479,8 @@ export default function Tresorerie() {
                 { slug: "argent-disparait-fin-mois", title: "Bénéfices mais pas d'argent : pourquoi ?", excerpt: "Vous êtes rentable sur le papier mais votre compte est vide en fin de mois." },
                 { slug: "stress-fin-mois-dirigeant-tpe", title: "Le stress de fin de mois des dirigeants de TPE", excerpt: "Chaque fin de mois, vous vérifiez votre compte avec appréhension." },
                 { slug: "combien-reserve-securite-tpe", title: "Combien mettre de côté en réserve de sécurité ?", excerpt: "La règle des 3 mois expliquée simplement pour les indépendants." },
+                { slug: "bfr-definition-formule-tpe", title: "BFR : définition simple, formule et exemples concrets", excerpt: "Comprenez simplement le BFR et son impact sur la trésorerie de votre entreprise." },
+                { slug: "bfr-recrutement-impact-tresorerie", title: "Recrutement : prévoir le BFR et la trésorerie", excerpt: "Simulez le financement d'une embauche avant de signer le contrat." },
               ].map((a, i) => (
                 <div data-anim="fade-up" data-delay="0.06 + i * 0.04" key={a.slug} >
                   <Link
