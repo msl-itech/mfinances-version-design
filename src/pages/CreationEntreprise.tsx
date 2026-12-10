@@ -115,7 +115,7 @@ export default function CreationEntreprise() {
           pills={["Plan financier", "Forme juridique", "Acte authentique"]}
           image={imgHero}
           imageSmall={imgHero400}
-          imageAlt="Création d'entreprise à Bruxelles, MFinances"
+          imageAlt={"Entrepreneur en costume signant des documents à un bureau en bois, devant une bibliothèque"}
           plaque="N°06 / Création"
           cardTitlePrefix="Démarrage"
           cardTitleAccent="propre"
@@ -320,7 +320,7 @@ export default function CreationEntreprise() {
                 <div className="relative rounded-3xl overflow-hidden border border-border/60 shadow-[0_20px_60px_-20px_hsl(var(--primary)/0.25)]">
                   <img
                     src={imgSteps}
-                    alt="Étapes de création d'entreprise, MFinances"
+                    alt={"Schéma des étapes clés de la création d'entreprise en Belgique : forme juridique, inscription à la BCE, activation de la TVA, compte bancaire et caisse sociale"}
                     className="w-full h-auto"
                     loading="lazy"
                   />

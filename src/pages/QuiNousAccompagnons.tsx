@@ -269,7 +269,7 @@ export default function QuiNousAccompagnons() {
             {/* visual card */}
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-3xl overflow-hidden shadow-[0_30px_80px_-20px_hsl(var(--primary)/0.5)] border border-primary-foreground/10">
-                <img src={imgHero} alt="Les profils accompagnés par MFinances à Bruxelles" className="w-full h-[420px] md:h-[520px] object-cover" />
+                <img src={imgHero} alt={"Sept dirigeants en réunion autour d'une grande table en bois dans un bureau lumineux"} className="w-full h-[420px] md:h-[520px] object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between">
                   <span className="text-[10px] uppercase tracking-[0.22em] text-primary-foreground/85 font-semibold">

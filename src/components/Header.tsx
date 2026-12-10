@@ -274,7 +274,7 @@ export default function Header() {
           <div className="absolute inset-0 bg-black/30" onClick={() => setMobileOpen(false)} />
           <div className="absolute right-0 top-0 bottom-0 w-[300px] bg-white animate-in slide-in-from-right duration-300 shadow-2xl flex flex-col">
             <div className="flex items-center justify-between p-4 border-b border-border">
-              <img src={logoSquare} alt="MFinances" className="h-8" />
+              <img src={logoSquare} alt="Logo MFinances, cabinet d'expertise comptable à Bruxelles" className="h-8" />
               <button onClick={() => setMobileOpen(false)} aria-label="Fermer">
                 <X size={24} strokeWidth={1.5} />
               </button>

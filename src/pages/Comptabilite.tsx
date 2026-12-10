@@ -182,7 +182,7 @@ export default function Comptabilite() {
           pills={["Inclus dès le forfait Essentiel", "Intégration Odoo", "Encodage automatisé"]}
           image={imgHero}
           imageSmall={imgHero400}
-          imageAlt="Tableau de bord comptable Odoo, MFinances"
+          imageAlt={"Ordinateur portable affichant un tableau de bord comptable avec graphiques et indicateurs"}
           plaque="N°04 / Comptabilité"
           cardTitlePrefix="Compta"
           cardTitleAccent="centralisée"
@@ -387,7 +387,7 @@ export default function Comptabilite() {
                 <div className="relative rounded-3xl overflow-hidden border border-border/60 shadow-[0_20px_60px_-20px_hsl(var(--primary)/0.25)]">
                   <img
                     src={imgOdoo}
-                    alt="Centralisation comptable dans Odoo, MFinances"
+                    alt={"Schéma de documents comptables centralisés automatiquement dans Odoo ERP"}
                     className="w-full h-auto"
                     loading="lazy"
                   />

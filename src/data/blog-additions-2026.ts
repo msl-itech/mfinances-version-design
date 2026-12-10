@@ -152,7 +152,7 @@ export const articlesAjoutes2026: BlogArticle[] = [
     "excerpt": "Comment préparer l'inventaire de fin d'année d'une PME belge ? Stocks, créances, dettes, justificatifs et décisions à prendre avant la clôture.",
     "category": "Contrôle de gestion",
     "categorySlug": "controle-de-gestion",
-    "published": false,
+    "published": true,
     "date": "2026-11-09",
     "canonical": "https://mfinances.be/blog/controle-de-gestion/inventaire-fin-annee-pme-belgique-2026/",
     "seoTitle": "Inventaire de fin d'année 2026 : guide PME belge",

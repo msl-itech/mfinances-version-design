@@ -548,7 +548,7 @@ export default function NewsroomArticlePage() {
                 <div data-anim="fade-up" className="mt-10 flex items-center gap-4 p-5 bg-secondary/40 border border-border/50 rounded-xl">
                   <img
                     src={article.author.avatar || avatarMika}
-                    alt={article.author.name}
+                    alt={`Portrait de ${article.author.name}`}
                     className="w-14 h-14 rounded-full object-cover border-2 border-primary/20 shrink-0"
                   />
                   <div>

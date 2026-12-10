@@ -204,7 +204,7 @@ export default function ControleDeGestion() {
           pills={["Forfaits Premium & Excellence", "Budget annuel", "5 KPIs surveillés"]}
           image={imgHero}
           imageSmall={imgHero400}
-          imageAlt="Tableaux de bord et rapports financiers pour le contrôle de gestion"
+          imageAlt={"Rapports financiers imprimés avec graphiques en barres et en anneaux, vus de dessus sur un bureau"}
           plaque="N°02 / Contrôle de gestion"
           cardTitlePrefix="Vos chiffres,"
           cardTitleAccent="actionnables"
@@ -447,7 +447,7 @@ export default function ControleDeGestion() {
                 <div className="mt-8 relative rounded-2xl overflow-hidden">
                   <img
                     src={imgKpi}
-                    alt="Dashboard KPI financier sur tablette"
+                    alt={"Tablette affichant un tableau de bord d'indicateurs financiers en barres et anneaux colorés"}
                     className="w-full h-[280px] object-cover"
                     loading="lazy"
                   />

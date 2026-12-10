@@ -182,7 +182,7 @@ export default function SocieteDeManagement() {
                   <Stamp className="text-accent drop-shadow-lg" />
                 </div>
                 <div className="relative rounded-[24px] overflow-hidden shadow-2xl aspect-[4/5] group cut-corner">
-                  <img src={imgHero} alt="Société de management patrimoniale à Bruxelles" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <img src={imgHero} alt={"Dirigeant en costume relisant des documents financiers à son bureau, devant une baie vitrée"} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent" />
                   <div className="absolute top-5 left-5 bg-primary-foreground/95 backdrop-blur-sm rounded-full px-4 py-2">
                     <span className="text-[10px] font-bold tracking-[0.18em] uppercase text-primary">Mgmt · Patrimoine</span>
@@ -652,7 +652,7 @@ export default function SocieteDeManagement() {
 
         {/* ── CTA FINAL ── */}
         <section className="bg-primary py-14 md:py-12 relative overflow-hidden">
-          <img src={imgMeeting} alt="Consultation société de management MFinances" className="absolute inset-0 w-full h-full object-cover opacity-15" />
+          <img src={imgMeeting} alt="" className="absolute inset-0 w-full h-full object-cover opacity-15" />
           <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/85 to-primary/40" />
           <div className="pointer-events-none absolute -bottom-16 right-0 select-none hidden md:block">
             <span aria-hidden="true" data-anim="text-scrub" data-scrub-dir="right" className="font-display italic text-[220px] leading-none text-primary-foreground/[0.05] tracking-tight">Discutons</span>

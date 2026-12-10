@@ -167,4 +167,10 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Sélection des tailles corrigée dans ResponsiveImage, vérifiée sur ordinateur/mobile ; 11 tests ciblés réussis, sans publication
 - [x] (Site) Photos d’en-tête des 9 autres pages « Qui nous accompagnons » restaurées depuis leurs originaux (1280 × 720, même photo, même cadrage), vérifiées dans le navigateur, sans publication
 - [x] (Site) Photos d’en-tête des 7 pages Services restaurées depuis leurs originaux (même photo, même cadrage), vérifiées sur ordinateur et mobile, sans publication
-- La suite complète a 2 échecs préexistants dans blog-six-seo.test.ts : dates éditoriales attendues antérieures à la révision du 10/12. Aucun contenu éditorial changé dans cette étape.
+
+## Étape 27 — Textes alternatifs et article lié (10/12/2026)
+- [x] (Site) Test des dates d'articles : règles (format, pas avant la publication, pas dans le futur) au lieu de dates figées ; 187 tests réussis
+- [x] (Site) Textes alternatifs descriptifs sur 92 pages : logo du pied de page, illustration du bandeau de cookies, photos d'en-tête Services et « Qui nous accompagnons », À propos, Contact, Tarifs, Société en veille
+- [x] (Site) Article « Inventaire de fin d'année 2026 » passé en ligne (catalogue de l'assistant et llms.txt mis à jour dans le code)
+- [ ] (Site) Lien de cet article vers « Stocks dormants » (brouillon) : en attente de la décision publier / retirer le lien
+- [ ] (Site) Catalogue de l'assistant : mise en ligne liée à celle de la version v5, en attente de l'accord

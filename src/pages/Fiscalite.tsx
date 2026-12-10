@@ -121,7 +121,7 @@ export default function Fiscalite() {
           pills={["ISOC · IPP · TVA", "Planification patrimoniale", "Préparation contrôle"]}
           image={imgHero}
           imageSmall={imgHero400}
-          imageAlt="Optimisation fiscale pour dirigeants de TPE, MFinances"
+          imageAlt={"Mains d'un conseiller à côté d'un ordinateur portable, de rapports chiffrés et de deux calculatrices"}
           plaque="N°05 / Fiscalité"
           cardTitlePrefix="Leviers"
           cardTitleAccent="légaux"
@@ -293,7 +293,7 @@ export default function Fiscalite() {
                 <div className="relative rounded-3xl overflow-hidden border border-border/60 shadow-[0_20px_60px_-20px_hsl(var(--primary)/0.25)]">
                   <img
                     src={imgLeviers}
-                    alt="Leviers d'optimisation fiscale belge, MFinances"
+                    alt={"Schéma des leviers fiscaux en Belgique : impôt des sociétés, impôt des personnes physiques, VVPRbis et dividendes, déductions pour investissement"}
                     className="w-full h-auto"
                     loading="lazy"
                   />

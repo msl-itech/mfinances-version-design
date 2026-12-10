@@ -171,7 +171,7 @@ export default function Asbl() {
                   <Stamp className="text-accent drop-shadow-lg" />
                 </div>
                 <div className="relative rounded-[24px] overflow-hidden shadow-2xl aspect-[4/5] group cut-corner">
-                  <img src={imgHero} alt="Équipe ASBL en réunion à Bruxelles" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <img src={imgHero} alt={"Quatre collègues debout autour d'un ordinateur portable, examinant ensemble des documents"} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent" />
                   <div className="absolute top-5 left-5 bg-primary-foreground/95 backdrop-blur-sm rounded-full px-4 py-2">
                     <span className="text-[10px] font-bold tracking-[0.18em] uppercase text-primary">ASBL · Subsides</span>

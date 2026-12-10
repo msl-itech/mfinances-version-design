@@ -74,7 +74,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-[1.5fr_repeat(5,minmax(0,1fr))] gap-8 lg:gap-8">
           {/* Col 1 — À propos */}
           <div className="sm:col-span-2 lg:col-span-1 space-y-5">
-            <img src={logoSquare} alt="MFinances" className="h-[60px] rounded-lg" />
+            <img src={logoSquare} alt="Logo MFinances, cabinet d'expertise comptable à Bruxelles" className="h-[60px] rounded-lg" />
             <p className="text-accent text-sm italic leading-relaxed">
               "Transformez votre stress en succès."
             </p>

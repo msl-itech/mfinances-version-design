@@ -152,7 +152,7 @@ export default function DafExternalise() {
           pills={["150 € HTVA / heure", "Réservé aux clients Excellence", "Réunion mensuelle"]}
           image={imgHero}
           imageSmall={imgHero400}
-          imageAlt="Réunion de pilotage financier avec un DAF externalisé MFinances"
+          imageAlt={"Deux hommes en réunion échangeant un rapport financier au-dessus d'une table en verre"}
           plaque="N°01 / Pilotage stratégique"
           cardTitlePrefix="Copilote"
           cardTitleAccent="financier"
@@ -241,7 +241,7 @@ export default function DafExternalise() {
                     srcSmall={imgDashboard400}
                     srcLarge={imgDashboard}
                     displayWidth={600}
-                    alt="Tableau de bord financier personnalisé"
+                    alt={"Ordinateur portable affichant un tableau de bord financier avec courbes et histogrammes"}
                     className="w-full h-[260px] object-cover"
                     loading="lazy"
                   />

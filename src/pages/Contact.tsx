@@ -569,7 +569,7 @@ export default function Contact() {
                       srcSmall={mikaPhoto400}
                       srcLarge={mikaPhoto}
                       displayWidth={340}
-                      alt="Mika MUSUNGAYI, fondateur MFinances"
+                      alt={"Mika MUSUNGAYI, fondateur de MFinances, debout bras croisés et souriant dans un couloir de bureaux"}
                       className="w-full h-[320px] object-cover object-top"
                       loading="lazy"
                     />

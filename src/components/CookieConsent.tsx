@@ -35,7 +35,7 @@ export default function CookieConsent() {
         <div className="relative flex items-start gap-4 sm:gap-5">
           <img
             src={cookieIllustration}
-            alt=""
+            alt="Illustration d'un cookie croqué aux pépites bleu marine et rouges"
             width={320}
             height={320}
             loading="lazy"

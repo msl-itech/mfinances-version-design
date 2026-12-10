@@ -137,7 +137,7 @@ export default function Tresorerie() {
           pills={["Forfait Excellence", "Mise à jour mensuelle", "Synchro Odoo"]}
           image={imgHero}
           imageSmall={imgHero400}
-          imageAlt="Prévisionnel de trésorerie sur écran, MFinances"
+          imageAlt={"Dirigeant de dos consultant des courbes de trésorerie sur un grand écran d'ordinateur"}
           plaque="N°03 / Trésorerie"
           cardTitlePrefix="Le cash,"
           cardTitleAccent="anticipé"
@@ -402,7 +402,7 @@ export default function Tresorerie() {
                 <div className="relative rounded-3xl overflow-hidden border border-border/60 shadow-[0_20px_60px_-20px_hsl(var(--primary)/0.25)]">
                   <img
                     src={imgOdoo}
-                    alt="Synchronisation automatique Odoo vers le prévisionnel de trésorerie"
+                    alt={"Schéma d'un écran Odoo dont les données alimentent un tableau prévisionnel de trésorerie"}
                     className="w-full h-auto"
                     loading="lazy"
                   />

@@ -304,7 +304,7 @@ export default function Services() {
                   <div className="relative rounded-[28px] overflow-hidden ring-1 ring-primary-foreground/10">
                     <img
                       src={imgHero}
-                      alt="Services de pilotage financier MFinances à Bruxelles"
+                      alt={"Trois collaborateurs devant un mur d'écrans affichant des tableaux de bord financiers"}
                       className="w-full h-[380px] md:h-[460px] object-cover transition-transform duration-[1.4s] group-hover:scale-[1.04]"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent" />

@@ -188,7 +188,7 @@ export default function SocieteEnVeille() {
               <div className="relative" data-anim="fade-up" data-delay="0.4">
                 <div className="absolute -inset-2 bg-accent/20 blur-2xl rounded-3xl" aria-hidden="true" />
                 <div className="relative rounded-2xl shadow-2xl overflow-hidden ring-1 ring-primary-foreground/10" data-tilt data-tilt-max="3">
-                  <img src={imgHero} alt="Bureau de comptabilité pour société en veille" className="w-full h-full object-cover" />
+                  <img src={imgHero} alt={"Mains d'un dirigeant parcourant des rapports financiers imprimés, tasse de café posée sur le bureau"} className="w-full h-full object-cover" />
                 </div>
               </div>
             </div>

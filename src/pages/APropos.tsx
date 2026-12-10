@@ -156,7 +156,7 @@ export default function APropos() {
             <div className="lg:col-span-3 relative">
               <div className="absolute -inset-2 bg-accent/15 blur-2xl rounded-3xl" aria-hidden="true" />
               <div className="relative rounded-2xl shadow-2xl overflow-hidden ring-1 ring-primary-foreground/10">
-                <img src={equipePhoto} alt="Équipe MFinances, cabinet comptable à Uccle, Bruxelles" className="w-full h-auto object-contain rounded-2xl" />
+                <img src={equipePhoto} alt={"Portraits des sept membres de l'équipe MFinances, debout côte à côte"} className="w-full h-auto object-contain rounded-2xl" />
               </div>
             </div>
           </div>
@@ -296,7 +296,7 @@ export default function APropos() {
                 <div className="absolute -inset-3 bg-accent/10 blur-2xl rounded-3xl" aria-hidden="true" />
                 <img
                   src={imgDashboard}
-                  alt="Dashboard de pilotage financier"
+                  alt={"Ordinateur portable affichant un tableau de bord de pilotage financier avec courbe et barres rouges"}
                   className="relative rounded-3xl w-full h-[280px] md:h-[400px] object-cover shadow-[0_30px_80px_-30px_hsl(var(--primary)/0.4)] ring-1 ring-border/40"
                 />
               </div>
@@ -447,7 +447,7 @@ export default function APropos() {
                 <div className="absolute -inset-3 bg-accent/15 blur-2xl rounded-3xl" aria-hidden="true" />
                 <img
                   src={mikaPortrait}
-                  alt="Mika MUSUNGAYI, fondateur de MFinances"
+                  alt={"Mika MUSUNGAYI, fondateur de MFinances, assis à son bureau, souriant, devant un mur de briques"}
                   className="relative rounded-3xl w-full aspect-[4/5] min-[480px]:aspect-[3/4] md:aspect-auto md:h-[440px] object-cover object-top shadow-[0_30px_80px_-30px_hsl(var(--primary)/0.4)] ring-1 ring-border/40"
                 />
                 <span className="absolute -bottom-4 left-4 bg-primary text-primary-foreground rounded-2xl px-5 py-3 shadow-lg flex items-center gap-2">
@@ -551,7 +551,7 @@ export default function APropos() {
                 <div className="absolute -inset-3 bg-accent/10 blur-2xl rounded-3xl" aria-hidden="true" />
                 <img
                   src={imgMeeting}
-                  alt="Réunion de conseil comptable avec les dirigeants"
+                  alt={"Trois personnes en réunion autour d'une table, examinant ensemble des documents chiffrés"}
                   className="relative rounded-3xl w-full h-[280px] md:h-[400px] object-cover shadow-[0_30px_80px_-30px_hsl(var(--primary)/0.4)] ring-1 ring-border/40"
                 />
               </div>

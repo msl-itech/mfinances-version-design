@@ -124,7 +124,7 @@ export default function PromoteursImmobiliers() {
 
             <div className="lg:col-span-5 relative">
               <div className="rounded-2xl shadow-2xl overflow-hidden relative">
-                <img src={imgHero} alt="Projet de promotion immobilière à Bruxelles" className="w-full h-full object-cover" />
+                <img src={imgHero} alt={"Immeuble à appartements en construction, entouré d'échafaudages et d'une grue"} className="w-full h-full object-cover" />
                 <div className="absolute top-4 left-4 bg-primary-foreground/95 backdrop-blur-sm rounded-lg px-3 py-2 shadow-lg">
                   <p className="text-[10px] font-bold tracking-[0.15em] uppercase text-accent font-body">N°03</p>
                   <p className="text-[12px] font-display text-primary leading-tight">Promotion / Marges</p>
