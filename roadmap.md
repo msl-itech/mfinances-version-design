@@ -181,4 +181,4 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 
 ## Étape 28 — Titres et descriptions Google de 7 pages (10/12/2026)
 - [x] (Site) Textes actuels relevés puis remplacés sur 4 pages fixes et 3 articles, sans changement du contenu visible, des H1, du design ou des URL
-- [ ] (Site) Vérifier les textes dans le navigateur et l'absence de titre dupliqué sur toutes les pages
+- [x] (Site) Textes exacts et canonicals vérifiés dans le navigateur sur les 7 pages ; 98 pages contrôlées, aucun titre dupliqué, aucune erreur navigateur ; 227 tests réussis
