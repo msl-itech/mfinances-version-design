@@ -158,3 +158,10 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 
 ## Étape 25 — Mention de validité des chiffres des indépendants (10/12/2026)
 - [x] (Site) Mention datée ajoutée aux 3 réponses concernées et aux mêmes chiffres dans leurs 3 articles sources (7 occurrences, dont une réponse directe) ; rendu ordinateur/mobile et FAQPage vérifiés, 23 tests réussis, sans publication
+
+## Étape 26 — Netteté des photos (10/12/2026)
+- [x] (Site) Original des indépendants restauré en WebP haute qualité, même photo et même cadrage
+- [x] (Site) Accueil : compression additionnelle réduite et taille choisie adaptée au recadrage
+- [ ] (Équipe) Fournir l’original haute résolution de la photo actuelle d’accueil (seule la version 800 × 436 est disponible)
+- [x] (Site) Sélection des tailles corrigée dans ResponsiveImage, vérifiée sur ordinateur/mobile ; 11 tests ciblés réussis, sans publication
+- La suite complète a 2 échecs préexistants dans blog-six-seo.test.ts : dates éditoriales attendues antérieures à la révision du 10/12. Aucun contenu éditorial changé dans cette étape.

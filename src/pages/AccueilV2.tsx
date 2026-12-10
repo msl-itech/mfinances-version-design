@@ -44,8 +44,8 @@ import Stamp from "@/components/ui/Stamp";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { useGoogleReviews, formatReviewSummary } from "@/hooks/use-google-reviews";
 import equipePhoto from "@/assets/mfinances-equipe-travail.webp";
-import equipePhotoAvifSet from "@/assets/mfinances-equipe-travail.webp?w=400;800&format=avif&quality=55&as=srcset";
-import equipePhotoWebpSet from "@/assets/mfinances-equipe-travail.webp?w=400;800&format=webp&quality=70&as=srcset";
+import equipePhotoAvifSet from "@/assets/mfinances-equipe-travail.webp?w=400;800&format=avif&quality=80&as=srcset";
+import equipePhotoWebpSet from "@/assets/mfinances-equipe-travail.webp?w=400;800&format=webp&quality=90&as=srcset";
 import mikaPhoto from "@/assets/mika-musungayi.webp";
 import mikaPhoto720 from "@/assets/mika-musungayi-720.webp";
 import imgControle from "@/assets/service-controle-gestion.webp";
@@ -348,12 +348,12 @@ export default function AccueilV2() {
                   <source
                     type="image/avif"
                     srcSet={equipePhotoAvifSet}
-                    sizes="(min-width: 1024px) 45vw, 100vw"
+                    sizes="(min-width: 1024px) max(45vw, 1175px), max(100vw, 588px)"
                   />
                   <img
                     src={equipePhoto}
                     srcSet={equipePhotoWebpSet}
-                    sizes="(min-width: 1024px) 45vw, 100vw"
+                    sizes="(min-width: 1024px) max(45vw, 1175px), max(100vw, 588px)"
                     width={800}
                     height={436}
                     alt="Équipe MFinances en réunion"

@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Link } from "react-router-dom";
-import imgHero from "@/assets/independants-hero.webp";
+import imgHeroAsset from "@/assets/independants-haute-qualite.webp.asset.json";
+
+const imgHero = imgHeroAsset.url;
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
