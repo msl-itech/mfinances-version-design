@@ -145,4 +145,4 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Ajouter les textes demandés au premier tiers et en fin, sans modifier les paragraphes
 - [x] (Site) Vérifier les liens et montrer un article sur ordinateur et mobile, sans publier
 - [x] (Site) Préserver le suivi historique des boutons et les UTM, reprendre « En 30 minutes » dans les trois réponses concernées ; 23 tests et les six articles vérifiés dans le navigateur
-- [ ] (Site) Publier les ajustements validés des six articles
+- [x] (Site) Publication des ajustements validés des six articles demandée sur Lovable
