@@ -191,8 +191,8 @@ export default function QuiNousAccompagnons() {
   return (
     <div ref={root} className="min-h-screen">
       <SEOHead
-        title="Qui nous accompagnons | MFinances Bruxelles"
-        description="MFinances accompagne indépendants, Horeca, professions de santé, entreprises en croissance et promoteurs immobiliers à Bruxelles."
+        title="Expert-comptable pour indépendants, ASBL et PME à Bruxelles"
+        description="Horeca, santé, immobilier, sociétés de management, ASBL, sociétés en veille : un accompagnement par profil, par un cabinet ITAA à Uccle."
         canonical="https://mfinances.be/qui-nous-accompagnons/"
         schemaJson={breadcrumbJsonLd}
       />

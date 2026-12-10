@@ -94,8 +94,8 @@ export default function CreationEntreprise() {
   return (
     <div ref={root} className="min-h-screen">
       <SEOHead
-        title="Création d'Entreprise Bruxelles | MFinances"
-        description="Plan financier, choix de la forme juridique et accompagnement à l'acte authentique. 800€ HTVA. Cabinet MFinances, Bruxelles."
+        title="Créer sa société en Belgique : 800 € HTVA tout compris"
+        description="Plan financier, choix de la forme juridique, accompagnement jusqu'à l'acte notarié. Forfait fixe, sans surprise, par un expert-comptable ITAA."
         canonical="https://mfinances.be/services/creation-entreprise/"
         schemaJson={[breadcrumbJsonLd, faqJsonLd, createServiceSchema({ name: "Création d'entreprise", serviceType: "Création d'entreprise", url: "https://mfinances.be/services/creation-entreprise/", description: "Plan financier, choix de la forme juridique et accompagnement à l'acte authentique." })]}
       />

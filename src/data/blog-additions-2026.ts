@@ -15,9 +15,9 @@ export const articlesAjoutes2026: BlogArticle[] = [
     "published": true,
     "date": "2026-11-16",
     "canonical": "https://mfinances.be/blog/comptabilite-odoo/changer-expert-comptable-belgique-pme/",
-    "seoTitle": "Changer d'expert-comptable en Belgique : guide PME",
-    "metaDescription": "Votre PME veut changer d'expert-comptable ? Délais, transfert du dossier, mandats et continuité : la méthode pour changer sans perdre le fil.",
-    "dateModified": "2026-11-16",
+    "seoTitle": "Changer d'expert-comptable en Belgique : mode d'emploi",
+    "metaDescription": "Préavis, transfert du dossier, mandats fiscaux, continuité des déclarations. Les étapes réelles, sans rupture de service.",
+    "dateModified": "2026-12-10",
     "pillarPage": "/services/comptabilite/"
   },
   {

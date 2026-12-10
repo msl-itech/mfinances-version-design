@@ -56,8 +56,8 @@ export default function FraisDefendablesPage() {
   return (
     <div ref={root} className="min-h-screen bg-background">
       <SEOHead
-        title="Frais Défendables | Analyseur fiscal belge | MFinances"
-        description="Vérifiez en 3 questions si un frais pro est défendable en cas de contrôle fiscal belge. 30 catégories : outil gratuit MFinances."
+        title="Vos frais professionnels passeraient-ils un contrôle ?"
+        description="30 postes de frais analysés, verdict immédiat en feu tricolore. Outil gratuit d'un cabinet d'expertise comptable belge."
         canonical="https://mfinances.be/frais-defendables/"
         schemaJson={[webAppSchema, breadcrumbSchema, createFaqSchema(faqData)]}
       />

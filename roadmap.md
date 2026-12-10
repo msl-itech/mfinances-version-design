@@ -178,3 +178,7 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [x] (Site) Accueil : textes alternatifs précisés (photo d'en-tête, deux portraits de Mika)
 - [x] (Site) Trois articles ramenés à 2 clics de l'accueil : deux articles BFR dans « Nos articles trésorerie » (page Trésorerie), « Inventaire de fin d'année 2026 » en « À lire » (page Comptabilité)
 - [x] (Site) Dates du sitemap calculées depuis l’historique réel (script + test de fraîcheur), 69 dates corrigées
+
+## Étape 28 — Titres et descriptions Google de 7 pages (10/12/2026)
+- [x] (Site) Textes actuels relevés puis remplacés sur 4 pages fixes et 3 articles, sans changement du contenu visible, des H1, du design ou des URL
+- [ ] (Site) Vérifier les textes dans le navigateur et l'absence de titre dupliqué sur toutes les pages

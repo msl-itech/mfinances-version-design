@@ -278,8 +278,8 @@ export default function NotreOrganisation() {
   return (
     <div ref={root} className="min-h-screen bg-background">
       <SEOHead
-        title="Notre organisation | MFINANCES, Odoo & pilotage financier"
-        description="Découvrez comment MFINANCES associe expertise comptable ITAA, traitement des données financières et maîtrise d'Odoo pour un pilotage financier d'élite des PME."
+        title="Comment MFinances travaille : collecter, fiabiliser, décider"
+        description="Trois expertises intégrées, de la saisie au pilotage financier. La méthode d'un cabinet ITAA qui va au-delà des déclarations."
         canonical="https://mfinances.be/notre-organisation/"
         schemaJson={[
           organisationPageSchema,
