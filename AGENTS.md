@@ -1,5 +1,6 @@
 - Keep blog revisions and conversion copy in the existing article data files; opt-in rendering flags isolate editorial changes to selected articles, replacing legacy inline/end CTAs without altering article text.
 - Use page-specific editorial revision dates for Article dateModified and sitemap lastmod; never derive them from build time.
+- Fixed-page lastmod is derived from git by `bun scripts/update-sitemap-lastmod.ts` (last commit that changed content, not styling); run it after editing a page or article instead of hand-editing dates. src/test/sitemap-freshness.test.ts compares content fingerprints (src/data/sitemap-fingerprints.json) so a stale date fails the suite; a page whose text lives in another file needs an EXTRA_SOURCES entry in scripts/sitemap-freshness.ts.
 - Keep the appointment destination in a shared module and use it for booking CTAs so attribution preserves the selected appointment.
 - ServicePageHero owns the booking/diagnostic CTA pair; keep legacy CTA props compatible for existing callers.
 - Generate bundled homepage photo variants with vite-imagetools and use a picture with width-based sources; this reduces transfer size without replacing the approved photo or changing its framing.- Playfair Display is self-hosted via @fontsource (latin subsets imported in main.tsx); never load it from Google Fonts, which blocks first render.

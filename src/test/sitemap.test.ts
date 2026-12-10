@@ -15,8 +15,14 @@ describe("generated sitemap", () => {
     expect(locs).toContain("https://mfinances.be/newsroom/");
     expect(locs).toContain("https://mfinances.be/newsroom/mika-musungayi-finance-connectee-odoo/");
   });
-  it("dates the home page 2026-10-27", () => {
-    expect(xml).toContain("<loc>https://mfinances.be/</loc><lastmod>2026-10-27</lastmod>");
+  it("gives every dated address a real past date", () => {
+    const today = new Date().toISOString().slice(0, 10);
+    const dates = [...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]);
+    expect(dates.length).toBeGreaterThan(0);
+    for (const d of dates) {
+      expect(d).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(d <= today).toBe(true);
+    }
   });
   it("uses an article's revision date", () => {
     expect(xml).toContain("creer-srl-belgique-2026/</loc><lastmod>2026-12-10</lastmod>");

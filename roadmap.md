@@ -177,3 +177,4 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [ ] (Site) Catalogue de l'assistant : mise en ligne liée à celle de la version v5, en attente de l'accord
 - [x] (Site) Accueil : textes alternatifs précisés (photo d'en-tête, deux portraits de Mika)
 - [x] (Site) Trois articles ramenés à 2 clics de l'accueil : deux articles BFR dans « Nos articles trésorerie » (page Trésorerie), « Inventaire de fin d'année 2026 » en « À lire » (page Comptabilité)
+- [x] (Site) Dates du sitemap calculées depuis l’historique réel (script + test de fraîcheur), 69 dates corrigées

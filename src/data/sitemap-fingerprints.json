@@ -1,0 +1,264 @@
+{
+  "pages": {
+    "/": "3817d22be966c9b0",
+    "/a-propos/": "d1e54d9f57bc687a",
+    "/notre-organisation/": "f703dc4b24aae43d",
+    "/societe-en-veille/": "a796da4d1d183020",
+    "/tarifs/": "f1c1d9164740a04a",
+    "/diagnostic/": "10e0885ab2c28895",
+    "/contact/": "288ef29284bc8abe",
+    "/support/": "cedd4e828d74f023",
+    "/checklist-tresorerie/": "d5a5ce8fef29c1ca",
+    "/frais-defendables/": "fad89a5849fced46",
+    "/services/": "14a65eac027a9bb9",
+    "/services/daf-externalise/": "e11014da18b7c6ca",
+    "/services/controle-de-gestion/": "2a336ed85fa2986f",
+    "/services/tresorerie/": "c409d634e71514e8",
+    "/services/comptabilite/": "b4930ad9ae8e62c1",
+    "/services/fiscalite/": "e51185e99606704c",
+    "/services/creation-entreprise/": "c35ef6abc8722718",
+    "/qui-nous-accompagnons/": "9de478ed656d86c8",
+    "/qui-nous-accompagnons/independants-et-startups/": "9c8b8622b94c83a3",
+    "/qui-nous-accompagnons/commerce-et-horeca/": "d08d377bbbed9776",
+    "/qui-nous-accompagnons/professions-de-sante/": "90cf848d6a233231",
+    "/qui-nous-accompagnons/entreprises-en-croissance/": "0626f318725d3102",
+    "/qui-nous-accompagnons/promoteurs-immobiliers/": "dbdb2086d1d2f3a7",
+    "/qui-nous-accompagnons/asbl/": "d30e4e1626909b00",
+    "/qui-nous-accompagnons/societe-exploitation/": "f06a9e534b0dacaf",
+    "/qui-nous-accompagnons/societe-de-moyens/": "62864f4ec1bdffb3",
+    "/qui-nous-accompagnons/societe-de-management/": "619abe9864402551",
+    "/blog/fiscalite-belgique/bureau-a-domicile/": "24a2738956a8b0c1",
+    "/ressources/calculateur-bureau/": "9ed18de07f93da84",
+    "/ressources/generateur-bail/": "b875b79260d6735b",
+    "/ressources/checklist-controle-bureau/": "6f4017e992d06eed",
+    "/mentions-legales/": "29c2a9926d754cdf",
+    "/politique-de-confidentialite/": "5faf4eec9ccef136",
+    "/politique-de-cookies/": "ad4cce4cfda02a74"
+  },
+  "articles": {
+    "tresorerie-vs-benefices": {
+      "hash": "4e035bdb1db050b9",
+      "lastmod": "2026-12-09"
+    },
+    "investir-sans-fragiliser-tresorerie": {
+      "hash": "595d4034a763a7ed",
+      "lastmod": "2026-08-10"
+    },
+    "gestion-stocks-tresorerie": {
+      "hash": "18de88cfebd1fdad",
+      "lastmod": "2026-08-10"
+    },
+    "tresorerie-face-concurrence": {
+      "hash": "a4a6a5bcfc7ff3ef",
+      "lastmod": "2026-08-10"
+    },
+    "fidelisation-tresorerie": {
+      "hash": "e2fd8bd29f9466dd",
+      "lastmod": "2026-08-10"
+    },
+    "anticiper-flux-tresorerie": {
+      "hash": "f2f1bb21506c3ea2",
+      "lastmod": "2026-10-28"
+    },
+    "daf-externalise-definition": {
+      "hash": "2239406de74817da",
+      "lastmod": "2026-10-28"
+    },
+    "quand-faire-appel-daf": {
+      "hash": "8cdf3d0ad6e3d007",
+      "lastmod": "2026-10-23"
+    },
+    "daf-externalise-vs-expert-comptable": {
+      "hash": "16cbaa7bd32683bc",
+      "lastmod": "2026-08-10"
+    },
+    "decisions-daf-fait-difference": {
+      "hash": "6941d63c042314dd",
+      "lastmod": "2026-08-10"
+    },
+    "controle-gestion-tpe-definition": {
+      "hash": "7c42465c33716d86",
+      "lastmod": "2026-08-10"
+    },
+    "kpis-tpe-dirigeant": {
+      "hash": "ad9264a2a5683a64",
+      "lastmod": "2026-12-09"
+    },
+    "budget-annuel-tpe": {
+      "hash": "b20e538efd2fb4ec",
+      "lastmod": "2026-08-10"
+    },
+    "analyse-ecarts-budgetaires": {
+      "hash": "d4d3c4b79ceac93d",
+      "lastmod": "2026-08-10"
+    },
+    "vvprbis-belgique": {
+      "hash": "74fdd7da215d07b2",
+      "lastmod": "2026-12-10"
+    },
+    "vvprbis-guide-complet-2026": {
+      "hash": "8160abe2b9bba06b",
+      "lastmod": "2026-11-11"
+    },
+    "reserve-liquidation-belgique": {
+      "hash": "d6032b5df95bcb67",
+      "lastmod": "2026-12-10"
+    },
+    "remuneration-dirigeant-belgique": {
+      "hash": "88622685811793df",
+      "lastmod": "2026-12-09"
+    },
+    "voiture-societe-belgique": {
+      "hash": "86a1721194ff68f2",
+      "lastmod": "2026-08-10"
+    },
+    "declaration-isoc-belgique": {
+      "hash": "91ce176a2bd6adf8",
+      "lastmod": "2026-12-09"
+    },
+    "srl-vs-independant-belgique": {
+      "hash": "9f5f6a5afaf31726",
+      "lastmod": "2026-12-10"
+    },
+    "creer-srl-belgique-2026": {
+      "hash": "75419cc5a58e5657",
+      "lastmod": "2026-12-10"
+    },
+    "cout-creation-societe-belgique": {
+      "hash": "f7d7d2eb4acffbc6",
+      "lastmod": "2026-08-10"
+    },
+    "plan-financier-obligatoire-belgique": {
+      "hash": "0f367071412e9433",
+      "lastmod": "2026-08-10"
+    },
+    "erreurs-creation-societe-belgique": {
+      "hash": "acb2623c7fff50b9",
+      "lastmod": "2026-08-10"
+    },
+    "pourquoi-pas-argent-sur-compte": {
+      "hash": "b6db33de2f25a07f",
+      "lastmod": "2026-08-10"
+    },
+    "argent-disparait-fin-mois": {
+      "hash": "13d9714f18f07536",
+      "lastmod": "2026-12-09"
+    },
+    "stress-fin-mois-dirigeant-tpe": {
+      "hash": "f62c9eb4f7c1070e",
+      "lastmod": "2026-12-09"
+    },
+    "combien-reserve-securite-tpe": {
+      "hash": "049fb128db884793",
+      "lastmod": "2026-08-10"
+    },
+    "combien-me-payer-independant-belgique": {
+      "hash": "d218cf1899e08fe9",
+      "lastmod": "2026-12-10"
+    },
+    "je-paye-trop-impots-belgique": {
+      "hash": "7cb3f8da8afbfc7e",
+      "lastmod": "2026-08-10"
+    },
+    "pourquoi-comptable-aide-pas": {
+      "hash": "8d0cf324f2ffd158",
+      "lastmod": "2026-08-10"
+    },
+    "suis-je-rentable-tpe": {
+      "hash": "3bf965a5b3c09819",
+      "lastmod": "2026-10-28"
+    },
+    "bfr-dossier-bancaire-credit-tpe": {
+      "hash": "abd4ff0959c1d854",
+      "lastmod": "2026-12-09"
+    },
+    "bfr-definition-formule-tpe": {
+      "hash": "c37e472e6ed6e7a6",
+      "lastmod": "2026-10-23"
+    },
+    "bfr-recrutement-impact-tresorerie": {
+      "hash": "434b3b6030bef7f5",
+      "lastmod": "2026-12-09"
+    },
+    "seuil-de-rentabilite-multi-services": {
+      "hash": "23864e212ffb10a8",
+      "lastmod": "2026-08-10"
+    },
+    "frais-professionnels-deductibles-belgique": {
+      "hash": "c32c64ad29e11c14",
+      "lastmod": "2026-12-09"
+    },
+    "frais-mixtes-belgique": {
+      "hash": "21bae8dd5c2be451",
+      "lastmod": "2026-08-10"
+    },
+    "bureau-a-domicile": {
+      "hash": "675ee44ac1f96e68",
+      "lastmod": "2026-07-21"
+    },
+    "calcul-bureau-a-domicile": {
+      "hash": "f21195aebf8ce522",
+      "lastmod": "2026-10-28"
+    },
+    "piece-usage-mixte-bureau": {
+      "hash": "a68b58fde0c0c91f",
+      "lastmod": "2026-10-23"
+    },
+    "locataire-societe-sous-location-loyer": {
+      "hash": "c214cbd3b103c499",
+      "lastmod": "2026-07-21"
+    },
+    "louer-meubles-bureau-societe": {
+      "hash": "64479ed194a2d68c",
+      "lastmod": "2026-08-10"
+    },
+    "comparatif-bureau-a-domicile-statut": {
+      "hash": "cb8670e65021bbd6",
+      "lastmod": "2026-08-10"
+    },
+    "erreurs-bureau-a-domicile-controle-fiscal": {
+      "hash": "047cbbb36bf51b55",
+      "lastmod": "2026-07-21"
+    },
+    "combinaison-bureau-a-domicile": {
+      "hash": "eef882d3b088c7b3",
+      "lastmod": "2026-08-10"
+    },
+    "requalification-loyer-remuneration": {
+      "hash": "fa3996aa0da9a12f",
+      "lastmod": "2026-12-10"
+    },
+    "fin-deduction-interets-immobilier-2026": {
+      "hash": "b79a3c0633615fe6",
+      "lastmod": "2026-11-09"
+    },
+    "changer-expert-comptable-belgique-pme": {
+      "hash": "8cffbcf89f027ad1",
+      "lastmod": "2026-11-16"
+    },
+    "expert-comptable-odoo-belgique-pme": {
+      "hash": "6bcb357f87e64285",
+      "lastmod": "2026-11-16"
+    },
+    "comptabilite-retard-reprise-pme": {
+      "hash": "3dc62941acbe15db",
+      "lastmod": "2026-11-16"
+    },
+    "peppol-2027-controles-pme-odoo": {
+      "hash": "54d2a0d76d377d5c",
+      "lastmod": "2026-11-16"
+    },
+    "inventaire-fin-annee-pme-belgique-2026": {
+      "hash": "76e755b88d79743b",
+      "lastmod": "2026-11-09"
+    },
+    "inventaire-physique-odoo-18-pme": {
+      "hash": "8db6315ffaa93711",
+      "lastmod": "2026-11-16"
+    },
+    "stocks-dormants-reduction-valeur-fin-annee": {
+      "hash": "6cdda05fa57d1195",
+      "lastmod": "2026-11-09"
+    }
+  }
+}
