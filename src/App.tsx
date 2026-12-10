@@ -336,6 +336,25 @@ const App = () => {
               path="/blog/fiscalite-belgique/bureau-a-domicile/"
               element={<BureauADomicileHub />}
             />
+            {/* Legacy blog article redirects (client-side; pair with HTTP 301 in Cloudflare/Encited) */}
+            <Route
+              path="/blog/fiscalite-belgique/pourquoi-comptable-aide-pas"
+              element={
+                <Navigate
+                  to="/blog/daf-externalise/pourquoi-comptable-aide-pas/"
+                  replace
+                />
+              }
+            />
+            <Route
+              path="/blog/fiscalite-belgique/pourquoi-comptable-aide-pas/"
+              element={
+                <Navigate
+                  to="/blog/daf-externalise/pourquoi-comptable-aide-pas/"
+                  replace
+                />
+              }
+            />
             <Route path="/blog/:categorySlug/" element={<BlogCategory />} />
             <Route
               path="/blog/:categorySlug/:articleSlug/"

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useParams, useSearchParams } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -11,7 +11,7 @@ import {
   Accordion, AccordionContent, AccordionItem, AccordionTrigger,
 } from "@/components/ui/accordion";
 import { ArrowRight, ArrowLeft, Clock, Calendar, User, Linkedin, Mail, ChevronUp, List } from "lucide-react";
-import { blogCategories, getArticleBySlug, getPublishedArticlesByCategory } from "@/data/blog-data";
+import { blogArticles, blogCategories, getArticleBySlug, getPublishedArticlesByCategory } from "@/data/blog-data";
 import { articleContent } from "@/data/blog-articles-content";
 import { getArticleGeoFaqs } from "@/data/article-geo-faqs";
 import BfrCalculator from "@/components/BfrCalculator";
@@ -87,6 +87,9 @@ export default function BlogArticle() {
   const [searchParams] = useSearchParams();
   const isPreview = searchParams.get("preview") === "1";
   const article = categorySlug && articleSlug ? getArticleBySlug(categorySlug, articleSlug) : undefined;
+  const movedArticle = !article && articleSlug
+    ? blogArticles.find((a) => a.slug === articleSlug && a.published)
+    : undefined;
   const category = blogCategories.find((c) => c.slug === categorySlug);
   const content = articleSlug ? articleContent[articleSlug] : undefined;
   const isArticle2026 = !!article && articleSlugs2026.has(article.slug);
@@ -121,6 +124,10 @@ export default function BlogArticle() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  if (movedArticle) {
+    return <Navigate to={`/blog/${movedArticle.categorySlug}/${movedArticle.slug}/`} replace />;
+  }
 
   if (!article || (!article.published && !isPreview) || !category || !content) {
     return (
