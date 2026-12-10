@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Link } from "react-router-dom";
-import imgHero from "@/assets/entreprises-croissance-hero.webp";
+import imgHeroAsset from "@/assets/entreprises-croissance-haute-qualite.webp.asset.json";
+const imgHero = imgHeroAsset.url;
 import imgMeeting from "@/assets/daf-meeting-team.webp";
 
 import Header from "@/components/Header";
