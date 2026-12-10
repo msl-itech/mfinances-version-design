@@ -149,6 +149,7 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 
 ## Étape 24 — Trois pages de profil : questions fréquentes et conversion (10/12/2026)
 - [x] (Site) Page ASBL : 8 questions (H2 + H3), données structurées identiques, bloc « Réserver un appel » / « Diagnostic gratuit », liens « comptable pour ASBL » depuis Comptabilité et Tarifs
-- [ ] (Équipe) Mika : compléter 4 réponses ASBL (seuils grande association, TVA, activités commerciales, registre UBO) et le lieu de dépôt des comptes d'une petite ASBL ; ne pas publier avant
+- [x] (Site) Page ASBL : 4 questions sans réponse retirées de la page et du FAQPage, ancien bloc final retiré, publication demandée le 10/12/2026
+- [ ] (Équipe) Mika : fournir les réponses pour remettre les 4 questions ASBL retirées (seuils grande association, TVA, activités commerciales, registre UBO)
 - [ ] (Site) Page Indépendants et startups : en attente de la validation de la page ASBL
 - [ ] (Site) Page Société en veille : en attente de la validation de la page précédente

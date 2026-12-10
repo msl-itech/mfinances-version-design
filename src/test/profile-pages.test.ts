@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { bookingUrlWithContent } from "@/lib/appointment";
-import { asblFaqs } from "@/data/profile-faqs";
+import { asblFaqs, TO_COMPLETE } from "@/data/profile-faqs";
 
 describe("Pages de profil", () => {
   beforeEach(() => {
@@ -17,16 +17,16 @@ describe("Pages de profil", () => {
     });
   });
 
-  it("la page ASBL reprend les 8 questions demandées, dans l'ordre", () => {
+  it("la page ASBL ne publie que les questions dont la réponse est validée", () => {
     expect(asblFaqs.map((f) => f.q)).toEqual([
       "Une ASBL doit-elle tenir une comptabilité en partie double ?",
-      "Quels seuils font passer une ASBL en grande association ?",
       "Où une ASBL dépose-t-elle ses comptes annuels ?",
-      "Une ASBL doit-elle facturer la TVA ?",
-      "Une ASBL peut-elle avoir des activités commerciales ?",
       "Comment comptabiliser un subside ?",
-      "Que faut-il déclarer au registre UBO ?",
       "Combien coûte un comptable pour une ASBL ?",
     ]);
+    for (const f of asblFaqs) {
+      expect(f.a).not.toContain(TO_COMPLETE);
+      expect(f.a.trim().length).toBeGreaterThan(20);
+    }
   });
 });

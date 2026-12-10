@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Link } from "react-router-dom";
 import imgHero from "@/assets/asbl-hero.webp";
-import imgMeeting from "@/assets/daf-meeting-team.webp";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -433,38 +432,6 @@ export default function Asbl() {
                   <span className="font-bold text-foreground">Marie-Claire</span> : Secrétaire générale, ASBL culturelle, Bruxelles
                 </p>
                 <span className="h-px w-8 bg-accent/60" />
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ── CTA FINAL ── */}
-        <section className="bg-primary py-14 md:py-12 relative overflow-hidden">
-          <img src={imgMeeting} alt="" className="absolute inset-0 w-full h-full object-cover opacity-15" />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/85 to-primary/40" />
-          <div className="pointer-events-none absolute -bottom-16 right-0 select-none hidden md:block">
-            <span aria-hidden="true" data-anim="text-scrub" className="font-display italic text-[220px] leading-none text-primary-foreground/[0.05] tracking-tight">Discutons</span>
-          </div>
-          <div className="mx-auto max-w-[900px] px-6 lg:px-12 text-center relative z-10">
-            <div data-anim="fade-up">
-              <div className="flex items-center gap-3 mb-5 justify-center">
-                <span className="h-px w-10 bg-accent/60" />
-                <span className="text-accent text-[11px] font-bold tracking-[0.2em] uppercase font-body">Premier contact</span>
-                <span className="h-px w-10 bg-accent/60" />
-              </div>
-              <h2 className="font-display text-[28px] md:text-[48px] text-primary-foreground leading-[1.1]">
-                Votre ASBL mérite un <span className="text-accent italic">accompagnement</span> dédié
-              </h2>
-              <p className="text-primary-foreground/75 text-[16px] leading-relaxed mt-5 font-body max-w-[600px] mx-auto">
-                Premier échange gratuit et confidentiel : nous analysons vos besoins comptables et financiers.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-10">
-                <Button variant="accent" size="lg" className="rounded-full whitespace-normal text-center group" asChild>
-                  <Link to="/contact/">Consultation gratuite <ArrowRight size={16} className="ml-1 flex-shrink-0 transition-transform group-hover:translate-x-1" /></Link>
-                </Button>
-                <Button variant="outline-white" size="lg" className="rounded-full whitespace-normal text-center" asChild>
-                  <Link to="/tarifs/">Voir les tarifs <ArrowRight size={16} className="ml-1 flex-shrink-0" /></Link>
-                </Button>
               </div>
             </div>
           </div>
