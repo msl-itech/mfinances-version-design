@@ -7,7 +7,7 @@ import { submitLead } from "@/lib/odoo-submit";
 import { getMFContext, type MFContext } from "@/lib/visitor-tracker";
 import { trackChatbotEvent, getSessionId, type ChatbotEventType } from "@/lib/chatbot-analytics";
 import { BOOKING_URL } from "@/lib/appointment";
-import { buildUtmQuery } from "@/lib/utm-enrich";
+import { buildUtmQuery, resolveAttribution } from "@/lib/utm-enrich";
 import {
   ALLOWED_BLOG_PATHS,
   BLOG_CATEGORY_CHAT,
@@ -509,10 +509,14 @@ export default function ChatBot() {
     ].filter(Boolean).join(", ");
     const e2 = escapeHtml;
 
+    // Provenance : mêmes champs que les formulaires (source, moyen, campagne), lus par le relais Odoo.
+    const { utm_content, ...utm } = resolveAttribution();
+
     tagCtaContext("chatbot");
     const result = await submitLead({
       name: visitorCtx.prenom || email.split("@")[0],
       email_from: email,
+      ...utm,
       description: [
         `<h3>Lead Chatbot : priorité ${priorite}</h3>`,
         `<table style="border-collapse:collapse;width:100%">`,
@@ -522,7 +526,8 @@ export default function ChatBot() {
         `<tr><td><strong>Secteur</strong></td><td>${e2(visitorCtx.sector || "non identifié")}</td></tr>`,
         `<tr><td><strong>Pages vues</strong></td><td>${e2(visitorCtx.pages.join(", "))}</td></tr>`,
         `<tr><td><strong>Visite n°</strong></td><td>${Number(visitorCtx.visitCount) || 1} | Temps : ${Math.floor((Number(visitorCtx.timeSeconds) || 0) / 60)} min</td></tr>`,
-        `<tr><td><strong>Source</strong></td><td>${e2(visitorCtx.source)}${visitorCtx.utmCampaign ? ` (${e2(visitorCtx.utmCampaign)})` : ""}</td></tr>`,
+        `<tr><td><strong>Source</strong></td><td>${e2(utm.utm_source)} / ${e2(utm.utm_medium)}${utm.utm_campaign ? ` / ${e2(utm.utm_campaign)}` : ""}</td></tr>`,
+        `<tr><td><strong>Contenu (utm_content)</strong></td><td>${e2(utm_content || "-")}</td></tr>`,
         `<tr><td><strong>Outils</strong></td><td>${outils || "aucun"}</td></tr>`,
         `<tr><td><strong>Messages</strong></td><td>${userMsgCount}</td></tr>`,
         `</table>`,

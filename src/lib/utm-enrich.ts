@@ -23,7 +23,12 @@ export interface UtmData {
   utm_campaign: string;
 }
 
-function readStoredUtm(): Partial<UtmData> {
+/** Provenance complète : les trois champs envoyés à Odoo + utm_content (gardé dans la description). */
+export interface Attribution extends UtmData {
+  utm_content: string;
+}
+
+function readStoredUtm(): Partial<Attribution> {
   try {
     const raw = localStorage.getItem(UTM_STORAGE_KEY);
     return raw ? JSON.parse(raw) : {};
@@ -32,7 +37,7 @@ function readStoredUtm(): Partial<UtmData> {
   }
 }
 
-function persistUtm(utm: Partial<UtmData>): void {
+function persistUtm(utm: Partial<Attribution>): void {
   try {
     localStorage.setItem(UTM_STORAGE_KEY, JSON.stringify(utm));
   } catch {
@@ -40,56 +45,61 @@ function persistUtm(utm: Partial<UtmData>): void {
   }
 }
 
+/** Site d'origine mémorisé à l'arrivée (sessionStorage) : survit à un rechargement de page. */
+function sessionReferrerHost(): string {
+  try {
+    const ref = sessionStorage.getItem("mf_referrer") || document.referrer;
+    if (!ref) return "";
+    const host = new URL(ref).hostname.replace(/^www\./, "");
+    return host.includes(SITE_DOMAIN) || host === window.location.hostname ? "" : host;
+  } catch {
+    return "";
+  }
+}
+
 /**
- * Résout les UTM effectifs :
- *   1. Query string courante (attribution la plus récente)
- *   2. UTM déjà stockés (première visite)
- *   3. Fallback referrer / direct
+ * Résout la provenance effective :
+ *   1. UTM de l'adresse courante : ils REMPLACENT le jeu mémorisé en entier
+ *      (jamais de mélange entre la source d'une campagne et le contenu d'une autre).
+ *   2. UTM mémorisés (localStorage `mf_utm`) : valables sur toutes les pages suivantes.
+ *   3. Site d'origine de la session, sinon « direct ».
  */
-export function resolveUtm(): UtmData {
+export function resolveAttribution(): Attribution {
   if (typeof window === "undefined") {
-    return { utm_source: "direct", utm_medium: "none", utm_campaign: "" };
+    return { utm_source: "direct", utm_medium: "none", utm_campaign: "", utm_content: "" };
   }
 
   const params = new URLSearchParams(window.location.search);
-  const fromUrl: Partial<UtmData> = {};
-  const src = params.get("utm_source");
-  const med = params.get("utm_medium");
-  const camp = params.get("utm_campaign");
-  if (src) fromUrl.utm_source = src;
-  if (med) fromUrl.utm_medium = med;
-  if (camp) fromUrl.utm_campaign = camp;
-
-  if (Object.keys(fromUrl).length > 0) {
-    const merged = { ...readStoredUtm(), ...fromUrl };
-    persistUtm(merged);
+  const fromUrl: Partial<Attribution> = {};
+  for (const key of ["utm_source", "utm_medium", "utm_campaign", "utm_content"] as const) {
+    const value = params.get(key)?.trim().slice(0, 120);
+    if (value) fromUrl[key] = value;
   }
+  // utm_content seul (ex. lien interne) ne compte pas comme une nouvelle arrivée.
+  if (fromUrl.utm_source || fromUrl.utm_medium || fromUrl.utm_campaign) persistUtm(fromUrl);
 
   const stored = readStoredUtm();
-
-  let utm_source = stored.utm_source || fromUrl.utm_source;
-  let utm_medium = stored.utm_medium || fromUrl.utm_medium;
-  const utm_campaign = stored.utm_campaign || fromUrl.utm_campaign || "";
+  let utm_source = stored.utm_source;
+  let utm_medium = stored.utm_medium;
 
   if (!utm_source) {
-    const ref = document.referrer;
-    if (ref && !ref.includes(SITE_DOMAIN)) {
-      try {
-        utm_source = new URL(ref).hostname.replace(/^www\./, "");
-        utm_medium = utm_medium || "referral";
-      } catch {
-        utm_source = "direct";
-      }
-    } else {
-      utm_source = "direct";
-    }
+    const host = sessionReferrerHost();
+    utm_source = host || "direct";
+    if (host) utm_medium = utm_medium || "referral";
   }
 
   return {
-    utm_source: utm_source || "direct",
+    utm_source,
     utm_medium: utm_medium || (utm_source === "direct" ? "none" : "referral"),
-    utm_campaign,
+    utm_campaign: stored.utm_campaign || "",
+    utm_content: stored.utm_content || "",
   };
+}
+
+/** Les trois champs transmis tels quels à Odoo (source, moyen, campagne). */
+export function resolveUtm(): UtmData {
+  const { utm_source, utm_medium, utm_campaign } = resolveAttribution();
+  return { utm_source, utm_medium, utm_campaign };
 }
 
 /** Ajoute les 3 champs UTM au payload d'un lead Odoo. */
@@ -142,14 +152,15 @@ export function getProvenance(): LeadProvenance {
  * plutôt que dans de nouveaux champs, pour ne pas dépendre du format accepté par l'API Odoo.
  */
 export function withUtm<T extends Record<string, unknown>>(lead: T): T & UtmData {
-  const utm = resolveUtm();
+  const { utm_content, ...utm } = resolveAttribution();
   const p = getProvenance();
   const block =
     "Provenance du contact\n" +
     `- Page d'entrée : ${p.landing_page}\n` +
     `- Page de conversion : ${p.conversion_page}\n` +
     `- Référent : ${p.referrer}\n` +
-    `- UTM : ${utm.utm_source || "-"} / ${utm.utm_medium || "-"} / ${utm.utm_campaign || "-"}`;
+    `- UTM : ${utm.utm_source || "-"} / ${utm.utm_medium || "-"} / ${utm.utm_campaign || "-"}\n` +
+    `- Contenu (utm_content) : ${utm_content || "-"}`;
   const existing = typeof lead.description === "string" ? lead.description : "";
   return { ...lead, ...utm, description: existing ? `${existing}\n\n${block}` : block };
 }

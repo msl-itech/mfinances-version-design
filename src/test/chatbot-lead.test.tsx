@@ -10,7 +10,10 @@ import { BOOKING_URL } from "@/lib/appointment";
 vi.mock("@/lib/odoo-submit", () => ({ submitLead: vi.fn() }));
 vi.mock("@/lib/chatbot-analytics", () => ({ trackChatbotEvent: vi.fn(), getSessionId: () => "test" }));
 vi.mock("@/lib/clarity-events", () => ({ trackEvent: vi.fn(), tagCtaContext: vi.fn() }));
-vi.mock("@/lib/utm-enrich", () => ({ buildUtmQuery: (url: string) => url }));
+vi.mock("@/lib/utm-enrich", () => ({
+  buildUtmQuery: (url: string) => url,
+  resolveAttribution: () => ({ utm_source: "linkedin", utm_medium: "social", utm_campaign: "fin-annee", utm_content: "post-3" }),
+}));
 vi.mock("@/lib/visitor-tracker", () => ({ getMFContext: () => ({ behaviorScore: 12, pages: [], source: "direct", visitCount: 1, timeSeconds: 0 }) }));
 
 beforeEach(() => {
@@ -34,6 +37,11 @@ describe("envoi du lead chatbot", () => {
     let resolve: ((result: SubmitResult) => void) | undefined;
     vi.mocked(submitLead).mockImplementation(() => new Promise((done) => { resolve = done; }));
     await sendLead();
+    // La provenance part dans les champs de la piste, pas seulement dans la description.
+    const sent = vi.mocked(submitLead).mock.calls[0][0];
+    expect(sent).toMatchObject({ utm_source: "linkedin", utm_medium: "social", utm_campaign: "fin-annee" });
+    expect(sent).not.toHaveProperty("utm_content");
+    expect(sent.description).toContain("post-3");
     expect(screen.getByRole("button", { name: "Envoi…" })).toBeDisabled();
     await waitFor(() => expect(screen.getByPlaceholderText("Posez votre question...")).not.toBeDisabled());
     expect(vi.mocked(trackChatbotEvent).mock.calls.flat()).not.toContain("lead_submitted");
