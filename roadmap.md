@@ -154,7 +154,8 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 - [ ] (Site) Page Indépendants et startups : 6 questions, bloc de rendez-vous, liens « comptable pour indépendant » depuis 2 articles ; en attente de validation avant publication
 - [ ] (Équipe) Mika : réponses pour « indépendant complémentaire » et « que fournir chaque trimestre » (questions non publiées)
 - [ ] (Site) Assistant : version v5 (tarifs remisés de 21 %) prête, mise en ligne en attente de l'accord
-- [ ] (Site) Page Société en veille : en attente de la validation de la page précédente
+- [ ] (Site) Page Société en veille : 6 questions fusionnées (4 d'origine + TVA, comptes annuels), bloc de rendez-vous avec « Voir les forfaits », liens « société en veille » depuis Tarifs et Comptabilité ; en attente de validation avant publication
+- [ ] (Équipe) Mika : réponses pour « cotisations sociales du dirigeant », « durée maximale de la veille », « veille ou dissolution » (questions non publiées) ; vérifier « trois exercices consécutifs » et « 50 € à 1 250 € » dans la section Risques
 
 ## Étape 25 — Mention de validité des chiffres des indépendants (10/12/2026)
 - [x] (Site) Mention datée ajoutée aux 3 réponses concernées et aux mêmes chiffres dans leurs 3 articles sources (7 occurrences, dont une réponse directe) ; rendu ordinateur/mobile et FAQPage vérifiés, 23 tests réussis, sans publication

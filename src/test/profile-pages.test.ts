@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { bookingUrlWithContent } from "@/lib/appointment";
-import { asblFaqs, independantsFaqs, TO_COMPLETE } from "@/data/profile-faqs";
+import { asblFaqs, independantsFaqs, veilleConversion, veilleFaqs, TO_COMPLETE } from "@/data/profile-faqs";
 import { readFileSync } from "node:fs";
 
 describe("Pages de profil", () => {
@@ -58,5 +58,26 @@ describe("Pages de profil", () => {
     const text = independantsFaqs.find((f) => f.q.startsWith("Combien coûte"))!.a;
     const amounts = [...text.matchAll(/(\d+) € HTVA/g)].map((m) => Number(m[1]));
     expect(amounts).toEqual([350, 450, 800]);
+  });
+
+  it("la page Société en veille garde ses 4 questions d'origine, du général au particulier", () => {
+    expect(veilleFaqs.map((f) => f.q)).toEqual([
+      "Qu'est-ce qu'une société en veille ?",
+      "Pourquoi maintenir une comptabilité pour une société sans activité ?",
+      "Faut-il encore déposer des déclarations TVA ?",
+      "Faut-il encore déposer des comptes annuels ?",
+      "Que comprend le forfait Veille ?",
+      "Puis-je passer à un forfait supérieur si je reprends mon activité ?",
+    ]);
+    for (const f of veilleFaqs) expect(f.a).not.toContain(TO_COMPLETE);
+  });
+
+  it("la FAQ Société en veille ne cite que le forfait à 175 € et le tarif horaire de 150 €", () => {
+    const amounts = veilleFaqs.flatMap((f) => [...f.a.matchAll(/(\d[\d\s]*) €/g)].map((m) => Number(m[1].replace(/\s/g, ""))));
+    expect(amounts).toEqual([175, 150]);
+  });
+
+  it("le bouton secondaire de Société en veille mène aux forfaits", () => {
+    expect(veilleConversion.secondary).toEqual({ label: "Voir les forfaits", href: "/tarifs/" });
   });
 });

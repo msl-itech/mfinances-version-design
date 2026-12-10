@@ -1174,7 +1174,7 @@ export default function Tarifs() {
                 Vous dirigez une association ? Découvrez notre accompagnement de <Link to="/qui-nous-accompagnons/asbl/" className="font-semibold text-accent underline underline-offset-2 hover:text-accent/80 transition-colors">comptable pour ASBL</Link>.
               </p>
               <p className="text-center mt-4 text-[13px] text-muted-foreground font-body">
-                Votre société est en veille ? <Link to="/societe-en-veille/" className="font-semibold text-accent underline underline-offset-2 hover:text-accent/80 transition-colors">Découvrez notre formule dédiée</Link>.
+                Votre société n'a plus d'activité ? Découvrez notre forfait pour <Link to="/societe-en-veille/" className="font-semibold text-accent underline underline-offset-2 hover:text-accent/80 transition-colors">société en veille</Link>.
               </p>
             </div>
           </div>

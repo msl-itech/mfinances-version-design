@@ -14,7 +14,7 @@ export const sitemapPages: SitemapPage[] = [
   { path: "/", lastmod: "2026-10-27" },
   { path: "/a-propos/", lastmod: "2026-10-27" },
   { path: "/notre-organisation/", lastmod: "2026-10-02" },
-  { path: "/societe-en-veille/", lastmod: "2026-10-27" },
+  { path: "/societe-en-veille/", lastmod: "2026-12-10" },
   { path: "/tarifs/", lastmod: "2026-10-27" },
   { path: "/diagnostic/", lastmod: "2026-09-28" },
   { path: "/contact/", lastmod: "2026-09-28" },

@@ -16,6 +16,8 @@ export interface ProfileFaq {
 export interface ProfileConversion {
   question: string;
   sentence: string;
+  /** Bouton secondaire ; par défaut « Diagnostic gratuit » vers /diagnostic/. */
+  secondary?: { label: string; href: string };
 }
 
 export const asblFaqs: ProfileFaq[] = [
@@ -72,4 +74,42 @@ export const independantsFaqs: ProfileFaq[] = [
 export const independantsConversion: ProfileConversion = {
   question: "Votre activité démarre-t-elle sur de bonnes bases ?",
   sentence: "En 30 minutes, nous faisons le point sur votre statut, votre TVA et vos premières démarches.",
+};
+
+/**
+ * Société en veille : les 4 questions historiques de la page gardent leur texte d'origine ;
+ * les deux ajouts reprennent le contenu de la page (forfait, services, risques).
+ * Ordre : du général (définition) au particulier (reprise d'activité).
+ */
+export const veilleFaqs: ProfileFaq[] = [
+  {
+    q: "Qu'est-ce qu'une société en veille ?",
+    a: "Une société en veille (ou société dormante) est une société légalement constituée qui n'exerce plus d'activité commerciale et ne génère pas de chiffre d'affaires. Elle reste cependant soumise à des obligations comptables et fiscales.",
+  },
+  {
+    q: "Pourquoi maintenir une comptabilité pour une société sans activité ?",
+    a: "Même sans chiffre d'affaires, votre société doit déposer ses comptes annuels, remplir ses déclarations fiscales (TVA néant, impôt des sociétés) et respecter ses obligations légales. Le non-respect de ces obligations peut entraîner des amendes, voire la dissolution judiciaire de la société.",
+  },
+  {
+    q: "Faut-il encore déposer des déclarations TVA ?",
+    a: "Oui. Même sans chiffre d'affaires, votre société doit remplir ses déclarations fiscales, dont la déclaration TVA néant. Les déclarations TVA sont comprises dans le forfait Veille : nous les réalisons dans les délais.",
+  },
+  {
+    q: "Faut-il encore déposer des comptes annuels ?",
+    a: "Oui. Même sans activité, votre société doit déposer ses comptes annuels. Nous les établissons et effectuons leur dépôt auprès de la Banque nationale de Belgique. Rattraper plusieurs années de comptabilité en retard coûte bien plus cher que de maintenir la conformité au fil de l'eau.",
+  },
+  {
+    q: "Que comprend le forfait Veille ?",
+    a: "Le forfait Veille à 175 € HTVA/mois couvre la tenue de la comptabilité, les déclarations fiscales périodiques et les obligations de conformité comptable. Les consultations fiscales et prestations ponctuelles sont facturées sur demande à 150 € HTVA/heure.",
+  },
+  {
+    q: "Puis-je passer à un forfait supérieur si je reprends mon activité ?",
+    a: "Absolument. Dès que votre société reprend son activité, nous adaptons votre forfait à vos nouveaux besoins (Basic, Essentiel, Premium ou Excellence). La transition est fluide car votre comptabilité est déjà à jour.",
+  },
+];
+
+export const veilleConversion: ProfileConversion = {
+  question: "Votre société en veille est-elle en règle ?",
+  sentence: "En 30 minutes, nous faisons le point sur ses obligations comptables et fiscales.",
+  secondary: { label: "Voir les forfaits", href: "/tarifs/" },
 };

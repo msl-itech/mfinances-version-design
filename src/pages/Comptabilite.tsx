@@ -540,6 +540,11 @@ export default function Comptabilite() {
                 <Link to="/qui-nous-accompagnons/asbl/" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">comptable pour ASBL</Link>.
               </p>
 
+              <p className="mt-3 text-center text-[13px] text-muted-foreground font-body">
+                Votre société n'a plus d'activité ? Découvrez notre forfait pour{" "}
+                <Link to="/societe-en-veille/" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">société en veille</Link>.
+              </p>
+
               <div className="text-center mt-10">
                 <Button variant="accent" size="lg" className="rounded-full whitespace-nowrap" asChild>
                   <Link to="/contact/?service=comptabilite">Choisir mon forfait <ArrowRight size={16} className="ml-1.5" /></Link>

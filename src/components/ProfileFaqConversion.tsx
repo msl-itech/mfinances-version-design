@@ -63,8 +63,8 @@ export default function ProfileFaqConversion({ faqs, conversion }: Props) {
                 </a>
               </Button>
               <Button variant="outline" className="rounded-full min-h-12 h-auto py-3 px-6 whitespace-normal bg-card" asChild>
-                <Link to="/diagnostic/" data-cta-location="profil_fin">
-                  Diagnostic gratuit <ArrowRight size={16} />
+                <Link to={conversion.secondary?.href ?? "/diagnostic/"} data-cta-location="profil_fin">
+                  {conversion.secondary?.label ?? "Diagnostic gratuit"} <ArrowRight size={16} />
                 </Link>
               </Button>
             </div>

@@ -2,17 +2,10 @@ import { useEffect, useRef, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Link } from "react-router-dom";
 import imgHero from "@/assets/financial-desk.webp";
-import imgMeeting from "@/assets/daf-meeting-team.webp";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -36,6 +29,9 @@ import {
 } from "lucide-react";
 import { useGsapReveal } from "@/hooks/use-gsap-reveal";
 import { useTilt } from "@/hooks/use-tilt";
+import ProfileFaqConversion from "@/components/ProfileFaqConversion";
+import { veilleConversion, veilleFaqs } from "@/data/profile-faqs";
+import { createFaqSchema } from "@/lib/seo-schemas";
 
 const services = [
   {
@@ -65,25 +61,6 @@ const services = [
   },
 ];
 
-const faqs = [
-  {
-    q: "Qu'est-ce qu'une société en veille ?",
-    a: "Une société en veille (ou société dormante) est une société légalement constituée qui n'exerce plus d'activité commerciale et ne génère pas de chiffre d'affaires. Elle reste cependant soumise à des obligations comptables et fiscales.",
-  },
-  {
-    q: "Pourquoi maintenir une comptabilité pour une société sans activité ?",
-    a: "Même sans chiffre d'affaires, votre société doit déposer ses comptes annuels, remplir ses déclarations fiscales (TVA néant, impôt des sociétés) et respecter ses obligations légales. Le non-respect de ces obligations peut entraîner des amendes, voire la dissolution judiciaire de la société.",
-  },
-  {
-    q: "Que comprend le forfait Veille ?",
-    a: "Le forfait Veille à 175 € HTVA/mois couvre la tenue de la comptabilité, les déclarations fiscales périodiques et les obligations de conformité comptable. Les consultations fiscales et prestations ponctuelles sont facturées sur demande à 150 € HTVA/heure.",
-  },
-  {
-    q: "Puis-je passer à un forfait supérieur si je reprends mon activité ?",
-    a: "Absolument. Dès que votre société reprend son activité, nous adaptons votre forfait à vos nouveaux besoins (Basic, Essentiel, Premium ou Excellence). La transition est fluide car votre comptabilité est déjà à jour.",
-  },
-];
-
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -91,16 +68,6 @@ const breadcrumbJsonLd = {
     { "@type": "ListItem", position: 1, name: "Accueil", item: "https://mfinances.be/" },
     { "@type": "ListItem", position: 2, name: "Société en veille", item: "https://mfinances.be/societe-en-veille/" },
   ],
-};
-
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
-    "@type": "Question",
-    name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
-  })),
 };
 
 export default function SocieteEnVeille() {
@@ -121,7 +88,7 @@ export default function SocieteEnVeille() {
         title="Société en Veille | Alternative à la Liquidation | 175€/mois | MFinances"
         description="Votre société est en veille ? Plutôt que de la liquider, maintenez-la en conformité avec notre forfait Veille à 175 € HTVA/mois : comptabilité, déclarations fiscales et conformité à Bruxelles."
         canonical="https://mfinances.be/societe-en-veille/"
-        schemaJson={[breadcrumbJsonLd, faqJsonLd]}
+        schemaJson={[breadcrumbJsonLd, createFaqSchema(veilleFaqs)]}
       />
       <Header />
 
@@ -401,83 +368,7 @@ export default function SocieteEnVeille() {
           </div>
         </section>
 
-        {/* ── FAQ ── */}
-        <section className="py-10 md:py-14 bg-secondary/50 relative overflow-hidden">
-          <div className="container-mf max-w-[800px]">
-            <div className="text-center mb-12">
-              <h2 className="font-display text-[32px] md:text-[42px] leading-[1.05]" data-anim="split">
-                Questions <span className="text-accent italic font-light">fréquentes</span>
-              </h2>
-            </div>
-
-            <div data-anim="fade-up" data-delay="0.2">
-              <Accordion
-                type="multiple"
-                defaultValue={faqs.map((_, i) => `faq-${i}`)}
-                className="space-y-4"
-              >
-                {faqs.map((f, i) => (
-                  <AccordionItem
-                    key={i}
-                    value={`faq-${i}`}
-                    className="bg-card rounded-2xl border border-border/50 px-5 sm:px-7 overflow-hidden data-[state=open]:border-accent/30 transition-colors"
-                  >
-                    <AccordionTrigger className="text-[15px] sm:text-[16px] font-semibold text-primary font-body hover:no-underline py-6 text-left">
-                      {f.q}
-                    </AccordionTrigger>
-                    <AccordionContent className="text-[14.5px] text-muted-foreground leading-relaxed font-body pb-6">
-                      {f.a}
-                    </AccordionContent>
-                  </AccordionItem>
-                ))}
-              </Accordion>
-            </div>
-          </div>
-        </section>
-
-        {/* ── LIEN VERS TARIFS ── */}
-        <section className="py-10 md:py-14 bg-card">
-          <div className="container-mf max-w-[800px] text-center" data-anim="fade-up">
-            <p className="text-[14px] text-muted-foreground font-body mb-4">
-              Votre société reprend son activité ? Découvrez nos forfaits adaptés à chaque stade de croissance.
-            </p>
-            <Button variant="outline" size="lg" className="rounded-full px-6" asChild>
-              <Link to="/tarifs/">Voir tous les tarifs <ArrowRight size={16} className="ml-1 flex-shrink-0" /></Link>
-            </Button>
-          </div>
-        </section>
-
-        {/* ── CTA FINAL ── */}
-        <section className="py-10 md:py-14 bg-primary relative overflow-hidden bg-precision-grid-light">
-          <div className="absolute inset-0 opacity-15">
-            <img src={imgMeeting} alt="Mika Musungayi et l'équipe MFinances en réunion de travail autour de la table" className="w-full h-full object-cover" />
-          </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/80 to-primary/40" />
-
-          <div className="container-mf max-w-[800px] text-center relative z-10" data-anim="fade-up">
-            <h2 className="font-display text-[34px] md:text-[48px] text-primary-foreground leading-[1.05]">
-              Votre société en veille mérite un suivi rigoureux
-            </h2>
-            <p className="text-primary-foreground/75 text-[15px] sm:text-[16px] leading-relaxed mt-5 font-body max-w-[600px] mx-auto">
-              Premier échange gratuit et confidentiel : nous analysons vos obligations et prenons tout en charge.
-            </p>
-            <div className="flex flex-wrap gap-4 justify-center mt-10">
-              <Button variant="accent" size="lg" className="rounded-full pl-6 pr-3 group text-[14px]" asChild>
-                <Link to="/contact/">
-                  <span className="flex items-center gap-3">
-                    Consultation gratuite
-                    <span className="w-8 h-8 rounded-full bg-accent-foreground/15 flex items-center justify-center group-hover:rotate-45 transition-transform">
-                      <ArrowUpRight size={14} />
-                    </span>
-                  </span>
-                </Link>
-              </Button>
-              <Button variant="outline" size="lg" className="rounded-full px-6 h-12 text-[14px] border-primary-foreground/40 bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary" asChild>
-                <Link to="/tarifs/">Découvrir nos forfaits</Link>
-              </Button>
-            </div>
-          </div>
-        </section>
+        <ProfileFaqConversion faqs={veilleFaqs} conversion={veilleConversion} />
       </main>
 
       <Footer />
