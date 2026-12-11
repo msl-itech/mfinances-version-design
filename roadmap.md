@@ -186,3 +186,7 @@ Légende : [ ] à faire · [x] fait · (Site) = je peux le faire ici · (Équipe
 ## Étape 29 — Chemin d'arrivée des demandes (10/12/2026)
 - [x] (Site) Ajouter chatbot, formulaire et diagnostic uniquement si utm_content est vide, sans modifier la provenance mémorisée
 - [x] (Site) 246 tests réussis ; assistant vérifié après navigation interne avec contenu vide et contenu existant, demandes interceptées sans créer de piste Odoo
+
+## Étape 30 — Adresses inconnues (11/12/2026)
+- [x] (Site) Conserver l’adresse inconnue et afficher « introuvable » sans redirection automatique vers l’accueil ; canonical corrigée pour ne plus désigner l’accueil
+- [ ] (Équipe) Configurer le vrai statut HTTP 404 dans Encited ou Cloudflare : les deux domaines répondent actuellement HTTP 200 et le site React ne peut pas modifier ce statut
